@@ -294,3 +294,8 @@
 ## 2026-11-28 (daily Semrush run, Sat; on staging, live with the Mon Nov 30 publish)
 - Semrush: Position Tracking 'hsing i' #50 (unchanged), other 9 tracked keywords outside the top 100; 'shih shui' #4 in Belgium (2.4K/mo). Keyword data: fang zhong shu 10/mo, sexualité taoïste 0 (France), tai chi classes near me 18.1K/mo KD 16.
 - SEO (international): Shih Shui h2 'Shih Shui (Bone Marrow Washing) in San Diego (Santee)' -> '... in San Diego and Worldwide' (fact already on the page and in CLAUDE.md). Translated into all 12 languages; language pages rebuilt (349; lang QA passed). QA passes.
+
+## 2026-11-28 (owner request: go after sacred sexuality, mantra and tantra searches)
+- Keyword analysis (Semrush US): sacred sexuality 590/mo KD 6; taoist sexuality group 1,010; taoist mantras ~20 each; sexual qigong 10; tantric sex 22.2K (KD 59), 'tantra and tantric sex' 22.2K (KD 18). Saved in tools/keyword-research.md.
+- Taoist Lovemaking page: new Q&A (visible + FAQPage JSON-LD) 'Is Taoist lovemaking a form of sacred sexuality?' and 'Does Taoist lovemaking use mantras?' (owner confirmed he doesn't teach mantras). Translated into 12 languages; language pages rebuilt. QA passes.
+- Proposal PR #14 (to drafts/blog): new post 'Taoist Lovemaking vs Tantra: Older and Deeper' (Mawangdui 168 BC vs tantric texts from mid-1st millennium AD; mantra vs breath/energy). Waiting for the owner's approval and a date.
