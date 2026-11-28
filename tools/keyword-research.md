@@ -30,6 +30,11 @@
 | taoist lovemaking | 90 | 15% (easy) | Nov 27 (Fri); US only. Page h1 already uses it. |
 | taoist sex | 320 | 25% (easy) | Nov 27 (Fri); 1.8K global (India 170, Vietnam 110, Argentina 50, France 40, UK 40). + 'taoist sex practices' 90 (KD 5), 'sex taoist' 90. Added to the Taoist Lovemaking description and Q&A. |
 
+| fang zhong shu | 10 | n/a | Nov 28; 90 global (Spain 20). Small; the Taoist Lovemaking page already uses 'fang chung shu' / 'fangzhong shu'. |
+| sexualité taoïste (France) | 0 | n/a | Nov 28; no French volume for this form. |
+| tai chi classes near me | 18,100 | 16% (easy) | Nov 28; transactional (34.9K global). + 'tai chi class near me' 1.6K, 'tai chi near me', 'tai chi lessons near me'. 'Near me' results come from the Google Business Profile's map pack, so the profile's services should list tai chi classes. |
+| shih shui (Belgium) | 2,400 | 15% | Nov 28; site at #4 and #11 (/system-shih-shui; Semrush data from Oct 12). |
+
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);

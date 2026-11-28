@@ -290,3 +290,7 @@
 - SEO (international): Taoist Lovemaking meta/og/JSON-LD description trimmed from 167 to 158 characters (was over the 160 limit), same keywords and facts. Both translated into all 12 languages.
 - Audit: QA passes; all other titles/descriptions within limits. Open proposals: PR #12 (seven more country pages), PR #13 (photos). Next blog post: Kung Fu Etiquette, Thu Dec 3.
 - Publish: rebuilt language pages (349; lang QA passed), merged staging into main and pushed main once (main@7147eac, fast-forward). Live site not reachable from this run (proxy 403; WebFetch permission not answered), so the live check and IndexNow pings (system-shih-shui, system-taoist-lovemaking, system-ba-kua, system-chen-tai-chi, system-chi-kung) are pending; owner asked to confirm in Netlify's Deploys tab. update-log rows 93-100 marked Live 2026-11-28 (live check pending). Credits ~270 left until Dec 24.
+
+## 2026-11-28 (daily Semrush run, Sat; on staging, live with the Mon Nov 30 publish)
+- Semrush: Position Tracking 'hsing i' #50 (unchanged), other 9 tracked keywords outside the top 100; 'shih shui' #4 in Belgium (2.4K/mo). Keyword data: fang zhong shu 10/mo, sexualité taoïste 0 (France), tai chi classes near me 18.1K/mo KD 16.
+- SEO (international): Shih Shui h2 'Shih Shui (Bone Marrow Washing) in San Diego (Santee)' -> '... in San Diego and Worldwide' (fact already on the page and in CLAUDE.md). Translated into all 12 languages; language pages rebuilt (349; lang QA passed). QA passes.
