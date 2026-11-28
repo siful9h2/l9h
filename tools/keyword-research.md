@@ -29,7 +29,6 @@
 | shih shui (Spain / Italy) | ES 12,100; IT 3,600-4,400 | 36% (ES), 34% (IT) | Nov 27 (Fri); 57K global (Brazil 22.2K, Spain 12.1K, Germany 9.9K, France 4.4K, Italy 3.6K, Belgium 2.4K). Site ranks #14 in Spain and #10 in Italy (/system-shih-shui). Much of this volume may be people misspelling 'shih tzu' (the dog), so traffic may be small, but the page owns the name. Title now 'Shih Shui Bone Marrow Washing \| Private Lessons Worldwide'. |
 | taoist lovemaking | 90 | 15% (easy) | Nov 27 (Fri); US only. Page h1 already uses it. |
 | taoist sex | 320 | 25% (easy) | Nov 27 (Fri); 1.8K global (India 170, Vietnam 110, Argentina 50, France 40, UK 40). + 'taoist sex practices' 90 (KD 5), 'sex taoist' 90. Added to the Taoist Lovemaking description and Q&A. |
-
 | fang zhong shu | 10 | n/a | Nov 28; 90 global (Spain 20). Small; the Taoist Lovemaking page already uses 'fang chung shu' / 'fangzhong shu'. |
 | sexualité taoïste (France) | 0 | n/a | Nov 28; no French volume for this form. |
 | tai chi classes near me | 18,100 | 16% (easy) | Nov 28; transactional (34.9K global). + 'tai chi class near me' 1.6K, 'tai chi near me', 'tai chi lessons near me'. 'Near me' results come from the Google Business Profile's map pack, so the profile's services should list tai chi classes. |
