@@ -5,8 +5,11 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-11-30 https://l9hkungfu.com/worldwide (re-crawl: title now '... Lessons Worldwide'; now linked from homepage and instructor page)
+- [ ] 2026-11-30 https://l9hkungfu.com/ (re-crawl: FAQ links to the worldwide page)
+- [ ] 2026-11-30 https://l9hkungfu.com/instructor (re-crawl: links to the worldwide page)
 - [ ] 2026-11-28 https://l9hkungfu.com/system-shih-shui (re-crawl: new title, h1 and description for worldwide students)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: new h1, Taoist sex wording)
+- [ ] 2026-11-28 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: new h1, Taoist sex wording; Nov 30: sacred sexuality and mantra Q&A added)
 - [ ] 2026-11-28 https://l9hkungfu.com/system-ba-kua (re-crawl: h1 adds Pa Kua Chang / Bagua Zhang)
 - [ ] 2026-11-28 https://l9hkungfu.com/system-chen-tai-chi (re-crawl: h1 adds Chen Style Tai Chi)
 - [ ] 2026-11-28 https://l9hkungfu.com/system-chi-kung (re-crawl: h1 now Chi-Kung (Qigong))
