@@ -299,3 +299,8 @@
 - Keyword analysis (Semrush US): sacred sexuality 590/mo KD 6; taoist sexuality group 1,010; taoist mantras ~20 each; sexual qigong 10; tantric sex 22.2K (KD 59), 'tantra and tantric sex' 22.2K (KD 18). Saved in tools/keyword-research.md.
 - Taoist Lovemaking page: new Q&A (visible + FAQPage JSON-LD) 'Is Taoist lovemaking a form of sacred sexuality?' and 'Does Taoist lovemaking use mantras?' (owner confirmed he doesn't teach mantras). Translated into 12 languages; language pages rebuilt. QA passes.
 - Proposal PR #14 (to drafts/blog): new post 'Taoist Lovemaking vs Tantra: Older and Deeper' (Mawangdui 168 BC vs tantric texts from mid-1st millennium AD; mantra vs breath/energy). Waiting for the owner's approval and a date.
+
+## 2026-11-30 (Monday run; publish day)
+- Internal links (international focus): the worldwide travel page was linked only from the Shih Shui, Taoist Lovemaking and country pages. The homepage FAQ answer 'Where are classes held?' and the instructor page now link 'travels worldwide' to worldwide.html (visible text unchanged). Translations moved to lang "html" entries with the link, all 12 languages; the plain-text versions stay for the homepage FAQ JSON-LD.
+- Worldwide page title/og:title: 'Marrow Washing & Taoist Lovemaking Worldwide' -> '... Lessons Worldwide' (edited HUB title in tools/build_country_pages.py and regenerated). Translated into all 12 languages.
+- Audit: QA passes; titles/descriptions within limits. Open proposals: PR #12 (country pages), #13 (photos), #14 (Tantra post). Index check by web search inconclusive again (search engine here doesn't reflect Google; Search Console is the reliable check). Live site not reachable from this run (proxy 403; WebFetch permission not answered).
