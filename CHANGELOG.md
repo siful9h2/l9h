@@ -1,5 +1,8 @@
 # Website changelog
 
+## 2026-12-02
+- Google Search Console: requested indexing for the 10 new country pages (UK, Canada, Australia, Netherlands, France en/fr, Germany en/de, Brazil en/pt) and a re-crawl of /worldwide; daily quota reached at the 11th. Marked in tools/indexing-queue.md.
+
 ## 2026-10-03
 - Canonical, og:url and schema URLs now use the live address (https://l9hkungfu.com/page) instead of www + .html, so Google gets one consistent address per page.
 - Fixed Sifu Chin Cheng-Yen's name on the homepage lineage section and the instructor page (was "Chin Chen-Yen" / "Ching Chen-Yen").

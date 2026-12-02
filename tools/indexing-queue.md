@@ -15,17 +15,17 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [ ] 2026-12-01 https://l9hkungfu.com/cs/system-taoist-lovemaking (Korean/Czech; submit after the Thu 2026-12-03 publish)
 - [ ] 2026-12-01 https://l9hkungfu.com/ko/worldwide (Korean/Czech; submit after the Thu 2026-12-03 publish)
 - [ ] 2026-12-01 https://l9hkungfu.com/cs/worldwide (Korean/Czech; submit after the Thu 2026-12-03 publish)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-united-kingdom (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-canada (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-australia (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-netherlands (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/fr/marrow-washing-france (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-france (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/de/marrow-washing-germany (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-germany (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/pt/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-12-01 https://l9hkungfu.com/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged)
-- [ ] 2026-11-30 https://l9hkungfu.com/worldwide (re-crawl: title now '... Lessons Worldwide'; now linked from homepage and instructor page)
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-united-kingdom (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-canada (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-australia (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-netherlands (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/fr/marrow-washing-france (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-france (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/de/marrow-washing-germany (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-germany (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/pt/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
+- [x] 2026-11-30 https://l9hkungfu.com/worldwide (re-crawl: title now '... Lessons Worldwide'; now linked from homepage and instructor page) [2026-12-02: requested]
 - [ ] 2026-11-30 https://l9hkungfu.com/ (re-crawl: FAQ links to the worldwide page)
 - [ ] 2026-11-30 https://l9hkungfu.com/instructor (re-crawl: links to the worldwide page)
 - [ ] 2026-11-28 https://l9hkungfu.com/system-shih-shui (re-crawl: new title, h1 and description for worldwide students)
