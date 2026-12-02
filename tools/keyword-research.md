@@ -29,7 +29,19 @@
 | shih shui (Spain / Italy) | ES 12,100; IT 3,600-4,400 | 36% (ES), 34% (IT) | Nov 27 (Fri); 57K global (Brazil 22.2K, Spain 12.1K, Germany 9.9K, France 4.4K, Italy 3.6K, Belgium 2.4K). Site ranks #14 in Spain and #10 in Italy (/system-shih-shui). Much of this volume may be people misspelling 'shih tzu' (the dog), so traffic may be small, but the page owns the name. Title now 'Shih Shui Bone Marrow Washing \| Private Lessons Worldwide'. |
 | taoist lovemaking | 90 | 15% (easy) | Nov 27 (Fri); US only. Page h1 already uses it. |
 | taoist sex | 320 | 25% (easy) | Nov 27 (Fri); 1.8K global (India 170, Vietnam 110, Argentina 50, France 40, UK 40). + 'taoist sex practices' 90 (KD 5), 'sex taoist' 90. Added to the Taoist Lovemaking description and Q&A. |
+| fang zhong shu | 10 | n/a | Nov 28; 90 global (Spain 20). Small; the Taoist Lovemaking page already uses 'fang chung shu' / 'fangzhong shu'. |
+| sexualité taoïste (France) | 0 | n/a | Nov 28; no French volume for this form. |
+| tai chi classes near me | 18,100 | 16% (easy) | Nov 28; transactional (34.9K global). + 'tai chi class near me' 1.6K, 'tai chi near me', 'tai chi lessons near me'. 'Near me' results come from the Google Business Profile's map pack, so the profile's services should list tai chi classes. |
+| shih shui (Belgium) | 2,400 | 15% | Nov 28; site at #4 and #11 (/system-shih-shui; Semrush data from Oct 12). |
+| sacred sexuality | 590 | 6% (very easy) | Nov 28 (Keyword Magic); informational. 414 variations, 2,310 total. + 'what is sacred sexuality' 90 (KD 3), 'sacred sexuality meaning' 70, 'sacred sexuality book' 70, 'sacred sexuality for couples' 50 (KD 1), 'sacred sexuality course' 30. Not used on the site yet; owner to confirm the term fits his teaching. |
+| taoist sexuality (group) | 1,010 total | 26% avg | Nov 28; 175 variations. 'taoist sexuality' 70 (KD 26), 'taoist secrets of love cultivating male sexual energy' 70 (KD 21, a Mantak Chia book), 'taoist male sexuality' 20, 'taoist sexual alchemy' 20, 'taoist exercises sexuality' 20. |
+| taoist mantra(s) | ~20 each | n/a | Nov 28; 20 variations, 120 total ('taoist mantras', 'taoist meditation mantras', 'eight taoist mantra', 'taoist golden light mantra'). Tiny; the site doesn't mention mantras. |
+| sexual qigong | 10 | n/a | Nov 28; 52 variations, 130 total ('qigong sexual energy', 'qigong sexuality', 'male sexual qigong', 'sexual vitality qigong' 20 each). Tiny. |
+| tantric sex | 22,200 | 59% (hard) | Nov 28; 2.9K variations, 82K total. 'tantra and tantric sex' 22.2K (KD 18), 'what is tantric sex' 6.6K (KD 51), 'sexo tantrico' 720. Tantra is an Indian tradition, not Taoist: only worth targeting with a comparison article (owner-approved post). |
 
+| xi sui jing | 20 | n/a | Dec 1; 480 global (Argentina, Australia, Belgium, Brazil, Canada 20 each). Much bigger than 'xi sui gong' (50 global). It is the name of the classic marrow-washing text; owner confirmed 2026-12-01 that Shih Shui may be called Xi Sui Jing; added to the Shih Shui page. |
+| lavaggio del midollo (Italy) | 0 | n/a | Dec 1; no Italian volume. Italians search 'shih shui' (3.6K). |
+| hsing i chuan | 210 | 24% (easy) | Dec 1; informational; 820 global (France 110, Brazil 40). + 'hsing-i chuan' 40 (KD 9). Hsing-I title now leads with 'Hsing-I Chuan'. |
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);
