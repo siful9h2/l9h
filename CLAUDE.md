@@ -137,6 +137,10 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (date, and any edits he asked for) in the post's calendar entry.
 - Google Search Console is set up (verified via the meta tag in index.html, which must stay). The
   sitemap was submitted on 2026-10-03.
+- Bing Webmaster Tools is set up (owner, 2026-12-01: imported from Google Search Console; sitemap imported,
+  374 URLs discovered): https://www.bing.com/webmasters/home?siteUrl=https://l9hkungfu.com/ . Bing also feeds
+  DuckDuckGo, Yahoo, Ecosia and much of ChatGPT/Copilot search. Its Search Performance and Keyword Research
+  reports can be read in the owner's built-in browser.
 - Hsing-I series (all credited to Sifu McNeil alone): Part 2 published 2026-11-01 (owner moved it up from Nov 5), Parts 3 and 4 (full original wording) approved
   2026-10-31 for Nov 12 and Nov 19.
 - Cadence: one post a week, on Thursdays (the weekly publish day). Don't bunch releases together; a steady cadence matters more than volume.
