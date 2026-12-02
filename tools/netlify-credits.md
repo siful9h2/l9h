@@ -23,5 +23,6 @@ Bandwidth and requests use a little more; only Netlify's Usage page shows the ex
 | 2026-11-28 | main@7147eac | Pushed (Sat publish: Shih Shui/Taoist Lovemaking/Ba Kua/Chen/Qigong SEO); live check pending (site not reachable from this run) | 15 | ~270 |
 
 | 2026-11-30 | main@5f9cf11 | Pushed (Mon publish: worldwide links/title, Shih Shui h2, sacred sexuality Q&A); live check pending (site not reachable from this run) | 15 | ~255 |
+| 2026-12-01 (evening PT) | main@19b0653 | Extra publish at owner request ("publish the changes now"): 7 country pages + photos; confirmed live | 15 | ~240 |
 
 Cycle Nov 25 - Dec 24: ~255 left if the Nov 26, 28 and 30 deploys ran (was ~270 ). Publishing Mon/Thu/Sat now (~195 a cycle). Next publish Thu Dec 3 (Kung Fu Etiquette post).
