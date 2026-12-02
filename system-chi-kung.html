@@ -66,7 +66,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" /></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --ink: #14110c; --parchment: #f7f3ea; --red: #9e2020; --gold: #d9a83f; --gold-light: #f2d488; }
@@ -210,7 +210,7 @@
   ]
 }
   </script>
-  <script src="i18n.js"></script>
+  <script src="i18n.js" defer></script>
 </head>
 <body data-slug="chi-kung">
 
@@ -263,7 +263,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
-    <img class="page-hero-photo" data-pending-src="images/system-chi-kung.jpg" alt="Qigong (Chi-Kung) practice" onerror="this.style.display='none'"/>
+    <img fetchpriority="high" class="page-hero-photo" data-pending-src="images/system-chi-kung.jpg" alt="Qigong (Chi-Kung) practice" onerror="this.style.display='none'"/>
     <!-- Optional looping video. Drop images/system-chi-kung.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <video class="page-hero-video" autoplay loop muted playsinline aria-hidden="true">

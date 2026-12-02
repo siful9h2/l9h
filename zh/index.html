@@ -201,7 +201,7 @@
   </script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link as="style" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/></noscript>
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1116,7 +1116,7 @@
   </script>
 <link href="../mobile.css" rel="stylesheet"/>
 <script defer="" src="../mobile-menu.js"></script>
-<script src="../i18n.js"></script>
+<script defer="" src="../i18n.js"></script>
 </head>
 <body class="lang-zh">
 <!-- NAV -->
@@ -1171,7 +1171,7 @@
 <div class="hero-bg"></div>
 <!-- HERO PHOTO — drop a wide image at images/hero.jpg (approx. 2000px wide).
          If the file is absent the site falls back to the gradient below. -->
-<img alt="金色洛书九宫图在深色背景上发光" class="hero-photo" onerror="this.style.display='none'" src="../images/hero.jpg"/>
+<picture><source srcset="../images/hero.webp" type="image/webp"/><img alt="金色洛书九宫图在深色背景上发光" class="hero-photo" fetchpriority="high" onerror="this.style.display='none'" src="../images/hero.jpg"/></picture>
 <!-- Optional looping video. Drop images/hero.mp4 in place and it plays
          over the still above; absent, the still shows instead. -->
 <video aria-hidden="true" autoplay="" class="hero-video" loop="" muted="" playsinline="" style="display: none;">
@@ -1348,19 +1348,19 @@
 <div class="gallery-grid">
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Sifu Ajay">
-<img alt="身穿黑色功夫服、手持直剑摆出练功架势的 Sifu Ajay Kumra" onerror="this.style.display='none'" src="../images/sifu-ajay.jpg"/>
+<picture><source srcset="../images/sifu-ajay.webp" type="image/webp"/><img alt="身穿黑色功夫服、手持直剑摆出练功架势的 Sifu Ajay Kumra" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/sifu-ajay.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">Ajay Kumra 老师</figcaption>
 </figure>
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Form Practice">
-<img alt="学员在费城户外练习站桩" onerror="this.style.display='none'" src="../images/training-1.jpg"/>
+<picture><source srcset="../images/training-1.webp" type="image/webp"/><img alt="学员在费城户外练习站桩" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/training-1.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">站桩</figcaption>
 </figure>
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Weapons or Partner Work">
-<img alt="Ajay Kumra 师父在泰国曼谷的屋顶上教授对练技法" onerror="this.style.display='none'" src="../images/training-2.jpg"/>
+<picture><source srcset="../images/training-2.webp" type="image/webp"/><img alt="Ajay Kumra 师父在泰国曼谷的屋顶上教授对练技法" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/training-2.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">对练 · 曼谷</figcaption>
 </figure>

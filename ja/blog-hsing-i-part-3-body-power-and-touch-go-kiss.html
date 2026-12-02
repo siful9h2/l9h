@@ -62,7 +62,7 @@
   </script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link as="style" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/></noscript>
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --ink: #14110c; --parchment: #f7f3ea; --red: #9e2020; --gold: #d9a83f; --gold-light: #f2d488; }
@@ -146,7 +146,7 @@
 </style>
 <link href="../mobile.css" rel="stylesheet"/>
 <script defer="" src="../mobile-menu.js"></script>
-<script src="../i18n.js"></script>
+<script defer="" src="../i18n.js"></script>
 </head>
 <body class="lang-ja" data-slug="blog-hsing-i-part-3-body-power-and-touch-go-kiss">
 <nav>
@@ -197,7 +197,7 @@
 </nav>
 <div class="page-hero">
 <div class="page-hero-bg"></div>
-<img alt="形意拳の稽古" class="page-hero-photo" onerror="this.style.display='none'" src="../images/system-hsing-i.jpg"/>
+<picture><source srcset="../images/system-hsing-i.webp" type="image/webp"/><img alt="形意拳の稽古" class="page-hero-photo" fetchpriority="high" onerror="this.style.display='none'" src="../images/system-hsing-i.jpg"/></picture>
 <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
 <video aria-hidden="true" autoplay="" class="page-hero-video" loop="" muted="" playsinline="">
@@ -214,7 +214,7 @@
 <div class="bio-grid">
 <div class="reveal">
 <div class="portrait-frame">
-<img alt="形意拳の稽古" onerror="this.style.display='none'" src="../images/system-hsing-i.jpg"/>
+<picture><source srcset="../images/system-hsing-i.webp" type="image/webp"/><img alt="形意拳の稽古" onerror="this.style.display='none'" src="../images/system-hsing-i.jpg"/></picture>
 <div class="portrait-placeholder">☯</div>
 <p class="portrait-placeholder-text">写真</p>
 </div>

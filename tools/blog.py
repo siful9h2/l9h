@@ -95,7 +95,7 @@ def release(slug, date):
     if os.path.exists('mobile.css') and 'mobile.css' not in s:
         s = s.replace('</head>', '  <link rel="stylesheet" href="mobile.css" />\n  <script src="mobile-menu.js" defer></script>\n</head>', 1)
     if os.path.exists('i18n.js') and 'i18n.js' not in s:
-        s = s.replace('</head>', '  <script src="i18n.js"></script>\n</head>', 1)
+        s = s.replace('</head>', '  <script src="i18n.js" defer></script>\n</head>', 1)
     s = add_social_image(s, slug)
     # The Systems menu gained Chi-Kung (PR #7); drafts made before that lack it.
     menu_ba_kua = '<a href="system-ba-kua.html">Ba Kua</a>\n'

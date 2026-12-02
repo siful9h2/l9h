@@ -201,7 +201,7 @@
   </script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link as="style" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/><noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/></noscript>
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1116,7 +1116,7 @@
   </script>
 <link href="../mobile.css" rel="stylesheet"/>
 <script defer="" src="../mobile-menu.js"></script>
-<script src="../i18n.js"></script>
+<script defer="" src="../i18n.js"></script>
 </head>
 <body class="lang-ja">
 <!-- NAV -->
@@ -1171,7 +1171,7 @@
 <div class="hero-bg"></div>
 <!-- HERO PHOTO — drop a wide image at images/hero.jpg (approx. 2000px wide).
          If the file is absent the site falls back to the gradient below. -->
-<img alt="暗い背景に輝く金色の洛書九宮図" class="hero-photo" onerror="this.style.display='none'" src="../images/hero.jpg"/>
+<picture><source srcset="../images/hero.webp" type="image/webp"/><img alt="暗い背景に輝く金色の洛書九宮図" class="hero-photo" fetchpriority="high" onerror="this.style.display='none'" src="../images/hero.jpg"/></picture>
 <!-- Optional looping video. Drop images/hero.mp4 in place and it plays
          over the still above; absent, the still shows instead. -->
 <video aria-hidden="true" autoplay="" class="hero-video" loop="" muted="" playsinline="" style="display: none;">
@@ -1348,19 +1348,19 @@
 <div class="gallery-grid">
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Sifu Ajay">
-<img alt="黒いカンフー服を着て直剣を構えるシフ・アジャイ・クムラ" onerror="this.style.display='none'" src="../images/sifu-ajay.jpg"/>
+<picture><source srcset="../images/sifu-ajay.webp" type="image/webp"/><img alt="黒いカンフー服を着て直剣を構えるシフ・アジャイ・クムラ" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/sifu-ajay.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">アジェイ・クムラ師父</figcaption>
 </figure>
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Form Practice">
-<img alt="フィラデルフィアの屋外で站椿を練習する門人たち" onerror="this.style.display='none'" src="../images/training-1.jpg"/>
+<picture><source srcset="../images/training-1.webp" type="image/webp"/><img alt="フィラデルフィアの屋外で站椿を練習する門人たち" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/training-1.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">站椿</figcaption>
 </figure>
 <figure>
 <div class="photo-frame" data-placeholder="Photo — Weapons or Partner Work">
-<img alt="タイ・バンコクの屋上で対練の技を指導するアジェイ・クムラ師父" onerror="this.style.display='none'" src="../images/training-2.jpg"/>
+<picture><source srcset="../images/training-2.webp" type="image/webp"/><img alt="タイ・バンコクの屋上で対練の技を指導するアジェイ・クムラ師父" decoding="async" loading="lazy" onerror="this.style.display='none'" src="../images/training-2.jpg"/></picture>
 </div>
 <figcaption class="photo-caption">対練 · バンコク</figcaption>
 </figure>

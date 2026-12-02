@@ -67,7 +67,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" /></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --ink: #14110c; --parchment: #f7f3ea; --red: #9e2020; --gold: #d9a83f; --gold-light: #f2d488; }
@@ -211,7 +211,7 @@
   ]
 }
   </script>
-  <script src="i18n.js"></script>
+  <script src="i18n.js" defer></script>
 </head>
 <body data-slug="hsing-i">
 
@@ -264,7 +264,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
-    <img class="page-hero-photo" src="images/system-hsing-i.jpg" alt="Hsing-I Chuan practice" onerror="this.style.display='none'"/>
+    <picture><source srcset="images/system-hsing-i.webp" type="image/webp"><img fetchpriority="high" class="page-hero-photo" src="images/system-hsing-i.jpg" alt="Hsing-I Chuan practice" onerror="this.style.display='none'"/></picture>
     <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <video class="page-hero-video" autoplay loop muted playsinline aria-hidden="true">
@@ -282,7 +282,7 @@
     <div class="bio-grid">
       <div class="reveal">
         <div class="portrait-frame">
-          <img src="images/system-hsing-i.jpg" alt="Hsing-I Chuan practice" onerror="this.style.display='none'"/>
+          <picture><source srcset="images/system-hsing-i.webp" type="image/webp"><img src="images/system-hsing-i.jpg" alt="Hsing-I Chuan practice" onerror="this.style.display='none'"/></picture>
           <div class="portrait-placeholder">☯</div>
           <p class="portrait-placeholder-text">Photo</p>
         </div>

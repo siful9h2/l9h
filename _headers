@@ -6,3 +6,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Cross-Origin-Opener-Policy: same-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Page speed: let browsers keep photos for a week (fewer downloads, less Netlify bandwidth).
+/images/*
+  Cache-Control: public, max-age=604800

@@ -245,3 +245,6 @@ body.rtl .field input, body.rtl .field select, body.rtl .field textarea {
 body.rtl .bio-content ul, body.rtl .art-card { text-align: right; }
 body.rtl .pull { border-left: none; border-right: 2px solid var(--red);
                  padding: 0.4rem 1.4rem 0.4rem 0; }
+
+/* Page speed: <picture> wrappers (WebP photos) must not change layout */
+picture { display: contents; }
