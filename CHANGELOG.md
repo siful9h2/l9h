@@ -319,3 +319,4 @@
 
 ## 2026-12-01
 - Owner merged PR #12 (7 more country pages: UK, Canada, Australia, Netherlands, France, Germany, Brazil) and PR #13 (photos across the site) into staging; both go live with the Thu 2026-12-03 publish. New country URLs queued for Google indexing.
+- Extra publish at owner request: main@19b0653 (7 new country pages, photos). Confirmed live (country pages and teacher photos return 200 / show). IndexNow pinged for 19 URLs incl. sitemap. Credits ~240 left until Dec 24 (estimate).
