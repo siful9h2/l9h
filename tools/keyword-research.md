@@ -42,6 +42,10 @@
 | xi sui jing | 20 | n/a | Dec 1; 480 global (Argentina, Australia, Belgium, Brazil, Canada 20 each). Much bigger than 'xi sui gong' (50 global). It is the name of the classic marrow-washing text; owner confirmed 2026-12-01 that Shih Shui may be called Xi Sui Jing; added to the Shih Shui page. |
 | lavaggio del midollo (Italy) | 0 | n/a | Dec 1; no Italian volume. Italians search 'shih shui' (3.6K). |
 | hsing i chuan | 210 | 24% (easy) | Dec 1; informational; 820 global (France 110, Brazil 40). + 'hsing-i chuan' 40 (KD 9). Hsing-I title now leads with 'Hsing-I Chuan'. |
+| sexo taoista (Brazil) | 10 | n/a | Dec 2; 1.1K global (Argentina 260, Vietnam 260, Mexico 110, Russia 70). Spanish/Portuguese Taoist Lovemaking titles now include 'sexo taoísta' / 'sexo taoista'. |
+| shih shui (Germany) | 9,900 | 31% (possible) | Dec 2; related clusters are all Shih Tzu dog searches, so most volume is misspellings. Netherlands: site #4 (2.4K/mo, KD 5). |
+| bagua (US) | 3,600 | 34% | Dec 2; 37.4K global, but mostly feng shui ('bagua map' 4.4K). Not a martial-arts term; keep using 'bagua zhang' (590). |
+
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);

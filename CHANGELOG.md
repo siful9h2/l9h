@@ -333,3 +333,8 @@
 - Bing Webmaster Tools set up by the owner (import from Google Search Console); sitemap imported with 374 URLs discovered. Data appears within ~48 hours.
 - Proposal: Korean (ko) and Czech (cs) added at owner request. Translated the three international focus pages (worldwide, Shih Shui, Taoist Lovemaking) plus nav/footer and country templates; new country pages South Korea (Korean) and Czech Republic (Czech). Other ko/cs pages are built as noindex until translated. Also: country-page eyebrow/"at your location" now use the plain country name (fixes "the United Kingdom, at your location").
 - Owner merged PR #15 (Korean + Czech); goes live Thu Dec 3. Korean/Czech pages queued for Google indexing. Fixed a garbled sentence in CLAUDE.md language rules.
+
+## 2026-12-02 (daily Semrush run)
+- SEO (international): Spanish and Portuguese titles of system-taoist-lovemaking now use the searched term: es 'Amor y sexo taoísta: prácticas sexuales | San Diego, CA', pt 'Arte taoista do amor e sexo taoista | San Diego, CA' ('sexo taoista' 1.1K global: Argentina 260, Mexico 110). Both terms were already in the translated description/body.
+- Structured data: Ba Kua Service JSON-LD gains alternateName (Ba Kua Chang, Pa Kua Chang, Bagua Zhang, Baguazhang), names already on the page.
+- Language pages rebuilt (360; lang QA passed); QA passes.
