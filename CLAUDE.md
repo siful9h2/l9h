@@ -153,7 +153,11 @@ Pushing to `main` publishes the live site automatically. There is no build step.
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
   "no street address is published" on the site either (owner, 2026-11-01).
 - Classes are private and by appointment only, taught one-on-one or in small groups. There is no public class schedule.
-- The first class is a free introductory class.
+- The first class is a free introductory class ONLY for the martial arts (tai chi / Chen Tai-Chi, Hsing-I, Ba Kua, kung fu,
+  Little Nine Heaven, Splashing Hands, Tzu Men Chuan, Iron Hand). Owner rule 2026-12-01: NEVER say or imply the first lesson
+  is free for Shih Shui (marrow washing) or Taoist lovemaking, and (owner confirmed the same day) not for Chi-Kung/qigong or
+  Taoist meditation either. Never put "first class free" on those pages, the worldwide/country travel pages, or in any
+  international content; general site-wide wording says "first martial arts class".
 - Contact: the website's contact form or email info@l9hkungfu.com (forwards to the owner's Gmail via ImprovMX).
   No phone number on the site, Google profile or listings (owner, 2026-11-20).
 - Classes meet outdoors, the way these arts were traditionally practiced (confirmed by owner 2026-11-19).

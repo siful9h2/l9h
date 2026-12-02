@@ -313,3 +313,9 @@
 - Owner confirmed (2026-12-01) Shih Shui may also be called Xi Sui Jing. Shih Shui 'What is it?' answer (visible + FAQ JSON-LD) now reads 'Shih Shui (Xi Sui Gong / Xi Sui Jing, 洗髓功 / 洗髓經)'; Service alternateName adds Xi Sui Jing and 洗髓經. Translated into all 12 languages; language pages rebuilt; QA passes. Fact recorded in CLAUDE.md.
 - Proposal: 6 more country pages (UK, Canada, Australia, Netherlands in English; France in French; Germany in German), picked from Search Console countries (UK, France, Netherlands, Canada, Australia show impressions) and market demand (Germany).
 - Country-pages proposal (PR #12): merged in the latest staging (fixes the conflict that hid the merge button) and added Brazil (Portuguese): Semrush shows ~22K monthly searches for "shih shui" in Brazil.
+
+## 2026-12-01 (owner request: free first class is for the martial arts only)
+- New rule (CLAUDE.md, School facts): the free first class applies only to the martial arts. Never for Shih Shui or Taoist lovemaking; owner also chose to remove it from Chi-Kung (qigong) and Taoist Meditation.
+- Removed the free-first-class sentence from the Q&A answers (visible + FAQ JSON-LD) and bottom boxes of system-shih-shui, system-taoist-lovemaking, system-chi-kung and system-taoist-meditation; Chi-Kung and Taoist Meditation meta/og/JSON-LD descriptions now end 'Private lessons by appointment.' (no new claims).
+- Homepage: 'Is the first class free?' answer now 'Yes, for the martial arts (...). Qigong, meditation, Shih Shui and Taoist lovemaking are not included.' (visible + JSON-LD); meta description and contact box say 'first martial arts class'. Instructor page, blog footers (all posts + blog.html, and the drafts on drafts/blog) and llms.txt likewise. Country/worldwide pages never mentioned it.
+- All changed text translated into the 12 languages; language pages rebuilt. Owner chose to wait for the Thu Dec 3 publish (no extra deploy).
