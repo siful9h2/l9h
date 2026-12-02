@@ -8,9 +8,6 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Canonical tags, og:url, schema URLs and sitemap.xml must use this form. Never use `www.`.
 - Internal links in the HTML stay as relative `page.html` links (the host rewrites them).
 - The whole site is translated into 12 languages (zh, es, fr, de, pt, ru, ja, th, ar, hi, it, el) by i18n.js,
-  plus Korean (ko) and Czech (cs), added 2026-12-01 at the owner's request for South Korea and the Czech Republic: these two
-  cover only the international focus pages (worldwide, Shih Shui, Taoist Lovemaking, their own country page, nav/footer);
-  other pages in ko/cs stay noindex until translated. New English text on those focus pages needs ko and cs too.
   which every page loads before </head> (`<script src="i18n.js"></script>`; tools/blog.py check enforces it).
   Translations live in lang/<code>.json: "strings" (plain text, titles, placeholders, alt text) and "html"
   (text blocks containing links/em/strong, keyed by their innerHTML; a translation must keep the same tags in
@@ -21,6 +18,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   and add it to every lang/*.json. Names and words that read the same (Little Nine Heaven, Blog) can stay.
   Untranslated text just shows in English, so it's never a blocker, but don't leave real sentences untranslated.
   The chosen language is remembered (localStorage) and carried on links as ?lang=xx. Arabic is right-to-left.
+  Korean (ko) and Czech (cs) were added 2026-12-01 (owner request, for South Korea and the Czech Republic). They cover only
+  the international focus pages (worldwide, Shih Shui, Taoist Lovemaking, their own country page, nav/footer); other ko/cs
+  pages stay noindex until translated. New English text on those focus pages needs ko and cs too.
 - Language pages for search engines (owner approved 2026-11-19: rank internationally in all 10 languages):
   `python3 tools/build_lang_pages.py` renders every page with i18n.js and saves static copies in <lang>/<page>.html
   (live at https://l9hkungfu.com/<lang>/<page>), adds hreflang tags to every version (English included, between

@@ -328,3 +328,4 @@
 - All changed text translated into the 12 languages; language pages rebuilt. Owner chose to wait for the Thu Dec 3 publish (no extra deploy).
 - Bing Webmaster Tools set up by the owner (import from Google Search Console); sitemap imported with 374 URLs discovered. Data appears within ~48 hours.
 - Proposal: Korean (ko) and Czech (cs) added at owner request. Translated the three international focus pages (worldwide, Shih Shui, Taoist Lovemaking) plus nav/footer and country templates; new country pages South Korea (Korean) and Czech Republic (Czech). Other ko/cs pages are built as noindex until translated. Also: country-page eyebrow/"at your location" now use the plain country name (fixes "the United Kingdom, at your location").
+- Owner merged PR #15 (Korean + Czech); goes live Thu Dec 3. Korean/Czech pages queued for Google indexing. Fixed a garbled sentence in CLAUDE.md language rules.
