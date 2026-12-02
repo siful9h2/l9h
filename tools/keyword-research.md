@@ -39,6 +39,9 @@
 | sexual qigong | 10 | n/a | Nov 28; 52 variations, 130 total ('qigong sexual energy', 'qigong sexuality', 'male sexual qigong', 'sexual vitality qigong' 20 each). Tiny. |
 | tantric sex | 22,200 | 59% (hard) | Nov 28; 2.9K variations, 82K total. 'tantra and tantric sex' 22.2K (KD 18), 'what is tantric sex' 6.6K (KD 51), 'sexo tantrico' 720. Tantra is an Indian tradition, not Taoist: only worth targeting with a comparison article (owner-approved post). |
 
+| xi sui jing | 20 | n/a | Dec 1; 480 global (Argentina, Australia, Belgium, Brazil, Canada 20 each). Much bigger than 'xi sui gong' (50 global). It is the name of the classic marrow-washing text; owner to confirm whether his Shih Shui can be described with that name before the site uses it. |
+| lavaggio del midollo (Italy) | 0 | n/a | Dec 1; no Italian volume. Italians search 'shih shui' (3.6K). |
+| hsing i chuan | 210 | 24% (easy) | Dec 1; informational; 820 global (France 110, Brazil 40). + 'hsing-i chuan' 40 (KD 9). Hsing-I title now leads with 'Hsing-I Chuan'. |
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);
