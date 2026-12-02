@@ -8,6 +8,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Canonical tags, og:url, schema URLs and sitemap.xml must use this form. Never use `www.`.
 - Internal links in the HTML stay as relative `page.html` links (the host rewrites them).
 - The whole site is translated into 12 languages (zh, es, fr, de, pt, ru, ja, th, ar, hi, it, el) by i18n.js,
+  plus Korean (ko) and Czech (cs), added 2026-12-01 at the owner's request for South Korea and the Czech Republic: these two
+  cover only the international focus pages (worldwide, Shih Shui, Taoist Lovemaking, their own country page, nav/footer);
+  other pages in ko/cs stay noindex until translated. New English text on those focus pages needs ko and cs too.
   which every page loads before </head> (`<script src="i18n.js"></script>`; tools/blog.py check enforces it).
   Translations live in lang/<code>.json: "strings" (plain text, titles, placeholders, alt text) and "html"
   (text blocks containing links/em/strong, keyed by their innerHTML; a translation must keep the same tags in

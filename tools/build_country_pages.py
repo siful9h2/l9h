@@ -19,7 +19,7 @@ TEMPLATE = 'system-shih-shui.html'
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-LANGS = ['zh', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'th', 'ar', 'hi', 'it', 'el']
+LANGS = ['zh', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'th', 'ar', 'hi', 'it', 'el', 'ko', 'cs']
 DATA = json.load(open(os.path.join(HERE, 'countries.json'), encoding='utf-8'))['countries']
 TPL = json.load(open(os.path.join(HERE, 'country_templates.json'), encoding='utf-8'))
 # slug, English name, language of the country's own page ('en' = English only)
@@ -71,9 +71,9 @@ def country_text(C, label=None):
         'title': f'Marrow Washing & Taoist Lovemaking in {C}',
         'desc': (f'Private, in-person Shih Shui (marrow washing, Xi Sui Gong) and Taoist lovemaking with Sifu Ajay '
                  f'Kumra, who travels to students in {C}.'),
-        'eyebrow': f'Private Instruction · {C}',
+        'eyebrow': f'Private Instruction · {label}',
         'h1': f'Marrow Washing & Taoist Lovemaking in {C}',
-        'where': f'{C}, at your location',
+        'where': f'{label}, at your location',
         'intro': (f'Sifu Ajay Kumra travels to {C} to teach <a href="system-shih-shui.html">Shih Shui</a> (bone '
                   f'marrow washing, Xi Sui Gong 洗髓功) and <a href="system-taoist-lovemaking.html">Taoist '
                   f'lovemaking</a> (fang chung shu) privately and in person. He comes to you: lessons take place '
