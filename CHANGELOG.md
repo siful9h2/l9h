@@ -341,3 +341,8 @@
 - SEO (international): Spanish and Portuguese titles of system-taoist-lovemaking now use the searched term: es 'Amor y sexo taoísta: prácticas sexuales | San Diego, CA', pt 'Arte taoista do amor e sexo taoista | San Diego, CA' ('sexo taoista' 1.1K global: Argentina 260, Mexico 110). Both terms were already in the translated description/body.
 - Structured data: Ba Kua Service JSON-LD gains alternateName (Ba Kua Chang, Pa Kua Chang, Bagua Zhang, Baguazhang), names already on the page.
 - Language pages rebuilt (360; lang QA passed); QA passes.
+
+## 2026-12-03 (Thursday run; publish day)
+- Released blog post 'Kung Fu Etiquette: Loyalty, Respect and the Bow' (calendar date 2026-12-03; owner approved 2026-11-01). Post text, blog cards (incl. the Tao Cycle card description that had no translation) and blog chrome missing in el/it translated into all 12 languages.
+- SEO: instructor.html title/og:title 61 -> 58 chars ('... | Santee'); translations re-keyed.
+- Names: zh.json used 詹姆斯·麦克尼尔 in 8 places; now the owner-confirmed 麦克杰模 (CLAUDE.md). teacher-pan.html meta/og/JSON-LD description said McNeil trained with Pan from 1983; now 1984, per the owner's 2026-11-01 ruling and the page body (row 56). Translations updated in all languages.
