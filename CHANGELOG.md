@@ -1,5 +1,8 @@
 # Website changelog
 
+## 2026-12-03
+- Contact form: Netlify notification emails came with Arabic field labels, because Netlify registered the 'inquiry' form from a translated copy of the homepage. The language copies no longer carry data-netlify (build_lang_pages.py strips it), so only the English form defines the labels; translated pages still submit to the same form.
+
 ## 2026-12-02
 - Page speed (owner request, PageSpeed report): photos resized and recompressed, WebP copies served via <picture>, below-the-fold photos lazy-load, hero photo loads first; Google Fonts and i18n.js no longer block rendering; photos cached for a week (_headers). Looks identical. Local Lighthouse on the homepage: mobile 79 -> 99, mobile LCP 5.6 s -> 1.7 s; desktop 98 -> 100. New tool: tools/optimize_images.py.
 - Google Search Console: requested indexing for the 10 new country pages (UK, Canada, Australia, Netherlands, France en/fr, Germany en/de, Brazil en/pt) and a re-crawl of /worldwide; daily quota reached at the 11th. Marked in tools/indexing-queue.md.

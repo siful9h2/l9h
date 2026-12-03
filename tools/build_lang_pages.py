@@ -66,6 +66,9 @@ CLEAN_JS = r"""(L) => {
   document.querySelectorAll('style').forEach(s => { if (s.textContent.indexOf('i18n-pending') > -1) s.remove(); });
   const de = document.documentElement;
   de.classList.remove('i18n-pending'); if (!de.className) de.removeAttribute('class');
+  // Netlify registers a form's field labels from the HTML it finds at deploy. Only the English page may
+  // register "inquiry" (owner, 2026-12-03: notifications came in Arabic). Copies still post to it via form-name.
+  document.querySelectorAll('form[data-netlify]').forEach(fm => { fm.removeAttribute('data-netlify'); fm.removeAttribute('netlify-honeypot'); });
   document.querySelectorAll('.lang-item').forEach(e => e.remove());
   document.querySelectorAll('a[href], form[action]').forEach(e => {
     const at = e.tagName === 'FORM' ? 'action' : 'href';
