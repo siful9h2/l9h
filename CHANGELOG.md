@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-03
+- Google Search Console: requested indexing for the Kung Fu Etiquette post and the 10 Korean/Czech pages (country pages en+ko/cs, Shih Shui, Taoist Lovemaking, worldwide); quota reached at /blog.
 - Contact form: Netlify notification emails came with Arabic field labels, because Netlify registered the 'inquiry' form from a translated copy of the homepage. The language copies no longer carry data-netlify (build_lang_pages.py strips it), so only the English form defines the labels; translated pages still submit to the same form.
 
 ## 2026-12-02
