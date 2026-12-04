@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-03
+- Proposal (photos batch 4): Chiao page portrait replaced with #7 (owner); Shih Shui drawing (#12) above 'Who Can Learn It'; McNeil with steel balls (#14) on Iron Hand; McNeil Ba Kua (#30) also on the Ba Kua page; Ajay with McNeil on the instructor page near the bottom (#2, owner). Ba Kua header already shows #6. #24 (Hsu Tin Ming) on hold. Captions translated.
 - Contact form: Netlify notification emails came with Arabic field labels, because Netlify registered the 'inquiry' form from a translated copy of the homepage. The language copies no longer carry data-netlify (build_lang_pages.py strips it), so only the English form defines the labels; translated pages still submit to the same form.
 
 ## 2026-12-02
