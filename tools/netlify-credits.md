@@ -28,3 +28,6 @@ Bandwidth and requests use a little more; only Netlify's Usage page shows the ex
 
 Cycle Nov 25 - Dec 24: ~255 left if the Nov 26, 28 and 30 deploys ran (was ~270 ). Publishing Mon/Thu/Sat now (~195 a cycle). Next publish Thu Dec 3 (Kung Fu Etiquette post).
 After the Dec 3 publish: ~225 left until Dec 24 (estimate). Next publish Sat Dec 5 if staging has changes.
+| 2026-12-04 (PT) | main@ae09d8a | Extra publish at owner request ("push the updates now"): Meetup link, country titles, Naver file; confirmed live | 15 | ~210 |
+
+After the Dec 4 extra publish: ~210 left until Dec 24 (estimate). Sat Dec 5 publish only if staging has new changes (e.g. photos PR #16 merged).
