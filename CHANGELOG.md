@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-04
+- Naver Search Advisor (South Korea): ownership file navera3a37584b5b10fb85ddb36b7721463b7.html added to the site root (owner downloaded it from Naver). Site tools now skip naver*/google*/seznam* verification files.
 - Meetup group (owner approved, done in his signed-in browser): renamed to 'San Diego Internal Kung Fu, Tai Chi & Qigong'; About text rewritten (spelling fixes: Haumea Lefiti, Chin Cheng-Yen; Santee; free first martial arts class; link to https://l9hkungfu.com); topics: MMA removed, Tai Chi, Qi Gong, Baguazhang, Moving Meditation added. No events yet (owner to give day/time/place).
 - Meetup (owner request): homepage school schema sameAs now includes https://www.meetup.com/san-diego-martial-arts-meetup-group; contact section adds 'Also on Meetup: San Diego Martial Arts Meetup Group' (translated into 12 languages). Owner to add l9hkungfu.com to the Meetup group page.
 

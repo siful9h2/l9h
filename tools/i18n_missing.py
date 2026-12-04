@@ -22,7 +22,7 @@ args = sys.argv[1:]
 out = None
 if '--out' in args:
     i = args.index('--out'); out = args[i + 1]; del args[i:i + 2]
-pages = args or sorted(glob.glob('*.html'))
+pages = args or sorted(f for f in glob.glob('*.html') if not re.match(r'^(naver[0-9a-f]+|google[0-9a-f]+|seznam[\w-]*)\.html$', f))
 langs = {os.path.basename(p)[:-5]: json.load(open(p, encoding='utf-8')) for p in sorted(glob.glob('lang/*.json'))}
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
