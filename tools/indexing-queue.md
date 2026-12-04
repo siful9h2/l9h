@@ -65,6 +65,8 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [x] 2026-11-20 https://l9hkungfu.com/el/system-taoist-lovemaking (new Greek page; live since Nov 20) [2026-11-27: requested]
 - [x] 2026-11-20 https://l9hkungfu.com/el/ (new Greek home; live since Nov 20) [2026-11-27: requested]
 
+- [ ] https://l9hkungfu.com/ (homepage headings + internal martial arts FAQ, after Sat 2026-12-05 publish)
+
 ## Done
 - [x] 2026-11-19 https://l9hkungfu.com/blog-hsing-i-part-3-body-power-and-touch-go-kiss (requested)
 - [x] 2026-11-19 https://l9hkungfu.com/blog (requested)
