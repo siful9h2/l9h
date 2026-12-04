@@ -130,6 +130,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   7. About 7 days after a release, web-search `site:l9hkungfu.com <post slug or title>` to see whether
      Google has indexed it, and include that in the owner summary. If a post isn't indexed after
      14 days, check it for problems and tell the owner.
+- Blog feed (owner, 2026-12-04): feed.xml (RSS) lists published posts; `tools/blog.py release` rebuilds it automatically
+  (or run `python3 tools/blog.py feed`). Blog pages link it in <head>. Submit it once in Naver Search Advisor.
 - Run `python3 tools/blog.py check` before any push that touches HTML; it catches broken links,
   bad JSON-LD, missing sitemap entries, and title/description lengths on blog pages.
 - New posts: build from an existing post in drafts/blog (same template), keep the title under 60

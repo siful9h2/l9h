@@ -85,6 +85,46 @@ def rebuild(c):
     upsert('blog', latest)
     for p in pubs: upsert(p['slug'], p['release'])
     write('sitemap.xml', sm)
+    write_feed(pubs)
+
+def write_feed(pubs):
+    """RSS 2.0 feed of published posts (feed.xml), newest first. Naver, Bing and feed readers pick up new posts from it."""
+    from email.utils import format_datetime
+    items = []
+    for p in reversed(pubs[-20:]):
+        s = read(p['slug'] + '.html')
+        title = html.unescape(re.search(r'<title>([^<]*)</title>', s).group(1)).split(' | ')[0].strip()
+        m = re.search(r'<meta name="description" content="([^"]*)"', s)
+        desc = html.unescape(m.group(1)) if m else ''
+        y, mo, d = map(int, p['release'].split('-'))
+        when = format_datetime(datetime.datetime(y, mo, d, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=-8))))
+        url = f"{SITE}/{p['slug']}"
+        items.append(f"""  <item>
+    <title>{html.escape(title)}</title>
+    <link>{url}</link>
+    <guid isPermaLink="true">{url}</guid>
+    <pubDate>{when}</pubDate>
+    <description>{html.escape(desc)}</description>
+  </item>""")
+    feed = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Little Nine Heaven SoCal Blog</title>
+  <link>{SITE}/blog</link>
+  <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Articles on internal kung fu, Hsing-I, Taoist philosophy and traditional training from Little Nine Heaven SoCal (Sifu Ajay Kumra, Santee, California).</description>
+  <language>en</language>
+{chr(10).join(items)}
+</channel>
+</rss>
+"""
+    write('feed.xml', feed)
+    # Point browsers and crawlers at the feed from the blog index and every published post.
+    tag = '<link rel="alternate" type="application/rss+xml" title="Little Nine Heaven SoCal Blog" href="https://l9hkungfu.com/feed.xml" />'
+    for f in ['blog.html'] + [q['slug'] + '.html' for q in pubs]:
+        h = read(f)
+        if 'application/rss+xml' not in h:
+            write(f, h.replace('<link rel="canonical"', tag + '\n  <link rel="canonical"', 1))
 
 def release(slug, date):
     c = load()
@@ -185,4 +225,5 @@ if __name__ == '__main__':
     elif a[0] == 'check': sys.exit(check())
     elif a[0] == 'indexnow': indexnow(a[1:])
     elif a[0] == 'photos': photos()
+    elif a[0] == 'feed': write_feed(published(load()))
     else: sys.exit(__doc__)
