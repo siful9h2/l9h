@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-04
+- PR #16 (photos batch 4) approved by the owner in chat and merged into staging; goes live with the Sat 2026-12-05 publish. Naver Search Advisor ownership verified by the owner.
 - Extra publish at owner request (main@ae09d8a), confirmed live: Naver file returns 200, homepage shows the Meetup line.
 - Naver Search Advisor (South Korea): ownership file navera3a37584b5b10fb85ddb36b7721463b7.html added to the site root (owner downloaded it from Naver). Site tools now skip naver*/google*/seznam* verification files.
 - Meetup group (owner approved, done in his signed-in browser): renamed to 'San Diego Internal Kung Fu, Tai Chi & Qigong'; About text rewritten (spelling fixes: Haumea Lefiti, Chin Cheng-Yen; Santee; free first martial arts class; link to https://l9hkungfu.com); topics: MMA removed, Tai Chi, Qi Gong, Baguazhang, Moving Meditation added. No events yet (owner to give day/time/place).
