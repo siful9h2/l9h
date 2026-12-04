@@ -68,11 +68,11 @@ FAQ_SHARED = [
 def country_text(C, label=None):
     label = label or C
     return {
-        'title': f'Marrow Washing & Taoist Lovemaking in {C}',
+        'title': f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}',
         'desc': (f'Private, in-person Shih Shui (marrow washing, Xi Sui Gong) and Taoist lovemaking with Sifu Ajay '
                  f'Kumra, who travels to students in {C}.'),
         'eyebrow': f'Private Instruction · {label}',
-        'h1': f'Marrow Washing & Taoist Lovemaking in {C}',
+        'h1': f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}',
         'where': f'{label}, at your location',
         'intro': (f'Sifu Ajay Kumra travels to {C} to teach <a href="system-shih-shui.html">Shih Shui</a> (bone '
                   f'marrow washing, Xi Sui Gong 洗髓功) and <a href="system-taoist-lovemaking.html">Taoist '

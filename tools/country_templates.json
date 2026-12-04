@@ -61,7 +61,7 @@
   "country": {
     "it": [
       "Insegnamento privato · {name}",
-      "Lavaggio del midollo e arte amatoria taoista {in}",
+      "Shih Shui, lavaggio del midollo e arte amatoria taoista {in}",
       "{In}, dove ti trovi",
       "Non sei {in}?",
       "Posso imparare il lavaggio del midollo (Xi Sui Gong) {in}?",
@@ -73,7 +73,7 @@
     ],
     "es": [
       "Enseñanza privada · {name}",
-      "Lavado de médula y artes amatorias taoístas {in}",
+      "Shih Shui (lavado de médula) y amor taoísta {in}",
       "{In}, donde usted esté",
       "¿No está {in}?",
       "¿Puedo aprender lavado de médula (Xi Sui Gong) {in}?",
@@ -85,7 +85,7 @@
     ],
     "el": [
       "Ιδιωτική διδασκαλία · {name}",
-      "Πλύση του μυελού και ταοϊστική τέχνη του έρωτα {in}",
+      "Shih Shui (πλύση του μυελού) και ταοϊστικός έρωτας {in}",
       "{In}, εκεί που βρίσκεστε",
       "Δεν είστε {in};",
       "Μπορώ να μάθω πλύση του μυελού (Xi Sui Gong) {in};",
@@ -97,7 +97,7 @@
     ],
     "zh": [
       "私人教学 · {name}",
-      "{in}学习洗髓功与道家房中术",
+      "{in}学习洗髓功（Shih Shui）与道家房中术",
       "{name}，在您所在之处",
       "不在{name}？",
       "{in}可以学习洗髓功吗？",
@@ -109,7 +109,7 @@
     ],
     "th": [
       "การสอนแบบส่วนตัว · {name}",
-      "เรียนล้างไขกระดูกและศิลปะห้องในแบบเต๋า{in}",
+      "เรียน Shih Shui ล้างไขกระดูกและศิลปะห้องในแบบเต๋า{in}",
       "{in} ณ ที่ที่ท่านอยู่",
       "ไม่ได้อยู่{in}?",
       "เรียนล้างไขกระดูก (ซีสุ่ยกง) {in}ได้ไหม?",
@@ -121,7 +121,7 @@
     ],
     "fr": [
       "Enseignement privé · {name}",
-      "Lavage de la moelle et arts taoïstes de la chambre {in}",
+      "Shih Shui (lavage de la moelle) et amour taoïste {in}",
       "{In}, chez vous",
       "Vous n'êtes pas {in} ?",
       "Puis-je apprendre le lavage de la moelle (Xi Sui Gong) {in} ?",
@@ -133,7 +133,7 @@
     ],
     "de": [
       "Privatunterricht · {name}",
-      "Knochenmarkwaschung und taoistische Liebeskunst {in}",
+      "Shih Shui und taoistische Liebeskunst {in}",
       "{In}, an Ihrem Ort",
       "Nicht {in}?",
       "Kann ich Knochenmarkwaschung (Xi Sui Gong) {in} lernen?",
@@ -145,7 +145,7 @@
     ],
     "pt": [
       "Instrução particular · {name}",
-      "Lavagem da Medula e Artes Taoistas da Alcova {in}",
+      "Shih Shui (Lavagem da Medula) e Sexo Taoista {in}",
       "{In}, onde você estiver",
       "Não está {in}?",
       "Posso aprender a lavagem da medula (Xi Sui Gong) {in}?",
@@ -157,7 +157,7 @@
     ],
     "ru": [
       "Индивидуальное обучение · {name}",
-      "Промывание костного мозга и даосское искусство спальни {in}",
+      "Shih Shui (промывание костного мозга) и даосская любовь {in}",
       "{In}, там, где находитесь вы",
       "Вы не {in}?",
       "Можно ли научиться промыванию костного мозга (Си Суй Гун) {in}?",
@@ -169,7 +169,7 @@
     ],
     "ja": [
       "個人指導 · {name}",
-      "{in}学ぶ洗髄功と道家房中術",
+      "{in}学ぶ洗髄功（Shih Shui）と道家房中術",
       "{name}、あなたのいる場所で",
       "{name}にお住まいではありませんか？",
       "{in}洗髄功（Xi Sui Gong）を学べますか？",
@@ -181,7 +181,7 @@
     ],
     "ar": [
       "تعليم خاص · {name}",
-      "غسل النخاع وفن الحب الطاوي {in}",
+      "Shih Shui (غسل النخاع) وفن الحب الطاوي {in}",
       "{in}، حيث تكون",
       "لست {in}؟",
       "هل يمكنني تعلّم غسل النخاع (شي سوي غونغ) {in}؟",
@@ -193,7 +193,7 @@
     ],
     "hi": [
       "निजी शिक्षा · {name}",
-      "{in} अस्थि-मज्जा प्रक्षालन और ताओ रति-विद्या",
+      "{in} Shih Shui (अस्थि-मज्जा प्रक्षालन) और ताओ रति-विद्या",
       "{in}, आपके अपने स्थान पर",
       "{in} नहीं हैं?",
       "क्या मैं {in} अस्थि-मज्जा प्रक्षालन (शी सुई गोंग) सीख सकता हूँ?",
@@ -205,7 +205,7 @@
     ],
     "ko": [
       "개인 지도 · {name}",
-      "{in} 배우는 세수공과 도교 방중술",
+      "{in} 배우는 세수공(Shih Shui)과 도교 방중술",
       "{name}, 당신이 있는 곳에서",
       "{name}에 계시지 않나요?",
       "{in} 세수공(Xi Sui Gong)을 배울 수 있나요?",
@@ -217,7 +217,7 @@
     ],
     "cs": [
       "Soukromá výuka · {name}",
-      "Praní kostní dřeně a taoistické milování {in}",
+      "Shih Shui (praní kostní dřeně) a taoistické milování {in}",
       "{In}, tam, kde jste",
       "Nejste {in}?",
       "Mohu se naučit praní kostní dřeně (Xi Sui Gong) {in}?",

@@ -348,3 +348,10 @@
 - SEO: instructor.html title/og:title 61 -> 58 chars ('... | Santee'); translations re-keyed.
 - Names: zh.json used 詹姆斯·麦克尼尔 in 8 places; now the owner-confirmed 麦克杰模 (CLAUDE.md). teacher-pan.html meta/og/JSON-LD description said McNeil trained with Pan from 1983; now 1984, per the owner's 2026-11-01 ruling and the page body (row 56). Translations updated in all languages.
 - Publish: rebuilt language pages (372; lang QA passed), merged staging into main and pushed main once (main@c6b733f). Confirmed live: the new post and /blog show 'Kung Fu Etiquette: Loyalty, Respect and the Bow'. Also live now: free-first-class wording (martial arts only), Korean/Czech pages, page-speed work, contact-form fix. IndexNow pinged (empty replies = accepted): the new post, blog, ko/cs system-shih-shui, marrow-washing-south-korea, marrow-washing-czech-republic. update-log rows marked Live 2026-12-03. Credits ~225 until Dec 24 (estimate). Search Console queue: new post and /blog added.
+
+## 2026-12-03 (daily Semrush run, fired Dec 4 UTC; on staging, live with the Sat Dec 5 publish)
+- Semrush: 402 backlinks, 8 keywords, est. traffic 345; Position Tracking 'hsing i' #52 (was #53). Keyword data: lavado de medula (ES) 0, taoist sexual energy 20 US / 240 global, kung fu classes san diego 20.
+- SEO (international): country travel pages' title/og:title/h1 now lead with 'Shih Shui' ('Shih Shui Marrow Washing & Taoist Lovemaking in {country}'; own-language templates updated in all 14 languages, e.g. es 'Shih Shui (lavado de médula) y amor taoísta en España', pt '... e Sexo Taoista no Brasil'). Pages regenerated with tools/build_country_pages.py.
+- SEO (international): Taoist Lovemaking title/og:title '... | San Diego, CA' -> '... | Lessons Worldwide' (translated, 14 languages).
+- SEO (domestic): homepage title 'Internal Kung-Fu & Tai Chi in San Diego | Santee, CA' -> 'Internal Kung Fu & Tai Chi Classes in San Diego | Santee' (translated).
+- Language pages rebuilt (372; lang QA passed); QA passes.
