@@ -38,7 +38,8 @@ except Exception:
 def read(f): return open(f, encoding='utf-8').read()
 def write(f, s): open(f, 'w', encoding='utf-8').write(s)
 def norm(s): return re.sub(r'\s+', ' ', s or '').strip()
-def pages(): return sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in SKIP_FILES)
+def pages(): return sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in SKIP_FILES
+                         and not re.match(r'^(naver[0-9a-f]+|google[0-9a-f]+|seznam[\w-]*)\.html$', f))  # verification files
 def slug_url(f, lang='en'):
     slug = '' if f == 'index.html' else f[:-5]
     return f'{SITE}/{slug}' if lang == 'en' else f'{SITE}/{lang}/{slug}'

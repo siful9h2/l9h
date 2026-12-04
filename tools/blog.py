@@ -115,9 +115,11 @@ def due(date):
     for p in load()['posts']:
         if p['status'] == 'scheduled' and p['release'] <= date: print(p['slug'], p['release'])
 
+VERIFY_RE = re.compile(r'^(naver[0-9a-f]+|google[0-9a-f]+|seznam[\w-]*)\.html$')  # search-engine ownership files, not pages
+
 def check():
     problems = []
-    files = sorted(f for f in os.listdir('.') if f.endswith('.html'))
+    files = sorted(f for f in os.listdir('.') if f.endswith('.html') and not VERIFY_RE.match(f))
     sm = read('sitemap.xml')
     pubs = {p['slug'] for p in published(load())}
     for f in files:
