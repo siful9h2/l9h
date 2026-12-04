@@ -45,6 +45,9 @@
 | sexo taoista (Brazil) | 10 | n/a | Dec 2; 1.1K global (Argentina 260, Vietnam 260, Mexico 110, Russia 70). Spanish/Portuguese Taoist Lovemaking titles now include 'sexo taoísta' / 'sexo taoista'. |
 | shih shui (Germany) | 9,900 | 31% (possible) | Dec 2; related clusters are all Shih Tzu dog searches, so most volume is misspellings. Netherlands: site #4 (2.4K/mo, KD 5). |
 | bagua (US) | 3,600 | 34% | Dec 2; 37.4K global, but mostly feng shui ('bagua map' 4.4K). Not a martial-arts term; keep using 'bagua zhang' (590). |
+| lavado de medula (Spain) | 0 | n/a | Dec 3; 'lavado de medula osea' 20. Spaniards search 'shih shui' (12.1K). Spanish country pages now lead with Shih Shui. |
+| taoist sexual energy | 20 | n/a | Dec 3; 240 global (AU, BE, CA, DE, ES 20 each). 47 variations, mostly Mantak Chia's book titles. Taoist Lovemaking description already says 'conserve sexual energy'. |
+| kung fu classes san diego | 20 | n/a | Dec 3; + 'kung fu classes in san diego' 20. Homepage title now 'Internal Kung Fu & Tai Chi Classes in San Diego \| Santee'. |
 
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
