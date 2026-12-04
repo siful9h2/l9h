@@ -1,5 +1,8 @@
 # Website changelog
 
+## 2026-12-04
+- Meetup (owner request): homepage school schema sameAs now includes https://www.meetup.com/san-diego-martial-arts-meetup-group; contact section adds 'Also on Meetup: San Diego Martial Arts Meetup Group' (translated into 12 languages). Owner to add l9hkungfu.com to the Meetup group page.
+
 ## 2026-12-03
 - Google Search Console: requested indexing for the Kung Fu Etiquette post and the 10 Korean/Czech pages (country pages en+ko/cs, Shih Shui, Taoist Lovemaking, worldwide); quota reached at /blog.
 - Proposal (photos batch 4): Chiao page portrait replaced with #7 (owner); Shih Shui drawing (#12) above 'Who Can Learn It'; McNeil with steel balls (#14) on Iron Hand; McNeil Ba Kua (#30) also on the Ba Kua page; Ajay with McNeil on the instructor page near the bottom (#2, owner). Ba Kua header already shows #6. #24 (Hsu Tin Ming) on hold. Captions translated.
@@ -356,3 +359,4 @@
 - SEO (international): Taoist Lovemaking title/og:title '... | San Diego, CA' -> '... | Lessons Worldwide' (translated, 14 languages).
 - SEO (domestic): homepage title 'Internal Kung-Fu & Tai Chi in San Diego | Santee, CA' -> 'Internal Kung Fu & Tai Chi Classes in San Diego | Santee' (translated).
 - Language pages rebuilt (372; lang QA passed); QA passes.
+- Follow-up (owner said go ahead, 2026-12-04): country-page Google titles over 60 characters shortened. English titles that would pass 60 now use 'Shih Shui & Taoist Lovemaking in {country}' (UK, Netherlands, Czech Republic; headings keep the full wording; rule built into tools/build_country_pages.py, with the short title's translation taken from the local heading). Greek 'Shih Shui (πλύση μυελού) και ταοϊστικός έρωτας στην Ελλάδα', Czech 'Shih Shui a taoistické milování v České republice', Italian 'Shih Shui, lavaggio del midollo e amore taoista in Italia'. All country titles now 60 characters or less. Language pages rebuilt; QA passes.

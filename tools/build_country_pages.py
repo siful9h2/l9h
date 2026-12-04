@@ -68,7 +68,10 @@ FAQ_SHARED = [
 def country_text(C, label=None):
     label = label or C
     return {
-        'title': f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}',
+        # Google title: the h1 wording, or a shorter form when it would pass 60 characters ('the United Kingdom')
+        'title': (f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}'
+                  if len(f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}') <= 60
+                  else f'Shih Shui & Taoist Lovemaking in {C}'),
         'desc': (f'Private, in-person Shih Shui (marrow washing, Xi Sui Gong) and Taoist lovemaking with Sifu Ajay '
                  f'Kumra, who travels to students in {C}.'),
         'eyebrow': f'Private Instruction · {label}',
@@ -286,6 +289,9 @@ def write_translations():
             if sec == 'html' and tags(val) != tags(key): raise ValueError(f'{c["slug"]}/{L}: tag mismatch in template')
             if '{' in val: raise ValueError(f'{c["slug"]}/{L}: unfilled placeholder in {val!r}')
             packs[L][sec][norm(key)] = val; n += 1
+        t = country_text(en_in(c), c['name'])
+        if t['title'] != t['h1']:  # short English title: its translation is the (already short) local h1
+            packs[L]['strings'][norm(t['title'])] = packs[L]['strings'][norm(t['h1'])]
     for L, P in packs.items():
         open(os.path.join(ROOT, 'lang', f'{L}.json'), 'w', encoding='utf-8').write(
             json.dumps(P, ensure_ascii=False, separators=(',', ':')))
