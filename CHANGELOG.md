@@ -365,3 +365,9 @@
 - SEO (domestic): homepage title 'Internal Kung-Fu & Tai Chi in San Diego | Santee, CA' -> 'Internal Kung Fu & Tai Chi Classes in San Diego | Santee' (translated).
 - Language pages rebuilt (372; lang QA passed); QA passes.
 - Follow-up (owner said go ahead, 2026-12-04): country-page Google titles over 60 characters shortened. English titles that would pass 60 now use 'Shih Shui & Taoist Lovemaking in {country}' (UK, Netherlands, Czech Republic; headings keep the full wording; rule built into tools/build_country_pages.py, with the short title's translation taken from the local heading). Greek 'Shih Shui (πλύση μυελού) και ταοϊστικός έρωτας στην Ελλάδα', Czech 'Shih Shui a taoistické milování v České republice', Italian 'Shih Shui, lavaggio del midollo e amore taoista in Italia'. All country titles now 60 characters or less. Language pages rebuilt; QA passes.
+
+## 2026-12-04 (daily Semrush run, Fri; on staging, live with the Sat Dec 5 publish)
+- Semrush: 10 organic keywords (was 8), est. traffic 349, 404 backlinks; Position Tracking 'hsing i' #52 (unchanged). New: Brazil 'shih shui' #45/#47 with /pt/system-shih-shui (27.1K/mo). Keyword data: lavagem da medula (BR) 0, taoist sexual practices (UK) 50, chen tai chi (US) 880 KD 11.
+- SEO (international): Shih Shui and Taoist Lovemaking pages get a new Q&A, 'Can I learn ... outside the United States?' (visible + FAQPage JSON-LD): Sifu Ajay travels to any country, in person only, no video/online lessons, arranged by email via the contact form or info@l9hkungfu.com (all facts from CLAUDE.md). Translated into all 14 languages (incl. ko/cs, focus pages).
+- SEO (domestic): Chen Tai-Chi Service JSON-LD alternateName: Chen Tai Chi, Chen style Tai Chi, Chen style Taijiquan.
+- Language pages rebuilt (372; lang QA passed); QA passes.

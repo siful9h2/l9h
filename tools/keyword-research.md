@@ -48,6 +48,9 @@
 | lavado de medula (Spain) | 0 | n/a | Dec 3; 'lavado de medula osea' 20. Spaniards search 'shih shui' (12.1K). Spanish country pages now lead with Shih Shui. |
 | taoist sexual energy | 20 | n/a | Dec 3; 240 global (AU, BE, CA, DE, ES 20 each). 47 variations, mostly Mantak Chia's book titles. Taoist Lovemaking description already says 'conserve sexual energy'. |
 | kung fu classes san diego | 20 | n/a | Dec 3; + 'kung fu classes in san diego' 20. Homepage title now 'Internal Kung Fu & Tai Chi Classes in San Diego \| Santee'. |
+| lavagem da medula (Brazil) | 0 | n/a | Dec 4; 'lavagem da medula óssea' 0. Brazilians search 'shih shui' (27.1K/mo, KD 37); site now #45/#47 there with /pt/system-shih-shui. |
+| taoist sexual practices (UK) | 50 | n/a | Dec 4; 900 global (US 320, India 170, UK 50, AU 40, FR 40). + 'taoist sexual energy practices' 20, 'taoist sexual practices book' 20. |
+| chen tai chi | 880 | 11% (very easy) | Dec 4; informational; 2.8K global (UK 260, CA 170, DE 170). + 'tai chi chen style' 390 (KD 8), 'chen style tai chi chuan' 320 (KD 9). Chen Tai-Chi Service JSON-LD now lists Chen Tai Chi / Chen style Tai Chi / Chen style Taijiquan. |
 
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
