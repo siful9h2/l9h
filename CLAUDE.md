@@ -179,6 +179,12 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   requires a visitable location. The address still never goes on the website. The newer duplicate (13090909771712720109,
   service-area only) is to be removed; "Remove business" only takes it off the account and leaves it on Maps, so ask
   Google support to remove or merge it as a duplicate instead.
+- How to describe the internal arts (owner, 2026-12-04): there are FOUR classic internal arts: tai chi, Hsing-I (Xing Yi),
+  Ba Kua and Little Nine Heaven (the least known; once thought to be a dead system, kept alive by Grandmaster Chiao Chang-Hung,
+  Master James McNeil and Sifu Ajay Kumra). All four contain the same components: each can be practiced slow or fast and
+  applied softly (yielding) or directly. NEVER contrast them as opposites (e.g. "tai chi is soft/slow, Xing Yi is fast/direct").
+  The difference is which expression each system EMPHASIZES (tai chi: softness, continuity, spiral; Hsing-I: direct, linear
+  expression; Ba Kua: turning and changing).
 - Little Nine Heaven is NOT the parent of the other arts: Hsing-I, Ba Kua, Chen Tai-Chi, Splashing Hands etc. are separate
   systems taught in addition to L9H (owner correction 2026-11-01). Don't describe L9H as their root or trunk.
 - Lineage rulings (owner, 2026-11-01), use these when newsletters disagree: Master Hsu died October 1983;
