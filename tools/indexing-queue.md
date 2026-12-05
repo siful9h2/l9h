@@ -6,7 +6,7 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 
 ## To request
 - [x] 2026-12-03 https://l9hkungfu.com/blog-kung-fu-etiquette-loyalty-respect (new blog post; live 2026-12-03, IndexNow pinged) [2026-12-03: requested]
-- [ ] 2026-12-03 https://l9hkungfu.com/blog (new post listed; live 2026-12-03, IndexNow pinged)
+- [x] 2026-12-03 https://l9hkungfu.com/blog (new post listed; live 2026-12-03, IndexNow pinged) [2026-12-04: requested]
 - [x] 2026-12-01 https://l9hkungfu.com/ko/marrow-washing-south-korea (Korean/Czech; submit after the Thu 2026-12-03 publish) [2026-12-03: requested]
 - [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-south-korea (Korean/Czech; submit after the Thu 2026-12-03 publish) [2026-12-03: requested]
 - [x] 2026-12-01 https://l9hkungfu.com/cs/marrow-washing-czech-republic (Korean/Czech; submit after the Thu 2026-12-03 publish) [2026-12-03: requested]
@@ -28,13 +28,13 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [x] 2026-12-01 https://l9hkungfu.com/pt/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
 - [x] 2026-12-01 https://l9hkungfu.com/marrow-washing-brazil (new country page; live 2026-12-01, IndexNow pinged) [2026-12-02: requested]
 - [x] 2026-11-30 https://l9hkungfu.com/worldwide (re-crawl: title now '... Lessons Worldwide'; now linked from homepage and instructor page) [2026-12-02: requested]
-- [ ] 2026-11-30 https://l9hkungfu.com/ (re-crawl: FAQ links to the worldwide page)
-- [ ] 2026-11-30 https://l9hkungfu.com/instructor (re-crawl: links to the worldwide page)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-shih-shui (re-crawl: new title, h1 and description for worldwide students)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: new h1, Taoist sex wording; Nov 30: sacred sexuality and mantra Q&A added)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-ba-kua (re-crawl: h1 adds Pa Kua Chang / Bagua Zhang)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-chen-tai-chi (re-crawl: h1 adds Chen Style Tai Chi)
-- [ ] 2026-11-28 https://l9hkungfu.com/system-chi-kung (re-crawl: h1 now Chi-Kung (Qigong))
+- [ ] 2026-11-30 https://l9hkungfu.com/ (re-crawl: FAQ links to the worldwide page) [submit after the Sat 2026-12-05 publish: page changes then]
+- [ ] 2026-11-30 https://l9hkungfu.com/instructor (re-crawl: links to the worldwide page) [submit after the Sat 2026-12-05 publish: page changes then]
+- [ ] 2026-11-28 https://l9hkungfu.com/system-shih-shui (re-crawl: new title, h1 and description for worldwide students) [submit after the Sat 2026-12-05 publish: page changes then]
+- [ ] 2026-11-28 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: new h1, Taoist sex wording; Nov 30: sacred sexuality and mantra Q&A added) [submit after the Sat 2026-12-05 publish: page changes then]
+- [ ] 2026-11-28 https://l9hkungfu.com/system-ba-kua (re-crawl: h1 adds Pa Kua Chang / Bagua Zhang) [submit after the Sat 2026-12-05 publish: page changes then]
+- [x] 2026-11-28 https://l9hkungfu.com/system-chen-tai-chi (re-crawl: h1 adds Chen Style Tai Chi) [2026-12-04: requested]
+- [x] 2026-11-28 https://l9hkungfu.com/system-chi-kung (re-crawl: h1 now Chi-Kung (Qigong)) [2026-12-04: requested]
 - [x] 2026-11-26 https://l9hkungfu.com/blog-tao-cycle-of-life-and-five-elements (new post, published Nov 26) [2026-11-27: requested]
 - [x] 2026-11-26 https://l9hkungfu.com/blog (re-crawl: Tao post added) [2026-11-27: requested (re-crawl)]
 - [x] 2026-11-24 https://l9hkungfu.com/system-shih-shui (re-crawl: Xi Sui Gong wording) [2026-11-27: requested (re-crawl)]
@@ -47,11 +47,11 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [x] 2026-11-20 https://l9hkungfu.com/es/marrow-washing-spain (travel page; requested 2026-11-24 PT, IndexNow pinged)
 - [x] 2026-11-20 https://l9hkungfu.com/es/marrow-washing-mexico (travel page; requested 2026-11-24 PT, IndexNow pinged)
 - [x] 2026-11-20 https://l9hkungfu.com/worldwide (travel page; requested 2026-11-24 PT, IndexNow pinged)
-- [ ] 2026-11-19 https://l9hkungfu.com/blog-hsing-i-part-4-five-elements-and-horse-form (new post, published Nov 19)
+- [x] 2026-11-19 https://l9hkungfu.com/blog-hsing-i-part-4-five-elements-and-horse-form (new post, published Nov 19) [2026-12-04: already on Google]
 - [x] 2026-11-19 https://l9hkungfu.com/blog (re-crawl: Part 4 added) [2026-11-27: requested (re-crawl)]
-- [ ] 2026-11-19 https://l9hkungfu.com/system-little-nine-heaven (heading changed)
-- [ ] 2026-11-19 https://l9hkungfu.com/zh/system-hsing-i (new Chinese page)
-- [ ] 2026-11-19 https://l9hkungfu.com/es/system-chen-tai-chi (new Spanish page)
+- [x] 2026-11-19 https://l9hkungfu.com/system-little-nine-heaven (heading changed) [2026-12-04: requested]
+- [x] 2026-11-19 https://l9hkungfu.com/zh/system-hsing-i (new Chinese page) [2026-12-04: already on Google]
+- [x] 2026-11-19 https://l9hkungfu.com/es/system-chen-tai-chi (new Spanish page) [2026-12-04: already on Google]
 - [x] 2026-11-20 https://l9hkungfu.com/zh/system-shih-shui (focus page, Chinese; already live, submit first)
 - [x] 2026-11-20 https://l9hkungfu.com/zh/system-taoist-lovemaking (focus page, Chinese; already live, submit first) [2026-11-27: requested]
 - [x] 2026-11-20 https://l9hkungfu.com/th/system-shih-shui (focus page, Thai; already live, submit first)
