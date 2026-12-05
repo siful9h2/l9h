@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-04
+- Google duplicate profile (13090909771712720109, service-area 'Health consultant') reported on Google Maps as a duplicate of the Woodglen Vista Dr listing, at owner's request. Bing Places set up (both profiles imported; duplicate kept in account, not deleted, because deletion leaves it live); owner to ask Bing support Monday.
 - Seznam Webmaster (Czech Republic): owner signed in; site https://l9hkungfu.com/ added and seznam-wmt verification meta tag put in index.html <head>. Verify after it is live (don't generate a new tag: it would invalidate this one).
 - Calendar: owner moved the Tantra post first (Dec 10); What Makes a Kung Fu Master moves to Dec 17.
 - Owner correction: Taoist lovemaking is always taught to partners, never single. Fixed the lovemaking page FAQ and 'who studies it' text, the shared travel-page FAQ (Shih Shui alone or as a couple; lovemaking always partnered), and the Tantra post; all translated (14 languages). Rule added to CLAUDE.md. PR #14 (Taoist Lovemaking vs Tantra) approved and merged; scheduled for Dec 17.
