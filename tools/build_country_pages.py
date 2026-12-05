@@ -320,7 +320,10 @@ def main():
           HUB['area'])
     for c in DATA:
         t = country_text(en_in(c), c['name'])
-        build(page_name(c['slug']), t, f'<p>{ELSEWHERE}</p>', t['area'])
+        # Link every other country page too (Semrush: travel pages had only one incoming internal link).
+        others = '\n'.join(f'          <li><a href="{page_name(s)}">{C}</a></li>'
+                           for s, C, _ in sorted(COUNTRIES, key=lambda x: x[1]) if s != c['slug'])
+        build(page_name(c['slug']), t, f'<p>{ELSEWHERE}</p>\n        <ul class="country-list">\n{others}\n        </ul>', t['area'])
     write_translations()
     update_sitemap()
     print('next: python3 tools/build_lang_pages.py')
