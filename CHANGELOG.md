@@ -379,3 +379,9 @@
 - SEO (international): Shih Shui and Taoist Lovemaking pages get a new Q&A, 'Can I learn ... outside the United States?' (visible + FAQPage JSON-LD): Sifu Ajay travels to any country, in person only, no video/online lessons, arranged by email via the contact form or info@l9hkungfu.com (all facts from CLAUDE.md). Translated into all 14 languages (incl. ko/cs, focus pages).
 - SEO (domestic): Chen Tai-Chi Service JSON-LD alternateName: Chen Tai Chi, Chen style Tai Chi, Chen style Taijiquan.
 - Language pages rebuilt (372; lang QA passed); QA passes.
+
+## 2026-12-05 (Saturday run; publish day)
+- Translations: six older blog posts (Hsing-I Parts 1-4, The Tao: Cycle of Life, Why the Internal Arts Are Taught in Person) had no Italian or Greek text, so the /it/ and /el/ versions (listed in the sitemap) showed English. ~128 strings/html blocks per language added to lang/it.json and lang/el.json (tags checked).
+- Greek fix: 'Devastating Style of Hsing-I' was rendered 'καταλυτικό' (catalytic) in 15 places; now 'συντριπτικό'.
+- SEO (international): Shih Shui meta/og/JSON-LD description now 'Shih Shui (Xi Sui Jing / Xi Sui Gong, bone marrow washing): ... taught in person anywhere in the world.' (Xi Sui Jing ~480/mo global; owner confirmed the name 2026-12-01). Translated into all 14 languages.
+- update-log rows 119-122 marked Live 2026-12-04 (they went out with the Dec 4 extra publish).
