@@ -60,7 +60,7 @@ FAQ_SHARED = [
     ("Are lessons available online?",
      "No. Shih Shui and Taoist lovemaking are taught in person only, so every detail can be corrected."),
     ("Do I need a partner?",
-     "No. Men and women study these practices, as a couple or single."),
+     "For Shih Shui, no: men and women study it on their own or as a couple. Taoist lovemaking is always taught to partners who study it together."),
     ("How is a visit arranged?",
      "By email, individually. Write through the contact form or to info@l9hkungfu.com with where you are and what you would like to learn."),
 ]

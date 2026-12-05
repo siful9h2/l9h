@@ -1,6 +1,7 @@
 # Website changelog
 
 ## 2026-12-04
+- Owner correction: Taoist lovemaking is always taught to partners, never single. Fixed the lovemaking page FAQ and 'who studies it' text, the shared travel-page FAQ (Shih Shui alone or as a couple; lovemaking always partnered), and the Tantra post; all translated (14 languages). Rule added to CLAUDE.md. PR #14 (Taoist Lovemaking vs Tantra) approved and merged; scheduled for Dec 17.
 - Blog: three owner-approved posts added to drafts/blog and the calendar: What Is Internal Kung Fu? (Dec 24), Tai Chi vs Qigong (Dec 31), Xing Yi vs Tai Chi (Jan 7). Comparison tables from the review doc rendered as bullet lists (the blog template has no table style). Test release in a scratch copy passed QA.
 - CLAUDE.md: owner's rule on describing the internal arts (four classic arts incl. Little Nine Heaven; same components, difference is emphasis, never opposites). Blog drafts doc updated accordingly (Post 3 rewritten).
 - Semrush Site Audit (Nov 30 crawl) reviewed: each travel page now links to every other country page (fixes 'only one incoming internal link'). Not changed: low word count/text ratio = Japanese/Chinese/Thai pages (Semrush counts words by spaces); unminified JS/CSS (two small files, negligible); duplicate H1/title on country pages (harmless).
