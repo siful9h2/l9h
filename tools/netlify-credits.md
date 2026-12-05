@@ -31,3 +31,6 @@ After the Dec 3 publish: ~225 left until Dec 24 (estimate). Next publish Sat Dec
 | 2026-12-04 (PT) | main@ae09d8a | Extra publish at owner request ("push the updates now"): Meetup link, country titles, Naver file; confirmed live | 15 | ~210 |
 
 After the Dec 4 extra publish: ~210 left until Dec 24 (estimate). Sat Dec 5 publish only if staging has new changes (e.g. photos PR #16 merged).
+| 2026-12-05 | main@ce1b65f | Pushed (Sat publish: photos batch 4, RSS feed, homepage headings/FAQ, travel-page links, partners correction, it/el blog translations, Shih Shui description); live check pending (site not reachable from this run) | 15 | ~195 |
+
+After the Dec 5 publish: ~195 left until Dec 24 (estimate, if the deploy ran). Next publish Mon Dec 7 if staging has changes; Thu Dec 10 releases the Tantra post.
