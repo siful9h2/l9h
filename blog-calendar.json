@@ -55,11 +55,11 @@
     },
     {
       "slug": "blog-what-makes-a-kung-fu-master",
-      "release": "2026-12-10",
+      "release": "2026-12-17",
       "status": "scheduled",
       "topic": "What makes a master; McNeil's daily training schedule",
       "source": "L9H newsletter, May 2018 (Vol 11, Issue 5)",
-      "approved": "2026-11-01, owner read the full text and approved (Pan/Chin death ages left out); credit Sifu McNeil"
+      "approved": "2026-11-01, owner read the full text and approved (Pan/Chin death ages left out); credit Sifu McNeil; moved to Dec 17 to make room for the Tantra post (owner, 2026-12-04)"
     },
     {
       "slug": "blog-what-is-internal-kung-fu",
@@ -87,11 +87,11 @@
     },
     {
       "slug": "blog-taoist-lovemaking-vs-tantra",
-      "release": "2026-12-17",
+      "release": "2026-12-10",
       "status": "scheduled",
       "topic": "Taoist lovemaking vs tantra: older, deeper, more refined",
       "source": "Original post by Sifu Ajay Kumra (drafted by Claude), PR #14",
-      "approved": "2026-12-04, owner read the full text in the review doc and approved; correction: Taoist lovemaking is always taught to partners (never single)"
+      "approved": "2026-12-04, owner read the full text in the review doc and approved; correction: Taoist lovemaking is always taught to partners (never single); owner moved it first, to Dec 10 (2026-12-04)"
     }
   ]
 }
