@@ -13,12 +13,34 @@
 - [Ba Kua (Baguazhang)](https://l9hkungfu.com/system-ba-kua)
 - [Chi-Kung (Qigong) and Taoist healing](https://l9hkungfu.com/system-chi-kung)
 - [Little Nine Heaven](https://l9hkungfu.com/system-little-nine-heaven)
-- [Shih Shui (bone marrow washing)](https://l9hkungfu.com/system-shih-shui)
+- [Shih Shui (bone marrow washing; also called Xi Sui Gong or Xi Sui Jing)](https://l9hkungfu.com/system-shih-shui)
 - [Splashing Hands](https://l9hkungfu.com/system-splashing-hands)
 - [Tzu Men Chuan (Zimenquan)](https://l9hkungfu.com/system-tzu-men-chuan)
 - [Iron Hand](https://l9hkungfu.com/system-iron-hand)
 - [Taoist Meditation](https://l9hkungfu.com/system-taoist-meditation)
-- [Taoist Lovemaking](https://l9hkungfu.com/system-taoist-lovemaking)
+- [Taoist Lovemaking (fang chung shu)](https://l9hkungfu.com/system-taoist-lovemaking): always taught to partners who study it together
+
+## Lessons worldwide
+Shih Shui and Taoist lovemaking are also taught outside the United States: Sifu Ajay Kumra travels to any country to teach in person at the student's location. Lessons are in person only; there are no video or online lessons. Visits are arranged by email through the contact form or info@l9hkungfu.com.
+- [Shih Shui and Taoist lovemaking worldwide](https://l9hkungfu.com/worldwide)
+- [Thailand](https://l9hkungfu.com/marrow-washing-thailand)
+- [China](https://l9hkungfu.com/marrow-washing-china)
+- [Greece](https://l9hkungfu.com/marrow-washing-greece)
+- [Italy](https://l9hkungfu.com/marrow-washing-italy)
+- [Spain](https://l9hkungfu.com/marrow-washing-spain)
+- [Mexico](https://l9hkungfu.com/marrow-washing-mexico)
+- [United Kingdom](https://l9hkungfu.com/marrow-washing-united-kingdom)
+- [Canada](https://l9hkungfu.com/marrow-washing-canada)
+- [Australia](https://l9hkungfu.com/marrow-washing-australia)
+- [Netherlands](https://l9hkungfu.com/marrow-washing-netherlands)
+- [France](https://l9hkungfu.com/marrow-washing-france)
+- [Germany](https://l9hkungfu.com/marrow-washing-germany)
+- [Brazil](https://l9hkungfu.com/marrow-washing-brazil)
+- [South Korea](https://l9hkungfu.com/marrow-washing-south-korea)
+- [Czech Republic](https://l9hkungfu.com/marrow-washing-czech-republic)
+
+## Other languages
+The site is available in Chinese, Spanish, French, German, Portuguese, Russian, Japanese, Thai, Arabic, Hindi, Italian and Greek, with the same page names under a language folder (for example https://l9hkungfu.com/es/system-shih-shui). Korean and Czech versions cover the international pages (for example https://l9hkungfu.com/ko/system-shih-shui).
 
 ## Teachers in the lineage
 - [Master James McNeil](https://l9hkungfu.com/teacher-mcneil)
@@ -30,3 +52,4 @@
 
 ## Blog
 - [Blog](https://l9hkungfu.com/blog): articles on Hsing-I and the internal arts, many adapted from Sifu James W. McNeil's newsletters
+- [Blog RSS feed](https://l9hkungfu.com/feed.xml)
