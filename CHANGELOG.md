@@ -386,3 +386,10 @@
 - SEO (international): Shih Shui meta/og/JSON-LD description now 'Shih Shui (Xi Sui Jing / Xi Sui Gong, bone marrow washing): ... taught in person anywhere in the world.' (Xi Sui Jing ~480/mo global; owner confirmed the name 2026-12-01). Translated into all 14 languages.
 - update-log rows 119-122 marked Live 2026-12-04 (they went out with the Dec 4 extra publish).
 - Publish: rebuilt language pages (384; lang QA passed), merged staging into main and pushed main once (main@ce1b65f). Also went out: photos batch 4 (PR #16), RSS feed, homepage keyword headings + 'What are internal martial arts?' FAQ, travel pages linking each other, 'Can I learn outside the US?' Q&A, partners-only correction for Taoist lovemaking, Chen alternateName, Seznam/Naver verification. Live check and IndexNow pings pending: the live site and WebFetch were not reachable from this run (proxy 403; permission prompt unanswered); owner asked to check Netlify's Deploys tab. update-log rows marked Live 2026-12-05. Credits ~195 until Dec 24 (estimate). Search Console queue updated.
+
+## 2026-12-06 (daily Semrush run, Sun; on staging, live with the Mon Dec 7 publish)
+- Semrush: 11 organic keywords (was 10), est. traffic 349, 408 backlinks (was 404); US 'hsing-i' #46, Brazil 'shih shui' #45/#47 (unchanged). Keyword data: shih shui (FR) 4.4K KD 31; tai chi chuan (US) 1.3K KD 28.
+- Content fix: Taoist Lovemaking fact box 'Open To: Adult men and women, single or partnered' -> 'Adult partners who study it together' (owner rule 2026-12-04; the earlier fix missed this box). 14 languages.
+- SEO (international): Taoist Lovemaking h2 'Taoist Lovemaking in San Diego (Santee)' -> 'Taoist Lovemaking in San Diego and Worldwide' (14 languages).
+- SEO (domestic): Chen Tai-Chi meta/og/JSON-LD description 'Chen style Tai Chi' -> 'Chen style Tai Chi Chuan' (translations re-keyed).
+- Language pages rebuilt (384; lang QA passed); QA passes.

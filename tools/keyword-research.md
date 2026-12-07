@@ -52,6 +52,8 @@
 | taoist sexual practices (UK) | 50 | n/a | Dec 4; 900 global (US 320, India 170, UK 50, AU 40, FR 40). + 'taoist sexual energy practices' 20, 'taoist sexual practices book' 20. |
 | chen tai chi | 880 | 11% (very easy) | Dec 4; informational; 2.8K global (UK 260, CA 170, DE 170). + 'tai chi chen style' 390 (KD 8), 'chen style tai chi chuan' 320 (KD 9). Chen Tai-Chi Service JSON-LD now lists Chen Tai Chi / Chen style Tai Chi / Chen style Taijiquan. |
 
+| shih shui (France) | 4,400 | 31% (possible) | Dec 6; informational; French page title already leads with 'Shih Shui, lavage de la moelle'. |
+| tai chi chuan | 1,300 | 28% (easy) | Dec 6; commercial; 30.8K global (Brazil 14.8K, France 3.6K, Italy 2.4K, Argentina 1.9K). + 'tai chi chuan for beginners' 1.3K (KD 37), 'meaning of tai chi chuan' 880. Chen Tai-Chi description now says 'Tai Chi Chuan'. |
 First US ranking (Nov 23-25): hsing-i #46 / hsing i #48 (system-hsing-i); 375 backlinks (Nov 24).
 Site audit (29 pages): health 95%; 23 invalid structured-data items (Course markup missing fields; fixed 2026-11-02
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);
