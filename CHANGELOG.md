@@ -410,3 +410,10 @@
 - SEO (AI search): llms.txt adds a 'Lessons worldwide' section (worldwide page + 15 country pages; in person only, any country, arranged by email), Shih Shui's other names (Xi Sui Gong / Xi Sui Jing), Taoist lovemaking taught to partners, the language versions and the RSS feed. Facts from CLAUDE.md only.
 - Language pages rebuilt (384; lang QA passed); QA passes.
 - Publish: merged staging into main and pushed once (main@a4fe35b). Confirmed live (llms.txt 'Lessons worldwide' section and the Shih Shui blog link served). update-log rows 138-142 marked Live 2026-12-07. Credits ~180 until Dec 24 (estimate). Search Console queue: Shih Shui, Taoist Lovemaking, Chen Tai-Chi re-crawls added.
+
+## 2026-12-07 (daily Semrush run, Mon afternoon; on staging, live with the Thu Dec 10 publish)
+- Semrush not read: it showed "too many active sessions" (the owner is also signed in on his Android phone). Did not terminate his phone session; owner told.
+- Search Console (Monday check, 28 days to Dec 5): 9 clicks, 344 impressions, avg position 18.1; 49 countries (US 170, Brazil 15, Japan 14, France 13, UK 11, Taiwan 10). Queries: shih shui 26 impr. at #14.6; 許鴻基 #4.8; 小九天 #10; Russian 'фан джун шу' #9 and 'фан чжун шу' #13; 'chen tai chi near me' #5, 'tai chi near me' #7.
+- SEO (international): Russian Taoist Lovemaking title 'Фан Чжун Шу: даосское искусство любви | Уроки по всему миру'; description adds 'фан джун шу'.
+- SEO (international): Chinese Master Hsu title adds traditional 許鴻基 (title only).
+- Language pages rebuilt (384; lang QA passed); QA passes.
