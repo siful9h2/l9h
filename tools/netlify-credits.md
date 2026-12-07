@@ -34,3 +34,6 @@ After the Dec 4 extra publish: ~210 left until Dec 24 (estimate). Sat Dec 5 publ
 | 2026-12-05 | main@ce1b65f | Pushed (Sat publish: photos batch 4, RSS feed, homepage headings/FAQ, travel-page links, partners correction, it/el blog translations, Shih Shui description); live check pending (site not reachable from this run) | 15 | ~195 |
 
 After the Dec 5 publish: ~195 left until Dec 24 (estimate, if the deploy ran). Next publish Mon Dec 7 if staging has changes; Thu Dec 10 releases the Tantra post.
+| 2026-12-07 | main@a4fe35b | Published (Mon publish: lovemaking partners fact box, worldwide h2, Chen 'Tai Chi Chuan', blog link on Shih Shui/Taoist Lovemaking, llms.txt worldwide section); confirmed live. Dec 5 publish also confirmed live (feed.xml served) | 15 | ~180 |
+
+After the Dec 7 publish: ~180 left until Dec 24 (estimate). Next publish Thu Dec 10 (Taoist Lovemaking vs Tantra post).

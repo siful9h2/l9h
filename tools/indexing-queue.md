@@ -5,6 +5,9 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-07 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: fact box now 'adult partners', h2 'San Diego and Worldwide', link to the in-person blog post; live 2026-12-07; IndexNow not reachable from this run)
+- [ ] 2026-12-07 https://l9hkungfu.com/system-shih-shui (re-crawl: link to the in-person blog post; live 2026-12-07)
+- [ ] 2026-12-07 https://l9hkungfu.com/system-chen-tai-chi (re-crawl: description says 'Tai Chi Chuan'; live 2026-12-07)
 - [x] 2026-12-03 https://l9hkungfu.com/blog-kung-fu-etiquette-loyalty-respect (new blog post; live 2026-12-03, IndexNow pinged) [2026-12-03: requested]
 - [x] 2026-12-03 https://l9hkungfu.com/blog (new post listed; live 2026-12-03, IndexNow pinged) [2026-12-04: requested]
 - [x] 2026-12-01 https://l9hkungfu.com/ko/marrow-washing-south-korea (Korean/Czech; submit after the Thu 2026-12-03 publish) [2026-12-03: requested]
