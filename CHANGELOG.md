@@ -393,3 +393,6 @@
 - SEO (international): Taoist Lovemaking h2 'Taoist Lovemaking in San Diego (Santee)' -> 'Taoist Lovemaking in San Diego and Worldwide' (14 languages).
 - SEO (domestic): Chen Tai-Chi meta/og/JSON-LD description 'Chen style Tai Chi' -> 'Chen style Tai Chi Chuan' (translations re-keyed).
 - Language pages rebuilt (384; lang QA passed); QA passes.
+
+## 2026-12-06
+- Search Console: requested indexing for 10 URLs (homepage, instructor, Shih Shui, Taoist lovemaking, Ba Kua, de/worldwide, it/el Hsing-I Part 1, it/el Tao post). Queue now clear except the Naver RSS submission.
