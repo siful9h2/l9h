@@ -73,9 +73,9 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [x] 2026-12-05 https://l9hkungfu.com/el/blog-hsing-i-part-1-origins-and-eight-fundamentals (now in Greek; was English text) [2026-12-06: requested]
 - [x] 2026-12-05 https://l9hkungfu.com/it/blog-tao-cycle-of-life-and-five-elements (now in Italian) [2026-12-06: requested]
 - [x] 2026-12-05 https://l9hkungfu.com/el/blog-tao-cycle-of-life-and-five-elements (now in Greek) [2026-12-06: requested]
-- [ ] 2026-12-05 https://l9hkungfu.com/feed.xml is new: submit in Naver Search Advisor (Requests > RSS), not Search Console
 
 ## Done
+- [x] 2026-12-07 https://l9hkungfu.com/feed.xml (submitted in Naver Search Advisor, Requests > RSS, by the owner)
 - [x] 2026-11-19 https://l9hkungfu.com/blog-hsing-i-part-3-body-power-and-touch-go-kiss (requested)
 - [x] 2026-11-19 https://l9hkungfu.com/blog (requested)
 - [x] 2026-11-19 https://l9hkungfu.com/ (requested)
