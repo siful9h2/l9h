@@ -396,3 +396,4 @@
 
 ## 2026-12-06
 - Search Console: requested indexing for 10 URLs (homepage, instructor, Shih Shui, Taoist lovemaking, Ba Kua, de/worldwide, it/el Hsing-I Part 1, it/el Tao post). Queue now clear except the Naver RSS submission.
+- Google Business Profile (main, 02709075749835062857): added services Tai chi, Hsing-I (Xing Yi Quan), Ba Kua (Baguazhang), Little Nine Heaven internal kung fu, Splashing Hands kung fu, Iron Hand training, Tzu Men Chuan, Private kung fu lessons (pending Google review, up to 1 day). Hours, social links, photos still waiting on owner answers. Seznam verify still pending: owner not signed in to reporter.seznam.cz.
