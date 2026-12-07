@@ -181,7 +181,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Google support to remove or merge it as a duplicate instead.
   2026-12-04: Google's support assistant said live support won't remove profiles; the duplicate was reported on Google Maps
   (Suggest an edit > Place is closed or not here > Duplicate of another place > the Woodglen Vista Dr listing); Google emails
-  the owner when reviewed. Once it is gone from Maps, remove it from the account in Business Profile Manager. Neither profile had reviews.
+  the owner when reviewed. 2026-12-07: Google marked it Duplicate (hidden from Search/Maps) and, with the owner's OK, it was removed from the account; only 02709075749835062857 remains (verified). Neither profile had reviews.
   Bing Places (set up 2026-12-04, synced from Google): keep 02709075749835062857; the duplicate's Bing copy needs Bing support
   (US: live chat only); 'Delete listing from this account' leaves it live on Bing, so don't use it.
 - How to describe the internal arts (owner, 2026-12-04): there are FOUR classic internal arts: tai chi, Hsing-I (Xing Yi),
