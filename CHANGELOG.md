@@ -400,3 +400,4 @@
 
 ## 2026-12-07
 - Google Business Profile: Google marked the duplicate profile (13090909771712720109) as Duplicate after the Maps report; removed it from the account with the owner's OK. Account now has one verified profile (02709075749835062857).
+- Google Business Profile hours set (owner, 2026-12-07): Mon-Fri 4-6 PM, Sun 10 AM-2 PM, Sat closed (pending Google review, ~10 min). Website still says by appointment, no public schedule.
