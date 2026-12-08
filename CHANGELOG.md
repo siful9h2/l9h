@@ -418,3 +418,4 @@
 - SEO (international): Chinese Master Hsu title adds traditional 許鴻基 (title only).
 - Language pages rebuilt (384; lang QA passed); QA passes.
 - Bing Places: owner deleted the unpublished duplicate listing (13090909771712720109); account now has only the main listing, synced with Google incl. new hours, pending publish (7-12 days).
+- Homepage: class hours (Mon-Fri 4-6 PM, Sun 10-2, by appointment) in the contact section, the schedule FAQ and the schema (openingHoursSpecification), translated into 14 languages; Facebook and 2 Instagram accounts added to schema sameAs (owner is admin). Seznam Webmaster verified (owner signed in; Seznam reads the sitemap from robots.txt). Language pages rebuilt.
