@@ -417,3 +417,4 @@
 - SEO (international): Russian Taoist Lovemaking title 'Фан Чжун Шу: даосское искусство любви | Уроки по всему миру'; description adds 'фан джун шу'.
 - SEO (international): Chinese Master Hsu title adds traditional 許鴻基 (title only).
 - Language pages rebuilt (384; lang QA passed); QA passes.
+- Bing Places: owner deleted the unpublished duplicate listing (13090909771712720109); account now has only the main listing, synced with Google incl. new hours, pending publish (7-12 days).

@@ -183,7 +183,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (Suggest an edit > Place is closed or not here > Duplicate of another place > the Woodglen Vista Dr listing); Google emails
   the owner when reviewed. 2026-12-07: Google marked it Duplicate (hidden from Search/Maps) and, with the owner's OK, it was removed from the account; only 02709075749835062857 remains (verified). Neither profile had reviews.
   Bing Places (set up 2026-12-04, synced from Google): keep 02709075749835062857; the duplicate's Bing copy needs Bing support
-  (US: live chat only); 'Delete listing from this account' leaves it live on Bing, so don't use it.
+  (US: live chat only). 2026-12-07: the duplicate was still pending publish (never live), so the owner deleted it from the account; only 02709075749835062857 (bizid 38a236c4) remains, pending publish, synced with Google (hours included).
 - How to describe the internal arts (owner, 2026-12-04): there are FOUR classic internal arts: tai chi, Hsing-I (Xing Yi),
   Ba Kua and Little Nine Heaven (the least known; once thought to be a dead system, kept alive by Grandmaster Chiao Chang-Hung,
   Master James McNeil and Sifu Ajay Kumra). All four contain the same components: each can be practiced slow or fast and
