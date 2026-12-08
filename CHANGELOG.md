@@ -419,3 +419,4 @@
 - Language pages rebuilt (384; lang QA passed); QA passes.
 - Bing Places: owner deleted the unpublished duplicate listing (13090909771712720109); account now has only the main listing, synced with Google incl. new hours, pending publish (7-12 days).
 - Homepage: class hours (Mon-Fri 4-6 PM, Sun 10-2, by appointment) in the contact section, the schedule FAQ and the schema (openingHoursSpecification), translated into 14 languages; Facebook and 2 Instagram accounts added to schema sameAs (owner is admin). Seznam Webmaster verified (owner signed in; Seznam reads the sitemap from robots.txt). Language pages rebuilt.
+- Google Business Profile: Facebook + Instagram (littlenineheaven) added as social profiles (Google allows one per network, so littlenineheaven.inc is only in the site schema); 5 photos uploaded (sifu-ajay, training-1, training-2, system-chen-tai-chi, fig-ajay-mcneil; owner OK, group photo used with permission). All pending Google review.
