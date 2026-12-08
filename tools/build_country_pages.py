@@ -68,14 +68,15 @@ FAQ_SHARED = [
 def country_text(C, label=None):
     label = label or C
     return {
-        # Google title: the h1 wording, or a shorter form when it would pass 60 characters ('the United Kingdom')
+        # Google title (shorter form when it would pass 60 characters, 'the United Kingdom'); the h1 says the same in other words
         'title': (f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}'
                   if len(f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}') <= 60
                   else f'Shih Shui & Taoist Lovemaking in {C}'),
         'desc': (f'Private, in-person Shih Shui (marrow washing, Xi Sui Gong) and Taoist lovemaking with Sifu Ajay '
                  f'Kumra, who travels to students in {C}.'),
         'eyebrow': f'Private Instruction · {label}',
-        'h1': f'Shih Shui Marrow Washing & Taoist Lovemaking in {C}',
+        # h1 differs from the title (Semrush flags identical title/h1): adds 'Bone' and the parentheses
+        'h1': f'Shih Shui (Bone Marrow Washing) and Taoist Lovemaking in {C}',
         'where': f'{label}, at your location',
         'intro': (f'Sifu Ajay Kumra travels to {C} to teach <a href="system-shih-shui.html">Shih Shui</a> (bone '
                   f'marrow washing, Xi Sui Gong 洗髓功) and <a href="system-taoist-lovemaking.html">Taoist '
