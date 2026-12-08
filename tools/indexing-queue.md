@@ -5,6 +5,11 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-07 https://l9hkungfu.com/ (class hours added; submit after the Thu 2026-12-10 publish)
+- [ ] 2026-12-07 https://l9hkungfu.com/el/system-hsing-i (Search Console: crawled - currently not indexed)
+- [ ] 2026-12-07 https://l9hkungfu.com/el/teacher-pan (crawled - currently not indexed)
+- [ ] 2026-12-07 https://l9hkungfu.com/fr/blog-hsing-i-part-2-holdings-sinkings-curves (crawled - currently not indexed)
+- [ ] 2026-12-07 https://l9hkungfu.com/pt/teacher-chiao (crawled - currently not indexed)
 - [ ] 2026-12-07 https://l9hkungfu.com/system-taoist-lovemaking (re-crawl: fact box now 'adult partners', h2 'San Diego and Worldwide', link to the in-person blog post; live 2026-12-07; IndexNow pinged)
 - [ ] 2026-12-07 https://l9hkungfu.com/system-shih-shui (re-crawl: link to the in-person blog post; live 2026-12-07)
 - [ ] 2026-12-07 https://l9hkungfu.com/system-chen-tai-chi (re-crawl: description says 'Tai Chi Chuan'; live 2026-12-07)
