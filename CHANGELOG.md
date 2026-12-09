@@ -436,3 +436,7 @@
 - Travel pages regenerated; language pages rebuilt (384; lang QA passed); QA passes.
 - Owner request (Dec 8, chat): Shih Shui Service JSON-LD adds alternateName 'Shih Shui Kung' and category ['Qigong', 'Nei-kung', 'Genital weight lifting'] (structured data only, nothing visible). Language pages rebuilt; QA passes. Keyword data: xisui 10 US / 2.1K global (mostly a person's name), shih shui kung 20, genital weight lifting 20 US / 110 global, iron crotch qigong 20 US / 180 global.
 - Owner request (Dec 8, chat, 'yes add it'): Shih Shui page adds a visible line after the 'What It Involves' list: 'Shih Shui, also called Shih Shui Kung, includes genital weight lifting.' Translated into all 14 languages; language pages rebuilt; QA passes.
+
+## 2026-12-08
+- Meetup: weekly event "Chen Tai Chi & Qigong Class (Tuesdays, Chula Vista)", Tue 10-11:30 AM at J St Harbor Park, from Dec 15 until Jun 8 2027; free with suggested $5 donation; topics Tai Chi, Qi Gong, Moving Meditation, Chinese/Internal Martial Arts. Not announced to members yet.
+- Website: Tuesday class on homepage (contact line, FAQ, schema Tuesday 10:00-11:30), Chen Tai Chi and Chi-Kung CTA bars; translated into 14 languages; language pages rebuilt.
