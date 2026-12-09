@@ -434,3 +434,4 @@
 - SEO (international): Japanese Shih Shui title '洗髄功・洗髄経（Shih Shui）| 世界中で個人指導'.
 - SEO (domestic): Hsing-I Service JSON-LD alternateName adds Hsing I, Xing Yi, 形意拳.
 - Travel pages regenerated; language pages rebuilt (384; lang QA passed); QA passes.
+- Owner request (Dec 8, chat): Shih Shui Service JSON-LD adds alternateName 'Shih Shui Kung' and category ['Qigong', 'Nei-kung', 'Genital weight lifting'] (structured data only, nothing visible). Language pages rebuilt; QA passes. Keyword data: xisui 10 US / 2.1K global (mostly a person's name), shih shui kung 20, genital weight lifting 20 US / 110 global, iron crotch qigong 20 US / 180 global.

@@ -66,3 +66,4 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | xi sui gong | 20 | n/a | Nov 27; 50 global (Italy 20). Already in Shih Shui title/h1/description/alternateName. |
 | shih shui kung | 20 | n/a | Dec 8 (owner asked); US only. + 'shih shui chi kung' 0. Not on the site yet. |
 | genital weight lifting | 20 | n/a | Dec 8 (owner asked); 110 global (AU, CA, NL, UK, US 20 each). 8 variations, 40 total. Not on the site; owner to confirm whether it is part of what he teaches before any page mentions it. 'iron crotch qigong' not checked yet. |
+| iron crotch qigong | 20 | n/a | Dec 8 (owner asked); 180 global (AU, CA, DE, IN, IT, US 20 each). + 'qigong iron crotch' 10. Not on the site; owner to confirm the term fits before use. |
