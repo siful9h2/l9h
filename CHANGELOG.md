@@ -427,3 +427,10 @@
 - Netlify DNS: added TXT www.l9hkungfu.com = apple-domain-verification=ACxBFC3PhZR3ZrqD (owner asked); Apple Business domain validation shows Verified. Keep this record. Apple still needs a second verification method (owner document or EIN).
 - Apple Business: location submitted (In Review, up to 5 days) with hours, Google Voice number, website, Martial Arts School category; About description saved. Photos must be uploaded by the owner (Apple page blocks scripted uploads; 720px minimum, so sifu-ajay, training-1, training-2 only).
 - Generation numbers (owner, 2026-12-07: Chiao 32nd, McNeil 33rd): live/staging pages, schema, llms.txt and all 14 translations already correct; fixed the old copies on drafts/blog (lineage, teacher-mcneil, system-little-nine-heaven said 33rd/34th).
+
+## 2026-12-08 (daily Semrush run, Tue; on staging, live with the Thu Dec 10 publish)
+- Semrush: 11 organic keywords, est. traffic 349, 410 backlinks (was 409). Position Tracking: 'hsing i' #49 (was #53 Dec 3), now ranking the blog's Hsing-I Part 1 instead of /system-hsing-i. Keyword data: marrow washing qigong (US) 20; 洗髄経 (JP) 20; hsing i (US) 210, KD 0.
+- SEO (international): worldwide page title/og:title 'Marrow Washing & Taoist Lovemaking Lessons Worldwide' -> 'Shih Shui Marrow Washing & Taoist Lovemaking Worldwide' (tools/build_country_pages.py; translated into all 14 languages, each leading with Shih Shui). h1 unchanged, so title and h1 differ.
+- SEO (international): Japanese Shih Shui title '洗髄功・洗髄経（Shih Shui）| 世界中で個人指導'.
+- SEO (domestic): Hsing-I Service JSON-LD alternateName adds Hsing I, Xing Yi, 形意拳.
+- Travel pages regenerated; language pages rebuilt (384; lang QA passed); QA passes.

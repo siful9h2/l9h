@@ -59,3 +59,6 @@ Site audit (29 pages): health 95%; 23 invalid structured-data items (Course mark
 by switching to Service markup); llms.txt missing (added 2026-11-02); 72 unminified JS/CSS warnings (inline code, low priority);
 1 page blocked from crawling (expected: noindex pages).
 Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the first row.
+| marrow washing qigong | 20 | n/a | Dec 8; 130 global (India 40, AU/CA/UK/US 20). + 'bone marrow washing qigong' 20, '... benefits' 20, '... pdf' 20. Already in the Shih Shui page text and alternateName. |
+| 洗髄経 (Japan) | 20 | n/a | Dec 8; Japan only; 23 variations, 100 total ('李氏易筋洗髄経' 40, '易筋洗髄経' 20). Japanese Shih Shui title now adds 洗髄経. |
+| hsing i | 210 | 0% (very easy) | Dec 8; informational; 960 global (France 110, Brazil 40). + 'hsing i martial arts' 50 (KD 1), 'hsing-i' 50. Position Tracking: #49 with blog Hsing-I Part 1 (cannibalizing /system-hsing-i). |
