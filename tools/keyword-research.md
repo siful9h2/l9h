@@ -62,3 +62,7 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | marrow washing qigong | 20 | n/a | Dec 8; 130 global (India 40, AU/CA/UK/US 20). + 'bone marrow washing qigong' 20, '... benefits' 20, '... pdf' 20. Already in the Shih Shui page text and alternateName. |
 | 洗髄経 (Japan) | 20 | n/a | Dec 8; Japan only; 23 variations, 100 total ('李氏易筋洗髄経' 40, '易筋洗髄経' 20). Japanese Shih Shui title now adds 洗髄経. |
 | hsing i | 210 | 0% (very easy) | Dec 8; informational; 960 global (France 110, Brazil 40). + 'hsing i martial arts' 50 (KD 1), 'hsing-i' 50. Position Tracking: #49 with blog Hsing-I Part 1 (cannibalizing /system-hsing-i). |
+| xisui | 10 | n/a | Dec 8 (owner asked); 2.1K global (Japan 320, Vietnam 170, India 140, Austria 110), but the variations are mostly a person's name ('xisui chen') and a design firm, so most of it isn't marrow washing. Questions: 'what happened to the xisui jing'. |
+| xi sui gong | 20 | n/a | Nov 27; 50 global (Italy 20). Already in Shih Shui title/h1/description/alternateName. |
+| shih shui kung | 20 | n/a | Dec 8 (owner asked); US only. + 'shih shui chi kung' 0. Not on the site yet. |
+| genital weight lifting | 20 | n/a | Dec 8 (owner asked); 110 global (AU, CA, NL, UK, US 20 each). 8 variations, 40 total. Not on the site; owner to confirm whether it is part of what he teaches before any page mentions it. 'iron crotch qigong' not checked yet. |
