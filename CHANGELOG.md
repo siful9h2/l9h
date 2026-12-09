@@ -440,3 +440,4 @@
 ## 2026-12-08
 - Meetup: weekly event "Chen Tai Chi & Qigong Class (Tuesdays, Chula Vista)", Tue 10-11:30 AM at J St Harbor Park, from Dec 15 until Jun 8 2027; free with suggested $5 donation; topics Tai Chi, Qi Gong, Moving Meditation, Chinese/Internal Martial Arts. Not announced to members yet.
 - Website: Tuesday class on homepage (contact line, FAQ, schema Tuesday 10:00-11:30), Chen Tai Chi and Chi-Kung CTA bars; translated into 14 languages; language pages rebuilt.
+- Owner confirmed (Dec 8, chat) that people also call it iron crotch qigong: the Shih Shui line now reads '... includes genital weight lifting, also known as iron crotch qigong.' and the Service category adds 'Iron crotch qigong'. 14 languages; language pages rebuilt; QA passes.
