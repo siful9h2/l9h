@@ -161,6 +161,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
 - From the data, the agent may make text/SEO changes on its own (titles, descriptions, headings, alt text, internal links,
   structured data, new non-lineage written content) on staging; they go live with the weekly publish. Anything visual,
   lineage/history, new pages, or blog posts still needs the owner's approval. Never invent facts. Free plan: ~10 lookups/day.
+- Daily watch list (owner, 2026-12-09): besides Position Tracking, each daily run checks Semrush Organic Rankings for these
+  international terms and notes any position in tools/semrush-log.md: 'taoist sex' (US, UK), 'sexo taoista' (MX, ES, BR, AR),
+  'genital weight lifting' and 'iron crotch qigong' (US, UK, AU). Rotate databases over the week to stay within the free plan.
 
 ## School facts (confirmed by the owner)
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
