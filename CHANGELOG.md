@@ -476,3 +476,4 @@
 - Fixed: tools/netlify-credits.md: the later live confirmation had been written on the Nov 26 row; moved to the Dec 10 row.
 - Language pages rebuilt (396; lang QA passed); QA passes.
 - Owner request (Dec 10, chat: 'track all of them'): daily watch list adds bagua/baguazhang, chen tai chi, tai chi, little nine heaven, nine chamber fist and huang ti (US). CLAUDE.md and tools/keyword-research.md updated. Owner's keyword spreadsheet (Claude Sheet 'L9H Keyword Rankings') lists them as not checked yet.
+- Owner (Dec 10, chat): keep the scan's open items for later. Saved in tools/open-questions.md; reminder set for Mon Dec 14, 10 AM PT.
