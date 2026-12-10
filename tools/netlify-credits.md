@@ -18,7 +18,7 @@ Bandwidth and requests use a little more; only Netlify's Usage page shows the ex
 | 2026-11-20 (evening PT) | main@1f5f8be | Published, confirmed live (owner asked "Update it now": Italian/Greek site + travel pages) | 15 | ~210 |
 | 2026-11-24 | main@665cb42 | Published, confirmed live (owner chose "Publish now": worldwide translations, Shih Shui/Taoist Lovemaking wording) | 15 | ~195 |
 
-| 2026-11-26 | main@12f5473 | Pushed (weekly publish, Tao post); confirmed live 2026-12-10 (Hsing-I Xing Yi Q&A and the Tantra post served) | 15 | ~285 (new cycle from Nov 25) |
+| 2026-11-26 | main@12f5473 | Pushed (weekly publish, Tao post); live check pending (site not reachable from this run) | 15 | ~285 (new cycle from Nov 25) |
 
 | 2026-11-28 | main@7147eac | Pushed (Sat publish: Shih Shui/Taoist Lovemaking/Ba Kua/Chen/Qigong SEO); live check pending (site not reachable from this run) | 15 | ~270 |
 
@@ -37,6 +37,6 @@ After the Dec 5 publish: ~195 left until Dec 24 (estimate, if the deploy ran). N
 | 2026-12-07 | main@a4fe35b | Published (Mon publish: lovemaking partners fact box, worldwide h2, Chen 'Tai Chi Chuan', blog link on Shih Shui/Taoist Lovemaking, llms.txt worldwide section); confirmed live. Dec 5 publish also confirmed live (feed.xml served) | 15 | ~180 |
 
 After the Dec 7 publish: ~180 left until Dec 24 (estimate). Next publish Thu Dec 10 (Taoist Lovemaking vs Tantra post).
-| 2026-12-10 | main@ae74cc8 | Pushed (Thu publish: Taoist Lovemaking vs Tantra post, Hsing-I Xing Yi wording, Tuesday Chula Vista class, Shih Shui iron crotch line, class hours, SEO); live check pending (site not reachable from this run) | 15 | ~165 |
+| 2026-12-10 | main@ae74cc8 | Pushed (Thu publish: Taoist Lovemaking vs Tantra post, Hsing-I Xing Yi wording, Tuesday Chula Vista class, Shih Shui iron crotch line, class hours, SEO); confirmed live 2026-12-10 (Hsing-I Xing Yi Q&A and the Tantra post served) | 15 | ~165 |
 
 After the Dec 10 publish: ~165 left until Dec 24 (estimate, if the deploy ran). Next publish Sat Dec 12 if staging has changes; Thu Dec 17 releases What Makes a Kung Fu Master.

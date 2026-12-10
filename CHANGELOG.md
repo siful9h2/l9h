@@ -462,6 +462,16 @@
 - Blog: released 'Taoist Lovemaking vs Tantra: Older and Deeper' (blog-taoist-lovemaking-vs-tantra; approved by owner 2026-12-04, partners-only wording checked, no free-class wording). Blog list, 'From the Blog' boxes, feed.xml and sitemap rebuilt by tools/blog.py. Post text, blog card and box link translated into all 12 languages.
 - SEO (internal link, international): Taoist Lovemaking Q&A adds 'How does it compare with tantra? Read <Taoist Lovemaking vs Tantra: Older and Deeper> on the blog.' after the mantras answer. 14 languages.
 - SEO (AI search): llms.txt Blog section lists the new post.
+- Fixed: tools/netlify-credits.md: the later live confirmation had been written on the Nov 26 row; moved to the Dec 10 row.
 - Language pages rebuilt (396; lang QA passed); QA passes.
 - Publish: merged staging into main and pushed once (main@ae74cc8): the Tantra post plus everything on staging since Dec 7 (class hours, Tuesday Chula Vista class, Shih Shui iron crotch line, Hsing-I Xing Yi wording and four-arts fix, Russian/Chinese/Japanese/Spanish titles and descriptions, worldwide title, country h1s). The site could not be fetched from this run (network blocked, web fetch approval timed out), so the live check and IndexNow pings are pending; owner asked to check Netlify Deploys. update-log rows 134 and 143-160 marked Live 2026-12-10. Credits ~165 until Dec 24 (estimate). Search Console queue: new post, /blog, homepage, Hsing-I, Taoist Lovemaking.
 - Live check (Dec 10, later): /system-hsing-i shows the Xing Yi Q&A and new description; /blog-taoist-lovemaking-vs-tantra serves the post with the right title. Deploy ran.
+
+## 2026-12-10 (owner asked for a full discrepancy scan; on staging, live with the Sat Dec 12 publish)
+- Scanned English pages, 14 translation files, 396 language pages, sitemap/canonicals/hreflang, scheduled drafts and the logs against CLAUDE.md facts. Technical checks clean (canonicals, og:url, sitemap, hreflang, mobile.css, QA).
+- Fixed: Chinese/Japanese 'Master Hsu' used the wrong surname 徐 (5 strings each, Master Hsu page and Hsing-I Parts 1-2); now 许/許, matching 許鴻基.
+- Fixed: llms.txt gives the class hours and the Tuesday Chula Vista class instead of 'by appointment only'.
+- Fixed: update-log rows 45, 47 and 103 still said Scheduled for posts already released; row 163 added for the Dec 17 post.
+- Reported to owner (not changed): 'by appointment only' on all system pages vs the class hours and Tuesday group class; 'First class free' / 'Free intro class' in the instructor meta and homepage social descriptions; Chiao's teacher Lushan Daoren dated early 1800s vs Chiao training under him around 1930; Wu Lu-Shan vs Yi Wu Lu Mountain; 'Living Legend' subtitle; duplicate update-log IDs 93, 96-99; CLAUDE.md wording left over from the once-a-week schedule.
+- Fixed: tools/netlify-credits.md: the later live confirmation had been written on the Nov 26 row; moved to the Dec 10 row.
+- Language pages rebuilt (396; lang QA passed); QA passes.
