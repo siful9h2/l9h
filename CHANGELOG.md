@@ -453,3 +453,7 @@
 ## 2026-12-09
 - Google Business Profile hours: added Tuesday 10-11:30 AM (Tuesday also 4-6 PM); pending Google review. Bing syncs from Google. Yelp and Apple need the owner signed in first (Yelp session signed out).
 - Owner: skip the Meetup announcement and the reply to Laurie McIntyre's 5-star (rating-only) review.
+
+## 2026-12-09 (owner chat after the daily Semrush run; on staging, live with the Thu Dec 10 publish)
+- Owner request (Dec 9, chat: 'Yes' to the Xing Yi wording): Hsing-I meta/og/JSON-LD description now leads with 'Xing Yi Quan (Hsing-I) classes in San Diego'; opening paragraph gives 'Xing Yi Quan (形意拳) in modern Pinyin'; new Q&A 'Are Hsing-I and Xing Yi Quan the same?' (visible + FAQPage JSON-LD). 12 languages.
+- Owner rule fix (2026-12-04): Hsing-I opening paragraph and first Q&A no longer say 'Where Ba Kua circles and Tai-Chi yields' / 'three main internal martial arts' / 'rather than circling or yielding'; now 'one of the four classic internal arts' that emphasizes direct, linear expression. Language pages rebuilt; QA passes.
