@@ -449,3 +449,7 @@
 - SEO (domestic): Chen Tai-Chi meta/og/JSON-LD description 'Chen style Tai Chi Chuan (Taijiquan) in San Diego: private lessons in Santee (first class free) and a weekly Tuesday group class in Chula Vista.' (12 languages).
 - update-log.csv: duplicate ID 152 (iron crotch qigong row) renumbered 153.
 - Language pages rebuilt (384; lang QA passed); QA passes.
+
+## 2026-12-09
+- Google Business Profile hours: added Tuesday 10-11:30 AM (Tuesday also 4-6 PM); pending Google review. Bing syncs from Google. Yelp and Apple need the owner signed in first (Yelp session signed out).
+- Owner: skip the Meetup announcement and the reply to Laurie McIntyre's 5-star (rating-only) review.
