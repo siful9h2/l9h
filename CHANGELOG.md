@@ -457,3 +457,9 @@
 ## 2026-12-09 (owner chat after the daily Semrush run; on staging, live with the Thu Dec 10 publish)
 - Owner request (Dec 9, chat: 'Yes' to the Xing Yi wording): Hsing-I meta/og/JSON-LD description now leads with 'Xing Yi Quan (Hsing-I) classes in San Diego'; opening paragraph gives 'Xing Yi Quan (形意拳) in modern Pinyin'; new Q&A 'Are Hsing-I and Xing Yi Quan the same?' (visible + FAQPage JSON-LD). 12 languages.
 - Owner rule fix (2026-12-04): Hsing-I opening paragraph and first Q&A no longer say 'Where Ba Kua circles and Tai-Chi yields' / 'three main internal martial arts' / 'rather than circling or yielding'; now 'one of the four classic internal arts' that emphasizes direct, linear expression. Language pages rebuilt; QA passes.
+
+## 2026-12-10 (Thursday run; publish day)
+- Blog: released 'Taoist Lovemaking vs Tantra: Older and Deeper' (blog-taoist-lovemaking-vs-tantra; approved by owner 2026-12-04, partners-only wording checked, no free-class wording). Blog list, 'From the Blog' boxes, feed.xml and sitemap rebuilt by tools/blog.py. Post text, blog card and box link translated into all 12 languages.
+- SEO (internal link, international): Taoist Lovemaking Q&A adds 'How does it compare with tantra? Read <Taoist Lovemaking vs Tantra: Older and Deeper> on the blog.' after the mantras answer. 14 languages.
+- SEO (AI search): llms.txt Blog section lists the new post.
+- Language pages rebuilt (396; lang QA passed); QA passes.
