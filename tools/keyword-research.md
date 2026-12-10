@@ -67,6 +67,9 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | shih shui kung | 20 | n/a | Dec 8 (owner asked); US only. + 'shih shui chi kung' 0. Not on the site yet. |
 | genital weight lifting | 20 | n/a | Dec 8 (owner asked); 110 global (AU, CA, NL, UK, US 20 each). 8 variations, 40 total. Not on the site; owner to confirm whether it is part of what he teaches before any page mentions it. 'iron crotch qigong' not checked yet. |
 | iron crotch qigong | 20 | n/a | Dec 8 (owner asked); 180 global (AU, CA, DE, IN, IT, US 20 each). + 'qigong iron crotch' 10. Not on the site; owner to confirm the term fits before use. |
+| taoist sexuality (US) | 70 | 26% (easy) | Dec 9; informational; 1.5K global (India 170, Vietnam 110, Spain 90, Argentina 50). Added to Taoist Lovemaking alternateName. |
+| sexualidad taoista (ES) | 0 | n/a | Dec 9; 1.1K global (Argentina 260, Vietnam 260, Mexico 110). + 'prácticas sexuales taoístas' 20. Spanish Taoist Lovemaking description now says 'sexo y sexualidad taoísta'. |
+| tai chi chula vista (US) | 20 | n/a | Dec 9 (new Tuesday class); + 'tai chi classes chula vista' 20. Chen Tai-Chi description now mentions the Chula Vista class. |
 
 ## Daily watch list (owner, 2026-12-09)
 Checked by the daily run in Organic Rankings (filter the keyword list), rotating country databases over the week:
@@ -74,3 +77,5 @@ Checked by the daily run in Organic Rankings (filter the keyword list), rotating
 - sexo taoista: MX, ES, BR, AR (/es/ and /pt/ Taoist Lovemaking pages)
 - genital weight lifting: US, UK, AU (Shih Shui page)
 - iron crotch qigong: US, UK, AU (Shih Shui page)
+
+Dec 9 check (US, UK, DE, BR databases): none of the four watch-list terms ranks in the top 100 yet.

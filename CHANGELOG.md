@@ -441,3 +441,11 @@
 - Meetup: weekly event "Chen Tai Chi & Qigong Class (Tuesdays, Chula Vista)", Tue 10-11:30 AM at J St Harbor Park, from Dec 15 until Jun 8 2027; free with suggested $5 donation; topics Tai Chi, Qi Gong, Moving Meditation, Chinese/Internal Martial Arts. Not announced to members yet.
 - Website: Tuesday class on homepage (contact line, FAQ, schema Tuesday 10:00-11:30), Chen Tai Chi and Chi-Kung CTA bars; translated into 14 languages; language pages rebuilt.
 - Owner confirmed (Dec 8, chat) that people also call it iron crotch qigong: the Shih Shui line now reads '... includes genital weight lifting, also known as iron crotch qigong.' and the Service category adds 'Iron crotch qigong'. 14 languages; language pages rebuilt; QA passes.
+
+## 2026-12-09 (daily Semrush run, Wed; on staging, live with the Thu Dec 10 publish)
+- Semrush: 11 keywords, est. traffic 349, 410 backlinks, visibility 0.15%. Position Tracking: 'hsing i' #48 (was #52 Dec 4), blog Hsing-I Part 1. New: Germany 'shih shui' #67 with the Czech travel page. Watch-list terms: none in the top 100 yet (US, UK, DE, BR). Keyword data: taoist sexuality 70 US / 1.5K global; sexualidad taoista 1.1K global (AR, MX); tai chi chula vista 20.
+- SEO (international): Spanish Taoist Lovemaking meta description 'Amor taoísta (fang chung shu), sexo y sexualidad taoísta: ...'.
+- SEO (international): Taoist Lovemaking Service JSON-LD alternateName adds 'Taoist sexuality'.
+- SEO (domestic): Chen Tai-Chi meta/og/JSON-LD description 'Chen style Tai Chi Chuan (Taijiquan) in San Diego: private lessons in Santee (first class free) and a weekly Tuesday group class in Chula Vista.' (12 languages).
+- update-log.csv: duplicate ID 152 (iron crotch qigong row) renumbered 153.
+- Language pages rebuilt (384; lang QA passed); QA passes.
