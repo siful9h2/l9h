@@ -464,3 +464,4 @@
 - SEO (AI search): llms.txt Blog section lists the new post.
 - Language pages rebuilt (396; lang QA passed); QA passes.
 - Publish: merged staging into main and pushed once (main@ae74cc8): the Tantra post plus everything on staging since Dec 7 (class hours, Tuesday Chula Vista class, Shih Shui iron crotch line, Hsing-I Xing Yi wording and four-arts fix, Russian/Chinese/Japanese/Spanish titles and descriptions, worldwide title, country h1s). The site could not be fetched from this run (network blocked, web fetch approval timed out), so the live check and IndexNow pings are pending; owner asked to check Netlify Deploys. update-log rows 134 and 143-160 marked Live 2026-12-10. Credits ~165 until Dec 24 (estimate). Search Console queue: new post, /blog, homepage, Hsing-I, Taoist Lovemaking.
+- Live check (Dec 10, later): /system-hsing-i shows the Xing Yi Q&A and new description; /blog-taoist-lovemaking-vs-tantra serves the post with the right title. Deploy ran.

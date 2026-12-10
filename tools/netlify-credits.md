@@ -18,7 +18,7 @@ Bandwidth and requests use a little more; only Netlify's Usage page shows the ex
 | 2026-11-20 (evening PT) | main@1f5f8be | Published, confirmed live (owner asked "Update it now": Italian/Greek site + travel pages) | 15 | ~210 |
 | 2026-11-24 | main@665cb42 | Published, confirmed live (owner chose "Publish now": worldwide translations, Shih Shui/Taoist Lovemaking wording) | 15 | ~195 |
 
-| 2026-11-26 | main@12f5473 | Pushed (weekly publish, Tao post); live check pending (site not reachable from this run) | 15 | ~285 (new cycle from Nov 25) |
+| 2026-11-26 | main@12f5473 | Pushed (weekly publish, Tao post); confirmed live 2026-12-10 (Hsing-I Xing Yi Q&A and the Tantra post served) | 15 | ~285 (new cycle from Nov 25) |
 
 | 2026-11-28 | main@7147eac | Pushed (Sat publish: Shih Shui/Taoist Lovemaking/Ba Kua/Chen/Qigong SEO); live check pending (site not reachable from this run) | 15 | ~270 |
 
