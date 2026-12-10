@@ -475,3 +475,4 @@
 - Reported to owner (not changed): 'by appointment only' on all system pages vs the class hours and Tuesday group class; 'First class free' / 'Free intro class' in the instructor meta and homepage social descriptions; Chiao's teacher Lushan Daoren dated early 1800s vs Chiao training under him around 1930; Wu Lu-Shan vs Yi Wu Lu Mountain; 'Living Legend' subtitle; duplicate update-log IDs 93, 96-99; CLAUDE.md wording left over from the once-a-week schedule.
 - Fixed: tools/netlify-credits.md: the later live confirmation had been written on the Nov 26 row; moved to the Dec 10 row.
 - Language pages rebuilt (396; lang QA passed); QA passes.
+- Owner request (Dec 10, chat: 'track all of them'): daily watch list adds bagua/baguazhang, chen tai chi, tai chi, little nine heaven, nine chamber fist and huang ti (US). CLAUDE.md and tools/keyword-research.md updated. Owner's keyword spreadsheet (Claude Sheet 'L9H Keyword Rankings') lists them as not checked yet.
