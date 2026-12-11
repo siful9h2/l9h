@@ -492,3 +492,5 @@
 - SEO (international): German Taoist Lovemaking title 'Taoistische Liebeskunst & taoistische Sexualität | Weltweit' and meta description 'Taoistische Liebeskunst (Fang Chung Shu) und taoistische Sexualität: ...' (Semrush: 'taoistische sexualität' 90/mo in Germany, KD 11).
 - Keyword data: 洗髓經 (TW) no data (50 global); internal kung fu 20 US / 250 global.
 - Language pages rebuilt (396; lang QA passed; also carries the homepage YouTube sameAs to the language homepages); QA passes.
+
+- 2026-12-11: Owner correction: Shih Shui and Taoist lovemaking are separate practices, taught separately. Removed "usually taught together / students who come to one are taught the other" from worldwide, all country pages (template), the Taoist Lovemaking page and the tantra blog post, in English and all 14 languages; rebuilt pages.

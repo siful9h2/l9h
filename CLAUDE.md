@@ -208,6 +208,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (owner, 2026-11-01: McNeil named him himself in a later newsletter).
 - Taoist lovemaking is ALWAYS taught to partners who study it together, never to someone single (owner, 2026-12-04).
   Shih Shui can be studied alone or as a couple. Never write that lovemaking is taught "partnered or single".
+  Shih Shui and Taoist lovemaking are SEPARATE practices, taught separately (owner, 2026-12-11): never say they are taught
+  together or that students of one are taught the other alongside it.
 - Shih Shui may also be called Xi Sui Jing (洗髓經, simplified 洗髓经), alongside Xi Sui Gong (owner confirmed 2026-12-01).
 - Ajay also teaches privately around the world, traveling to students at their locations (confirmed 2026-11-01).
   He will travel to ANY country, not just the ones he has taught in (owner, 2026-11-20); never imply a fixed list.
