@@ -7,12 +7,12 @@ no per-order cost or handling), linked from the shop; Master McNeil's eBooks/vid
 ## Status
 - [x] Cloudflare account (siful9h2@gmail.com, account fa6b97b5d2be8f52446c70d8c2079ec9); R2 plan confirmed by owner
 - [x] R2 bucket `l9h-shop` created 2026-12-11 (private, Western North America, Standard)
-- [ ] R2 API token (Object Read & Write, this bucket only) -> owner pastes into Netlify env vars
-- [ ] Stripe account activation (owner: business details, bank, EIN, phone) - account acct_1UlYga2NfphhAj4u
-- [ ] Stripe restricted key (read Checkout Sessions) -> owner pastes into Netlify env var STRIPE_SECRET_KEY
+- [x] R2 API token "l9hkungfu.com shop downloads 2 (read only)" (Object Read only, l9h-shop only) in Netlify env vars 2026-12-11. An earlier unused token "l9hkungfu.com shop downloads (read only)" can be deleted.
+- [x] Stripe account activated 2026-12-11 (acct_1UlYga2NfphhAj4u, LITTLE NINE HEAVEN LLC); branding set (Lo Shu icon, #14100c / #c9972b). Owner to confirm payout bank account.
+- [x] Stripe key "l9hkungfu.com shop downloads" (Checkout Sessions: Read only) in Netlify STRIPE_SECRET_KEY 2026-12-11
 - [ ] Product list from owner (title, type, price, file location, author)
 - [ ] Upload files to R2, create Stripe products + Payment Links (success URL https://l9hkungfu.com/download?session_id={CHECKOUT_SESSION_ID})
 - [ ] Shop page (proposal PR), test purchase in Stripe test mode
 - [ ] Amazon KDP account and listings for printed books (owner)
 
-Netlify env vars: STRIPE_SECRET_KEY, R2_ACCOUNT_ID (fa6b97b5d2be8f52446c70d8c2079ec9), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET (l9h-shop).
+Netlify env vars (all five saved 2026-12-11, marked secret; they apply from the next deploy): STRIPE_SECRET_KEY, R2_ACCOUNT_ID (fa6b97b5d2be8f52446c70d8c2079ec9), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET (l9h-shop).
