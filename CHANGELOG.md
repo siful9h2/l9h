@@ -487,3 +487,8 @@
 - 2026-12-11: New YouTube channel @LittleNineHeaven ("Little Nine Heaven SoCal") set up: banner, watermark, description, links, contact email; added to the homepage schema sameAs.
 
 - 2026-12-11: Backlink confirmed: Master McNeil's school directory https://littlenineheaven.com/schools.html links to https://l9hkungfu.com/ (Ajay Kumra, Santee, California).
+
+## 2026-12-11 (daily Semrush run, Fri afternoon; on staging, live with the Sat Dec 12 publish)
+- SEO (international): German Taoist Lovemaking title 'Taoistische Liebeskunst & taoistische Sexualität | Weltweit' and meta description 'Taoistische Liebeskunst (Fang Chung Shu) und taoistische Sexualität: ...' (Semrush: 'taoistische sexualität' 90/mo in Germany, KD 11).
+- Keyword data: 洗髓經 (TW) no data (50 global); internal kung fu 20 US / 250 global.
+- Language pages rebuilt (396; lang QA passed; also carries the homepage YouTube sameAs to the language homepages); QA passes.
