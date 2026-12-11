@@ -16,3 +16,8 @@ no per-order cost or handling), linked from the shop; Master McNeil's eBooks/vid
 - [ ] Amazon KDP account and listings for printed books (owner)
 
 Netlify env vars (all five saved 2026-12-11, marked secret; they apply from the next deploy): STRIPE_SECRET_KEY, R2_ACCOUNT_ID (fa6b97b5d2be8f52446c70d8c2079ec9), R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET (l9h-shop).
+
+## Paperback shipping (owner, 2026-12-11)
+Calculated at checkout from the destination: buyer picks the country on the shop page, netlify/functions/book-checkout.mjs creates a Stripe Checkout Session limited to that country with the zone's rates from shop-products.json "shipping" (own rate table, worldwide, ~1 lb/book). Stripe Payment Links can't vary shipping by address, and Stripe's dynamic shipping updates only work with embedded checkout, so this is the simple equivalent.
+- [ ] Owner approves the rate table
+- [ ] Stripe key needs Checkout Sessions: Write (currently Read) for book-checkout

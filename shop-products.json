@@ -258,5 +258,75 @@
       "note": "Free download"
     }
   ],
-  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed. Owner 2026-12-11: carry all 22 + free guide, same prices; files to come via a Google Drive/Dropbox link. Owner 2026-12-11 14:03: all eBooks $24.99, guide stays free."
+  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed. Owner 2026-12-11: carry all 22 + free guide, same prices; files to come via a Google Drive/Dropbox link. Owner 2026-12-11 14:03: all eBooks $24.99, guide stays free.",
+  "shipping": {
+    "_help": "Paperback shipping by destination (owner 2026-12-11: own rate table, worldwide, ~1 lb per book). first = price for the first book, additional = each extra book, in USD. Based on USPS 2026 prices for 1 lb (Media Mail ~$4.39 retail, Ground Advantage ~$10-14, First-Class Package International ~$25-39 commercial) plus packaging. DRAFT: owner to approve.",
+    "zones": [
+      {
+        "name": "United States",
+        "countries": [
+          "US",
+          "PR",
+          "GU",
+          "VI",
+          "AS",
+          "MP"
+        ],
+        "options": [
+          {
+            "name": "Media Mail (2-8 business days)",
+            "first": 5.99,
+            "additional": 1.5,
+            "days": [
+              2,
+              8
+            ]
+          },
+          {
+            "name": "Ground Advantage (2-5 business days)",
+            "first": 12.99,
+            "additional": 2.0,
+            "days": [
+              2,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canada",
+        "countries": [
+          "CA"
+        ],
+        "options": [
+          {
+            "name": "First-Class Package International",
+            "first": 27.99,
+            "additional": 6.0,
+            "days": [
+              7,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rest of the world",
+        "countries": [
+          "*"
+        ],
+        "options": [
+          {
+            "name": "First-Class Package International",
+            "first": 39.99,
+            "additional": 8.0,
+            "days": [
+              7,
+              28
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
