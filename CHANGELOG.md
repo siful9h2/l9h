@@ -477,3 +477,9 @@
 - Language pages rebuilt (396; lang QA passed); QA passes.
 - Owner request (Dec 10, chat: 'track all of them'): daily watch list adds bagua/baguazhang, chen tai chi, tai chi, little nine heaven, nine chamber fist and huang ti (US). CLAUDE.md and tools/keyword-research.md updated. Owner's keyword spreadsheet (Claude Sheet 'L9H Keyword Rankings') lists them as not checked yet.
 - Owner (Dec 10, chat): keep the scan's open items for later. Saved in tools/open-questions.md; reminder set for Mon Dec 14, 10 AM PT.
+
+## 2026-12-11 (daily Semrush run; on staging, live with the Sat Dec 12 publish)
+- SEO (domestic): Ba Kua title/og:title 'Ba Kua (Baguazhang) Classes in San Diego | Santee, CA' (was 'Bagua Zhang'): Semrush shows 'baguazhang' at 2.9K/mo US, KD 23, five times 'bagua zhang'. Translations updated.
+- SEO (international): Shih Shui h1 'Shih Shui (Xi Sui Gong, Xi Sui Jing): Bone Marrow Washing' (Xi Sui Jing 480 global vs Xi Sui Gong 50). 14 languages.
+- Rankings: two new US keywords ('hsing yi' #23, 'tai chi class san diego ca' #63); 13 organic keywords, 414 backlinks.
+- Language pages rebuilt (396; lang QA passed); QA passes.
