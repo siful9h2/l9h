@@ -40,7 +40,6 @@ export default async (req) => {
   if (!book || !/^[A-Z]{2}$/.test(country)) return new Response('Unknown book or country', { status: 400 });
   const zone = zoneFor(country, products.shipping);
   if (!zone) return new Response("Sorry, we can't ship paperbacks to that country. Please write to info@l9hkungfu.com.", { status: 400 });
-  if (!zone) return new Response('Sorry, we can\'t ship paperbacks to that country. Please write to info@l9hkungfu.com.', { status: 400 });
   const session = form({
     mode: 'payment',
     line_items: [{ price_data: { currency: 'usd', unit_amount: Math.round(book.price_usd * 100),
