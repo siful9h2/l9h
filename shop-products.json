@@ -172,7 +172,7 @@
       "slug": "advanced-iron-hand",
       "title": "Advanced Iron Hand Training",
       "kind": "video",
-      "price_usd": null,
+      "price_usd": 89,
       "author": "James W. McNeil",
       "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Advanced_Iron_Fist_Training_DVD_med.jpg",
       "stripe_prices": [],
@@ -258,7 +258,7 @@
       "note": "Free download"
     }
   ],
-  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed. Owner 2026-12-11: carry all 22 + free guide, same prices; files to come via a Google Drive/Dropbox link. Owner 2026-12-11 14:03: all eBooks $24.99, guide stays free.",
+  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed. Owner 2026-12-11: carry all 22 + free guide, same prices; files to come via a Google Drive/Dropbox link. Owner 2026-12-11 14:03: all eBooks $24.99, guide stays free. Owner 2026-12-11 14:24: Advanced Iron Hand Training $89.",
   "shipping": {
     "_help": "Paperback shipping by destination (owner 2026-12-11: own rate table, worldwide, ~1 lb per book). first = price for the first book, additional = each extra book, in USD. Based on USPS 2026 prices for 1 lb (Media Mail ~$4.39 retail, Ground Advantage ~$10-14, First-Class Package International ~$25-39 commercial) plus packaging. DRAFT: owner to approve.",
     "zones": [
