@@ -485,3 +485,5 @@
 - Language pages rebuilt (396; lang QA passed); QA passes.
 
 - 2026-12-11: New YouTube channel @LittleNineHeaven ("Little Nine Heaven SoCal") set up: banner, watermark, description, links, contact email; added to the homepage schema sameAs.
+
+- 2026-12-11: Backlink confirmed: Master McNeil's school directory https://littlenineheaven.com/schools.html links to https://l9hkungfu.com/ (Ajay Kumra, Santee, California).
