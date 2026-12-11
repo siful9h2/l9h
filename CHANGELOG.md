@@ -494,3 +494,4 @@
 - Language pages rebuilt (396; lang QA passed; also carries the homepage YouTube sameAs to the language homepages); QA passes.
 
 - 2026-12-11: Owner correction: Shih Shui and Taoist lovemaking are separate practices, taught separately. Removed "usually taught together / students who come to one are taught the other" from worldwide, all country pages (template), the Taoist Lovemaking page and the tantra blog post, in English and all 14 languages; rebuilt pages.
+- 2026-12-11: Owner description: Shih Shui = individual practice; Taoist lovemaking = couples practice blending yin and yang. Updated country/worldwide intro, partner FAQ, format line, Shih Shui and lovemaking "What is" answers and the relation answer, all languages.

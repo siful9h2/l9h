@@ -207,7 +207,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (owner, 2026-11-05: four, correcting the earlier "three"). Master Huang may be named publicly
   (owner, 2026-11-01: McNeil named him himself in a later newsletter).
 - Taoist lovemaking is ALWAYS taught to partners who study it together, never to someone single (owner, 2026-12-04).
-  Shih Shui can be studied alone or as a couple. Never write that lovemaking is taught "partnered or single".
+  Shih Shui is an individual practice (owner, 2026-12-11; replaces "alone or as a couple"). Never write that lovemaking is taught "partnered or single".
   Shih Shui and Taoist lovemaking are SEPARATE practices, taught separately (owner, 2026-12-11): never say they are taught
   together or that students of one are taught the other alongside it.
   How to describe them (owner, 2026-12-11): Shih Shui is an INDIVIDUAL practice in which the person strengthens their own
