@@ -1,0 +1,4 @@
+{
+  "_help": "Shop catalog (owner, 2026-12-11). One entry per product. kind: ebook | video | book (printed, sold on Amazon KDP). stripe_prices: the Stripe price IDs (price_...) whose purchase unlocks the files; payment_link: the Stripe Payment Link URL for the Buy button; files: objects in the private R2 bucket (key = path in the bucket, type = pdf | epub | video). amazon_url for printed books. author: credit (Master McNeil's items always credit him).",
+  "items": []
+}

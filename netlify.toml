@@ -4,3 +4,13 @@
 # Pushes to main happen once a week anyway.)
 [build]
   publish = "."
+
+# Shop downloads (owner, 2026-12-11): Stripe sends buyers to /download?session_id=...; the function checks the
+# payment and shows private, short-lived links to files in the private Cloudflare R2 bucket.
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/download"
+  to = "/.netlify/functions/download"
+  status = 200
