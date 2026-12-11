@@ -56,6 +56,10 @@
     "cs": {
       "in": "required",
       "to": "required"
+    },
+    "vi": {
+      "in": "tại {name}",
+      "to": "{name}"
     }
   },
   "country": {
@@ -226,6 +230,18 @@
       "Učte se {in}",
       "Soukromá osobní výuka Shih Shui (praní kostní dřeně, Xi Sui Gong) a taoistického milování se Sifu Ajayem Kumrou, který přijíždí za studenty {in}.",
       "Sifu Ajay Kumra přijíždí {to} vyučovat <a href=\"system-shih-shui.html\">Shih Shui</a> (praní kostní dřeně, Xi Sui Gong 洗髓功) a <a href=\"system-taoist-lovemaking.html\">taoistické milování</a> (fang chung shu) soukromě a osobně. Přijede za vámi: lekce probíhají tam, kde jste, individuálně nebo v malé skupině."
+    ],
+    "vi": [
+      "Dạy riêng · {name}",
+      "Shih Shui (Tẩy tủy) và nghệ thuật ân ái Đạo gia {in}",
+      "{name}, tại nơi bạn ở",
+      "Bạn không ở {name}?",
+      "Tôi có thể học Tẩy tủy (Xi Sui Gong) {in} không?",
+      "Có. Sifu Ajay Kumra đến {to} để dạy Shih Shui riêng và trực tiếp. Các chuyến đến được sắp xếp riêng với từng người qua email.",
+      "Nghệ thuật ân ái Đạo gia có được dạy {in} không?",
+      "Học {in}",
+      "Dạy riêng và trực tiếp Shih Shui (Tẩy tủy, Xi Sui Gong) và nghệ thuật ân ái Đạo gia cùng Sifu Ajay Kumra, người đến tận nơi học viên {in}.",
+      "Sifu Ajay Kumra đến {to} để dạy riêng và trực tiếp <a href=\"system-shih-shui.html\">Shih Shui</a> (tẩy tủy xương, Xi Sui Gong 洗髓功) và <a href=\"system-taoist-lovemaking.html\">nghệ thuật ân ái Đạo gia</a> (phòng trung thuật, fang chung shu). Thầy đến với bạn: buổi học diễn ra tại nơi bạn ở, kèm riêng một-một hoặc theo nhóm nhỏ."
     ]
   },
   "shared": {
@@ -243,7 +259,8 @@
       "it": "Sifu Ajay raggiunge gli allievi in qualsiasi paese. Insegna anche a Santee, in California (contea di San Diego).",
       "el": "Ο Sifu Ajay ταξιδεύει σε μαθητές σε κάθε χώρα. Διδάσκει επίσης στο Santee της Καλιφόρνιας (κομητεία Σαν Ντιέγκο).",
       "ko": "아제이 사부는 어느 나라든 제자를 찾아갑니다. 또한 캘리포니아주 샌티(샌디에이고 카운티)에서도 가르칩니다.",
-      "cs": "Sifu Ajay cestuje za studenty do jakékoli země. Vyučuje také v Santee v Kalifornii (okres San Diego)."
+      "cs": "Sifu Ajay cestuje za studenty do jakékoli země. Vyučuje také v Santee v Kalifornii (okres San Diego).",
+      "vi": "Sifu Ajay đến với học viên ở bất kỳ quốc gia nào. Thầy cũng dạy tại Santee, California (quận San Diego)."
     },
     "elsewhere": {
       "fr": "Sifu Ajay se déplace auprès des élèves <a href=\"worldwide.html\">partout dans le monde</a>. Il enseigne aussi à Santee, en Californie (comté de San Diego).",
@@ -254,7 +271,8 @@
       "ar": "يسافر السيفو أجاي إلى الطلاب <a href=\"worldwide.html\">في أي مكان في العالم</a>. ويدرّس أيضاً في سانتي، كاليفورنيا (مقاطعة سان دييغو).",
       "hi": "सिफ़ू अजय <a href=\"worldwide.html\">विश्व में कहीं भी</a> विद्यार्थियों के पास जाते हैं। वे सैंटी, कैलिफ़ोर्निया (सैन डिएगो काउंटी) में भी सिखाते हैं।",
       "ko": "아제이 사부는 <a href=\"worldwide.html\">세계 어디든</a> 제자를 찾아갑니다. 또한 캘리포니아주 샌티(샌디에이고 카운티)에서도 가르칩니다.",
-      "cs": "Sifu Ajay cestuje za studenty <a href=\"worldwide.html\">kamkoli na světě</a>. Vyučuje také v Santee v Kalifornii (okres San Diego)."
+      "cs": "Sifu Ajay cestuje za studenty <a href=\"worldwide.html\">kamkoli na světě</a>. Vyučuje také v Santee v Kalifornii (okres San Diego).",
+      "vi": "Sifu Ajay đến với học viên <a href=\"worldwide.html\">ở bất cứ nơi nào trên thế giới</a>. Thầy cũng dạy tại Santee, California (quận San Diego)."
     }
   }
 }
