@@ -20,7 +20,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   The chosen language is remembered (localStorage) and carried on links as ?lang=xx. Arabic is right-to-left.
   Korean (ko) and Czech (cs) were added 2026-12-01 (owner request, for South Korea and the Czech Republic). They cover only
   the international focus pages (worldwide, Shih Shui, Taoist Lovemaking, their own country page, nav/footer); other ko/cs
-  pages stay noindex until translated. New English text on those focus pages needs ko and cs too.
+  pages stay noindex until translated. Vietnamese (vi) was added the same way on 2026-12-11 (owner OK, for the Vietnam page). New English text on those focus pages needs ko and cs too.
 - Language pages for search engines (owner approved 2026-11-19: rank internationally in all 10 languages):
   `python3 tools/build_lang_pages.py` renders every page with i18n.js and saves static copies in <lang>/<page>.html
   (live at https://l9hkungfu.com/<lang>/<page>), adds hreflang tags to every version (English included, between

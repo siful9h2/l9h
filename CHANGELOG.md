@@ -477,3 +477,6 @@
 - Language pages rebuilt (396; lang QA passed); QA passes.
 - Owner request (Dec 10, chat: 'track all of them'): daily watch list adds bagua/baguazhang, chen tai chi, tai chi, little nine heaven, nine chamber fist and huang ti (US). CLAUDE.md and tools/keyword-research.md updated. Owner's keyword spreadsheet (Claude Sheet 'L9H Keyword Rankings') lists them as not checked yet.
 - Owner (Dec 10, chat): keep the scan's open items for later. Saved in tools/open-questions.md; reminder set for Mon Dec 14, 10 AM PT.
+
+## 2026-12-11
+- Proposal (proposal/countries-be-ar-in-ru-vn): new travel pages for Belgium (French), Argentina (Spanish), India (Hindi), Russia (Russian) and Vietnam (Vietnamese, new focus-pages-only language like ko/cs), chosen from Semrush country search volume. Sitemap, hub list and language pages rebuilt.
