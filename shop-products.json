@@ -1,4 +1,248 @@
 {
   "_help": "Shop catalog (owner, 2026-12-11). One entry per product. kind: ebook | video | book (printed, sold on Amazon KDP). stripe_prices: the Stripe price IDs (price_...) whose purchase unlocks the files; payment_link: the Stripe Payment Link URL for the Buy button; files: objects in the private R2 bucket (key = path in the bucket, type = pdf | epub | video). amazon_url for printed books. author: credit (Master McNeil's items always credit him).",
-  "items": []
+  "items": [
+    {
+      "slug": "whispers-of-the-tao-paperback",
+      "title": "Whispers of the Tao: The River of Sacred Intimacy",
+      "kind": "book",
+      "price_usd": 29.99,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2025-07-Whispers_of_the_Tao_Cover-1.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "tzu-men-chuan-paperback",
+      "title": "Tzu-Men Chuan: The Art of Poison Fingers",
+      "kind": "book",
+      "price_usd": 29.99,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2026-05-TZU_MEN_CHAUN_cover.png",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "whispers-of-the-tao-ebook",
+      "title": "Whispers of the Tao: The River of Sacred Intimacy (eBook)",
+      "kind": "ebook",
+      "price_usd": null,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2025-07-Whispers_of_the_Tao_Cover-1.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "complete-iron-hand",
+      "title": "The Complete Iron Hand Training Method",
+      "kind": "ebook",
+      "price_usd": 27,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2021-10-complete_iron_hand.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "lost-taoist-wisdom-wu-tao",
+      "title": "Lost Taoist Wisdom of Little Nine Heaven Wu Tao Kung Fu",
+      "kind": "ebook",
+      "price_usd": 25,
+      "author": "Grandmaster Chiao Chang-Hung, translated by James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2022-04-Lost_Taoist_Wisdom_of_Little_Nine_Heaven_Wu_Tao_Kung_fu.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "chinese-psychic-healing",
+      "title": "Chinese Psychic Healing",
+      "kind": "ebook",
+      "price_usd": null,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2021-10-Chinese_Psychic_Healing.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "splashing-hands-ebook",
+      "title": "The Devastating Street Style of Splashing Hands",
+      "kind": "ebook",
+      "price_usd": 23,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-splashing_hands_ebook.png",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "internal-cultivation",
+      "title": "Lost Taoist Wisdom of Little Nine Heaven: Techniques for Internal Cultivation",
+      "kind": "ebook",
+      "price_usd": 30,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2024-06-Techniques_for_Internal_Cultivation.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "medicine-within-our-bodies",
+      "title": "Medicine within Our Bodies",
+      "kind": "ebook",
+      "price_usd": 23,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-medicine_within_our_bodies_ebook.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "unity-tai-chi-tao-teh-ching",
+      "title": "The Unity Between Tai-Chi & Tao Teh Ching",
+      "kind": "ebook",
+      "price_usd": 23,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Unity_Between_Tai_Chi__med.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "training-with-grandmaster-chiao",
+      "title": "Training with the Legendary Grandmaster Chiao Chang-Hung",
+      "kind": "ebook",
+      "price_usd": 23,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2019-10-Training_Legendary_Grandmaster_Chiao.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "last-of-the-living-legends",
+      "title": "Last of the Living Legends (2nd Edition)",
+      "kind": "ebook",
+      "price_usd": 23,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2020-02-cover.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "tui-na",
+      "title": "Ancient Chinese Healing Art of Tui-Na",
+      "kind": "video",
+      "price_usd": 32,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-tptuina.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "shaolin-staff",
+      "title": "Shaolin Staff",
+      "kind": "video",
+      "price_usd": 32,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Staff_medium.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "tien-gunn",
+      "title": "Tien Gunn 1 & 2",
+      "kind": "video",
+      "price_usd": 37,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Tien_Gunn_medium.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "advanced-iron-hand",
+      "title": "Advanced Iron Hand Training",
+      "kind": "video",
+      "price_usd": null,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Advanced_Iron_Fist_Training_DVD_med.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "splashing-hands-1-9",
+      "title": "Splashing Hands Volumes 1-9",
+      "kind": "video",
+      "price_usd": 279,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-splashing_hands_cover_small.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "chen-tai-chi-1-2",
+      "title": "Chen Style Tai-Chi Vol. 1 & 2",
+      "kind": "video",
+      "price_usd": 37,
+      "author": "James W. McNeil, featuring Pan Wing-Chow",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Chen_DVD_medium-e1555949848568.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "eight-section-brocade",
+      "title": "Eight Section Brocade",
+      "kind": "video",
+      "price_usd": 32,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Brocade_medium.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "mastering-hsing-i",
+      "title": "Mastering Hsing-I 1-10",
+      "kind": "video",
+      "price_usd": 125,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2018-09-hsing-i_cover_med.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "butterfly-knives",
+      "title": "The Butterfly Knives",
+      "kind": "video",
+      "price_usd": 32,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-Butterfly_medium.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    },
+    {
+      "slug": "chi-kung-acupressure",
+      "title": "Chi-Kung Acupressure for Health",
+      "kind": "video",
+      "price_usd": 32,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2016-11-tpacup.jpg",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": []
+    }
+  ],
+  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed."
 }
