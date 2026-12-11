@@ -171,7 +171,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   "no street address is published" on the site either (owner, 2026-11-01).
 - Classes are private and by appointment, taught one-on-one or in small groups. Class hours (owner, 2026-12-07; on the site, in the homepage schema and on Google/Bing): Monday to Friday 4-6 PM, Sunday 10 AM-2 PM, Saturday closed; plus (owner, 2026-12-08) a weekly group class in Chen Tai Chi and Qigong ONLY, Tuesdays 10-11:30 AM at J St Harbor Park, Chula Vista (public park), free with a suggested $5 donation; Meetup event https://www.meetup.com/san-diego-martial-arts-meetup-group/events/jhxhcvyjcqbtb/ (weekly until 2027-06-08).
 - Pricing (owner, 2026-12-07): kung fu is $100 for four 1 to 1.5 hour classes. Don't put prices on the website unless the owner asks.
-- Social accounts (owner is admin of all three, 2026-12-07): facebook.com/littlenineheaven, instagram.com/littlenineheaven, instagram.com/littlenineheaven.inc. Superprof: owner's listings (Kung-fu, Qi Gong) on superprof.com.
+- Social accounts (owner is admin of all three, 2026-12-07): facebook.com/littlenineheaven, instagram.com/littlenineheaven, instagram.com/littlenineheaven.inc; YouTube youtube.com/@LittleNineHeaven (channel UCZ6lRefoqj63bjZvjG_24AA, set up 2026-12-11). Superprof: owner's listings (Kung-fu, Qi Gong) on superprof.com.
 - The first class is a free introductory class ONLY for the martial arts (tai chi / Chen Tai-Chi, Hsing-I, Ba Kua, kung fu,
   Little Nine Heaven, Splashing Hands, Tzu Men Chuan, Iron Hand). Owner rule 2026-12-01: NEVER say or imply the first lesson
   is free for Shih Shui (marrow washing) or Taoist lovemaking, and (owner confirmed the same day) not for Chi-Kung/qigong or

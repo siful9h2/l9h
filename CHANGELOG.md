@@ -483,3 +483,5 @@
 - SEO (international): Shih Shui h1 'Shih Shui (Xi Sui Gong, Xi Sui Jing): Bone Marrow Washing' (Xi Sui Jing 480 global vs Xi Sui Gong 50). 14 languages.
 - Rankings: two new US keywords ('hsing yi' #23, 'tai chi class san diego ca' #63); 13 organic keywords, 414 backlinks.
 - Language pages rebuilt (396; lang QA passed); QA passes.
+
+- 2026-12-11: New YouTube channel @LittleNineHeaven ("Little Nine Heaven SoCal") set up: banner, watermark, description, links, contact email; added to the homepage schema sameAs.
