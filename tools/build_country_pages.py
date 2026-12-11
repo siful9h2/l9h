@@ -30,10 +30,7 @@ def page_name(slug): return f'marrow-washing-{slug}.html'
 PAGE_LANGS = {page_name(s): ([] if L == 'en' else [L]) for s, _, L in COUNTRIES}
 
 # ---- shared text (same keys on every page, so each is translated once per language) ----
-INTRO_2 = ("These are two separate practices, each taught on its own. Shih Shui is nei-kung: specific breathing methods, strengthening of "
-           "the deep structures and directed energy circulation, with work on sexual energy at its centre. Taoist "
-           "lovemaking is the classical art of conserving, transforming and circulating that same energy, the "
-           "<em>jing</em>, instead of spending it carelessly.")
+INTRO_2 = ("These are two separate practices, each taught on its own. Shih Shui is an individual practice: nei-kung, with specific breathing methods, strengthening of the deep structures and directed energy circulation, through which a person strengthens their own system and sexual energy. Taoist lovemaking is a couples practice: partners blend the yin and yang of their sexual energy, the <em>jing</em>, to strengthen each other instead of spending it carelessly.")
 DIRECT = ("Shih Shui has been widely and badly copied, and much of what circulates under its name is taught wrong by "
           "people who never received correction. Here it is passed on the way it always has been: in person, from "
           "teacher to student, stage by stage, with every detail corrected, as the masters before taught it. "
@@ -49,7 +46,7 @@ LINEAGE_3 = ("Master McNeil learned the bedchamber arts from Master Hsu Hong-Chi
              "women in the mountains who were experts in them.")
 HOW = [
     "Private and in person only: there are no video or online lessons.",
-    "One-on-one, as a couple, or in a small group.",
+    "Shih Shui one-on-one or in a small group; Taoist lovemaking with couples.",
     "Open to adult men and women. No martial arts experience is needed.",
     "The length of the visit, the schedule and travel are arranged individually.",
 ]
@@ -60,7 +57,7 @@ FAQ_SHARED = [
     ("Are lessons available online?",
      "No. Shih Shui and Taoist lovemaking are taught in person only, so every detail can be corrected."),
     ("Do I need a partner?",
-     "For Shih Shui, no: men and women study it on their own or as a couple. Taoist lovemaking is always taught to partners who study it together."),
+     "For Shih Shui, no: it is an individual practice, in which each person strengthens their own system and sexual energy. Taoist lovemaking is a couples practice, always taught to partners who study it together."),
     ("How is a visit arranged?",
      "By email, individually. Write through the contact form or to info@l9hkungfu.com with where you are and what you would like to learn."),
 ]
