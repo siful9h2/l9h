@@ -19,5 +19,5 @@ Netlify env vars (all five saved 2026-12-11, marked secret; they apply from the 
 
 ## Paperback shipping (owner, 2026-12-11)
 Calculated at checkout from the destination: buyer picks the country on the shop page, netlify/functions/book-checkout.mjs creates a Stripe Checkout Session limited to that country with the zone's rates from shop-products.json "shipping" (own rate table, worldwide, ~1 lb/book). Stripe Payment Links can't vary shipping by address, and Stripe's dynamic shipping updates only work with embedded checkout, so this is the simple equivalent.
-- [ ] Owner approves the rate table
+- [x] Owner approved 4 zones 2026-12-11: US $5.99 Media Mail / $12.99 Ground Advantage (+$1.50/+$2 per extra book); Canada & Mexico $27.99 (+$6); Zone A $34.99 (+$7); Zone B $42.99 (+$8). Buy labels online at USPS commercial prices.
 - [ ] Stripe key needs Checkout Sessions: Write (currently Read) for book-checkout

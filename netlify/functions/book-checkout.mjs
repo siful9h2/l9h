@@ -11,7 +11,7 @@ const SITE = 'https://l9hkungfu.com';
 
 export function zoneFor(country, shipping) {
   const c = String(country || '').toUpperCase();
-  return shipping.zones.find(z => z.countries.includes(c)) || shipping.zones.find(z => z.countries.includes('*'));
+  return shipping.zones.find(z => z.countries.includes(c));
 }
 
 export function shippingOptions(zone, qty, currency = 'usd') {
@@ -39,6 +39,8 @@ export default async (req) => {
   const qty = Math.min(Math.max(parseInt(q.get('qty') || '1', 10) || 1, 1), 10);
   if (!book || !/^[A-Z]{2}$/.test(country)) return new Response('Unknown book or country', { status: 400 });
   const zone = zoneFor(country, products.shipping);
+  if (!zone) return new Response("Sorry, we can't ship paperbacks to that country. Please write to info@l9hkungfu.com.", { status: 400 });
+  if (!zone) return new Response('Sorry, we can\'t ship paperbacks to that country. Please write to info@l9hkungfu.com.', { status: 400 });
   const session = form({
     mode: 'payment',
     line_items: [{ price_data: { currency: 'usd', unit_amount: Math.round(book.price_usd * 100),
