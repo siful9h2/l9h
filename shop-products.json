@@ -10,7 +10,8 @@
       "cover_source": "https://littlenineheaven.com/photos/live/2025-07-Whispers_of_the_Tao_Cover-1.jpg",
       "stripe_prices": [],
       "payment_link": null,
-      "files": []
+      "files": [],
+      "fulfillment": "Owner ships from his own printed stock (owner, 2026-12-11); Stripe Payment Link collects the shipping address."
     },
     {
       "slug": "tzu-men-chuan-paperback",
@@ -21,7 +22,8 @@
       "cover_source": "https://littlenineheaven.com/photos/live/2026-05-TZU_MEN_CHAUN_cover.png",
       "stripe_prices": [],
       "payment_link": null,
-      "files": []
+      "files": [],
+      "fulfillment": "Owner ships from his own printed stock (owner, 2026-12-11); Stripe Payment Link collects the shipping address."
     },
     {
       "slug": "whispers-of-the-tao-ebook",
@@ -242,7 +244,19 @@
       "stripe_prices": [],
       "payment_link": null,
       "files": []
+    },
+    {
+      "slug": "internal-kung-fu-guide",
+      "title": "Little Nine Heaven Internal Kung-Fu Guide",
+      "kind": "ebook",
+      "price_usd": 0,
+      "author": "James W. McNeil",
+      "cover_source": "https://littlenineheaven.com/photos/live/2026-07-Little_Nine_Heaven_Guide_Cover_mid.png",
+      "stripe_prices": [],
+      "payment_link": null,
+      "files": [],
+      "note": "Free download"
     }
   ],
-  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed."
+  "source": "Draft 2026-12-11 from Master McNeil's shop (littlenineheaven.com/shop.html); Little Nine Heaven Productions / Publications; owner has explicit permission. Prices copied from there, owner to confirm. null price = not listed. Owner 2026-12-11: carry all 22 + free guide, same prices; files to come via a Google Drive/Dropbox link."
 }
