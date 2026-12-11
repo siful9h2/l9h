@@ -171,7 +171,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   "no street address is published" on the site either (owner, 2026-11-01).
 - Classes are private and by appointment, taught one-on-one or in small groups. Class hours (owner, 2026-12-07; on the site, in the homepage schema and on Google/Bing): Monday to Friday 4-6 PM, Sunday 10 AM-2 PM, Saturday closed; plus (owner, 2026-12-08) a weekly group class in Chen Tai Chi and Qigong ONLY, Tuesdays 10-11:30 AM at J St Harbor Park, Chula Vista (public park), free with a suggested $5 donation; Meetup event https://www.meetup.com/san-diego-martial-arts-meetup-group/events/jhxhcvyjcqbtb/ (weekly until 2027-06-08).
 - Pricing (owner, 2026-12-07): kung fu is $100 for four 1 to 1.5 hour classes. Don't put prices on the website unless the owner asks.
-- Social accounts (owner is admin of all three, 2026-12-07): facebook.com/littlenineheaven, instagram.com/littlenineheaven, instagram.com/littlenineheaven.inc. Superprof: owner's listings (Kung-fu, Qi Gong) on superprof.com.
+- Social accounts (owner is admin of all three, 2026-12-07): facebook.com/littlenineheaven, instagram.com/littlenineheaven, instagram.com/littlenineheaven.inc; YouTube youtube.com/@LittleNineHeaven (channel UCZ6lRefoqj63bjZvjG_24AA, set up 2026-12-11). Superprof: owner's listings (Kung-fu, Qi Gong) on superprof.com.
 - The first class is a free introductory class ONLY for the martial arts (tai chi / Chen Tai-Chi, Hsing-I, Ba Kua, kung fu,
   Little Nine Heaven, Splashing Hands, Tzu Men Chuan, Iron Hand). Owner rule 2026-12-01: NEVER say or imply the first lesson
   is free for Shih Shui (marrow washing) or Taoist lovemaking, and (owner confirmed the same day) not for Chi-Kung/qigong or
@@ -179,7 +179,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   international content; general site-wide wording says "first martial arts class".
 - Contact: the website's contact form or email info@l9hkungfu.com (forwards to the owner's Gmail via ImprovMX).
   No phone number on the site, Google profile or listings (owner, 2026-11-20). Exception (owner, 2026-12-07): Yelp and Apple Business require
-  one, so they use the owner's Google Voice number (on those two listings only; still not on the site, Google or Bing).
+  one, so they use the owner's Google Voice number (on those two listings only; still not on the site, Google or Bing). Stripe (2026-12-11): support phone is the Google Voice number (hidden on receipts) and support address is the LLC's Wyoming address (30 N Gould St Ste R, Sheridan, WY 82801), never the Santee home address.
 - Classes meet outdoors, the way these arts were traditionally practiced (confirmed by owner 2026-11-19).
 - Google Business Profile: two verified profiles existed (2026-11-19). Owner decided (option 1) to keep the older one
   (store code 02709075749835062857) WITH its street address shown on Google, because its "Martial arts school" category
@@ -208,6 +208,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (owner, 2026-11-01: McNeil named him himself in a later newsletter).
 - Taoist lovemaking is ALWAYS taught to partners who study it together, never to someone single (owner, 2026-12-04).
   Shih Shui can be studied alone or as a couple. Never write that lovemaking is taught "partnered or single".
+  Shih Shui and Taoist lovemaking are SEPARATE practices, taught separately (owner, 2026-12-11): never say they are taught
+  together or that students of one are taught the other alongside it.
 - Shih Shui may also be called Xi Sui Jing (洗髓經, simplified 洗髓经), alongside Xi Sui Gong (owner confirmed 2026-12-01).
 - Ajay also teaches privately around the world, traveling to students at their locations (confirmed 2026-11-01).
   He will travel to ANY country, not just the ones he has taught in (owner, 2026-11-20); never imply a fixed list.

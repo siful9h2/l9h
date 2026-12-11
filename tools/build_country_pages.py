@@ -30,7 +30,7 @@ def page_name(slug): return f'marrow-washing-{slug}.html'
 PAGE_LANGS = {page_name(s): ([] if L == 'en' else [L]) for s, _, L in COUNTRIES}
 
 # ---- shared text (same keys on every page, so each is translated once per language) ----
-INTRO_2 = ("The two practices belong together. Shih Shui is nei-kung: specific breathing methods, strengthening of "
+INTRO_2 = ("These are two separate practices, each taught on its own. Shih Shui is nei-kung: specific breathing methods, strengthening of "
            "the deep structures and directed energy circulation, with work on sexual energy at its centre. Taoist "
            "lovemaking is the classical art of conserving, transforming and circulating that same energy, the "
            "<em>jing</em>, instead of spending it carelessly.")
@@ -87,7 +87,7 @@ def country_text(C, label=None):
             (f'Can I learn marrow washing (Xi Sui Gong) in {C}?',
              f'Yes. Sifu Ajay Kumra travels to {C} to teach Shih Shui privately and in person. Visits are arranged individually by email.'),
             (f'Is Taoist lovemaking taught in {C}?',
-             f'Yes, privately, to adults who approach it as cultivation. It is usually taught together with Shih Shui, because the two overlap directly.'),
+             f'Yes, privately, to couples who study it together and approach it as cultivation. It is taught as its own practice, separately from Shih Shui.'),
         ] + FAQ_SHARED,
         'cta_h': f'Learn in {C}',
         'crumb': label,
@@ -113,7 +113,7 @@ HUB = {
         ('Where do you teach marrow washing (Xi Sui Gong)?',
          'Anywhere in the world. Sifu Ajay Kumra travels to students at their location, and also teaches in Santee, California (San Diego County).'),
         ('Is Taoist lovemaking taught outside the United States?',
-         'Yes, privately, to adults who approach it as cultivation, wherever they are. It is usually taught together with Shih Shui, because the two overlap directly.'),
+         'Yes, privately, to couples who study it together and approach it as cultivation, wherever they are. It is taught as its own practice, separately from Shih Shui.'),
     ] + FAQ_SHARED,
     'cta_h': 'Learn Wherever You Are',
     'crumb': 'Worldwide',

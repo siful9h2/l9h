@@ -71,6 +71,13 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | sexualidad taoista (ES) | 0 | n/a | Dec 9; 1.1K global (Argentina 260, Vietnam 260, Mexico 110). + 'prácticas sexuales taoístas' 20. Spanish Taoist Lovemaking description now says 'sexo y sexualidad taoísta'. |
 | tai chi chula vista (US) | 20 | n/a | Dec 9 (new Tuesday class); + 'tai chi classes chula vista' 20. Chen Tai-Chi description now mentions the Chula Vista class. |
 
+| fang chung shu | 20 | n/a | Dec 11; 60 global (Brazil, Germany, US 20 each). Already in the Taoist Lovemaking h1/description in every language. |
+| taoist sex techniques | 0 | n/a | Dec 11; 30 global (India 20). Not worth targeting. |
+| baguazhang | 2,900 | 23% (easy) | Dec 11; informational; 10.2K global (BR 480, UK 480, CA 320). + 'baguazhang martial arts' 590 (KD 3), 'baguazhang near me' 170 (KD 5), 'baguazhang meaning' 110. Five times 'bagua zhang' (590). Ba Kua title now says 'Baguazhang'. |
+| taoistische sexualität (Germany) | 90 | 11% (very easy) | Dec 11; informational; all 90 searches in Germany (cluster 'taoismus sexualität'). German Taoist Lovemaking title and description now use it. |
+| 洗髓經 (Taiwan) | n/a | n/a | Dec 11; no Taiwan data; 50 global (CA 30, JP 20); variations are mostly video-game searches. |
+| internal kung fu (US) | 20 | n/a | Dec 11; 250 global (IN 30). Homepage title already 'Internal Kung Fu & Tai Chi Classes'. |
+
 ## Daily watch list (owner, 2026-12-09)
 Checked by the daily run in Organic Rankings (filter the keyword list), rotating country databases over the week:
 - taoist sex: US, UK (Taoist Lovemaking page)
