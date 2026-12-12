@@ -5,6 +5,11 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-12 https://l9hkungfu.com/system-ba-kua (title now 'Baguazhang'; published Sat 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/system-shih-shui (h1 adds Xi Sui Jing; separate-practice wording; published 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/worldwide (Shih Shui individual / lovemaking couples wording; published 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/de/system-taoist-lovemaking (German title 'taoistische Sexualität'; published 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/teacher-hsu (new photos, PR #18; published 2026-12-12)
 - [ ] 2026-12-10 https://l9hkungfu.com/blog-taoist-lovemaking-vs-tantra (new post, released Thu 2026-12-10)
 - [ ] 2026-12-10 https://l9hkungfu.com/blog (re-crawl: new post card)
 - [ ] 2026-12-07 https://l9hkungfu.com/ (class hours added; published Thu 2026-12-10, submit now)

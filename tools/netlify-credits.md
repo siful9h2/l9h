@@ -40,3 +40,6 @@ After the Dec 7 publish: ~180 left until Dec 24 (estimate). Next publish Thu Dec
 | 2026-12-10 | main@ae74cc8 | Pushed (Thu publish: Taoist Lovemaking vs Tantra post, Hsing-I Xing Yi wording, Tuesday Chula Vista class, Shih Shui iron crotch line, class hours, SEO); confirmed live 2026-12-10 (Hsing-I Xing Yi Q&A and the Tantra post served) | 15 | ~165 |
 
 After the Dec 10 publish: ~165 left until Dec 24 (estimate, if the deploy ran). Next publish Sat Dec 12 if staging has changes; Thu Dec 17 releases What Makes a Kung Fu Master.
+| 2026-12-12 | main@708975a | Pushed (Sat publish: PR #18 photos, Shih Shui/Taoist lovemaking separate-practice wording, Baguazhang title, Xi Sui Jing h1, German lovemaking title, YouTube sameAs, llms.txt hours, zh/ja Hsu surname fix, fr/de/pt country-page answer); live check pending (site not reachable from this run) | 15 | ~150 |
+
+After the Dec 12 publish: ~150 left until Dec 24 (estimate, if the deploy ran). Next publish Mon Dec 14 if staging has changes; Thu Dec 17 releases What Makes a Kung Fu Master.
