@@ -512,3 +512,4 @@
 - Both translated into all 15 languages (incl. the new Vietnamese), keeping each language's search terms; also fixes the Korean lovemaking description's doubled '방중술(방중술)' and translates the Vietnamese Shih Shui h1 (was English since the Dec 11 h1 change).
 - Rankings: 'hsing i' #50 in Position Tracking (was #48); backlinks 415. Keyword data: xing yi quan 720/KD 11 (US), bone marrow washing 20 (120 global), sesso taoista (IT) 0.
 - Language pages rebuilt (404; lang QA passed); QA passes.
+- Search Console read (owner's extra run): 28 days to Dec 10: 15 clicks, 486 impressions, avg position 20.5 (Dec 5 reading: 9 / 344 / 18.1). Logged in tools/semrush-log.md and the dashboard's gsc file.
