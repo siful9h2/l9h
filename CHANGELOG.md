@@ -513,3 +513,4 @@
 - Rankings: 'hsing i' #50 in Position Tracking (was #48); backlinks 415. Keyword data: xing yi quan 720/KD 11 (US), bone marrow washing 20 (120 global), sesso taoista (IT) 0.
 - Language pages rebuilt (404; lang QA passed); QA passes.
 - Search Console read (owner's extra run): 28 days to Dec 10: 15 clicks, 486 impressions, avg position 20.5 (Dec 5 reading: 9 / 344 / 18.1). Logged in tools/semrush-log.md and the dashboard's gsc file.
+- IndexNow (Dec 12, owner asked): pinged the five new travel pages (Belgium, Argentina, India, Russia, Vietnam) and /worldwide; empty replies = accepted. Google: these five plus this morning's five pages are in tools/indexing-queue.md for the daily Search Console task.
