@@ -503,3 +503,5 @@
 ## 2026-12-12 (owner in chat: "i approve all. update the website now")
 - Owner approved PR #17: five new travel pages (Belgium, Argentina, India, Russia, Vietnam) plus Vietnamese for the international focus pages. Merged into staging; kept staging's newer German Taoist Lovemaking title/description (the proposal branch had the older wording) and the fr/de/pt country-page answer. Country pages and language pages rebuilt (404; lang QA passed); QA passes (52 pages).
 - Extra publish at the owner's request (second deploy today).
+- Extra publish pushed (main@0b37ee7) and confirmed live: /worldwide lists all 20 countries. Credits ~135 until Dec 24 (estimate). New pages added to the Search Console queue.
+- SEO (on staging, live Mon Dec 14): homepage WebSite JSON-LD (site name 'Little Nine Heaven SoCal') so Google can show the name instead of the domain. Prompted by the owner asking why Google shows no sitelinks under l9hkungfu.com. Language pages rebuilt.

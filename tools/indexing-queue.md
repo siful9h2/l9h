@@ -5,6 +5,11 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-12 https://l9hkungfu.com/marrow-washing-belgium (new travel page, live 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/marrow-washing-argentina (new travel page, live 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/marrow-washing-india (new travel page, live 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/marrow-washing-russia (new travel page, live 2026-12-12)
+- [ ] 2026-12-12 https://l9hkungfu.com/marrow-washing-vietnam (new travel page, live 2026-12-12)
 - [ ] 2026-12-12 https://l9hkungfu.com/system-ba-kua (title now 'Baguazhang'; published Sat 2026-12-12)
 - [ ] 2026-12-12 https://l9hkungfu.com/system-shih-shui (h1 adds Xi Sui Jing; separate-practice wording; published 2026-12-12)
 - [ ] 2026-12-12 https://l9hkungfu.com/worldwide (Shih Shui individual / lovemaking couples wording; published 2026-12-12)
