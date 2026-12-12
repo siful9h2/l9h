@@ -514,3 +514,4 @@
 - Language pages rebuilt (404; lang QA passed); QA passes.
 - Search Console read (owner's extra run): 28 days to Dec 10: 15 clicks, 486 impressions, avg position 20.5 (Dec 5 reading: 9 / 344 / 18.1). Logged in tools/semrush-log.md and the dashboard's gsc file.
 - Proposal (owner said "Yes" in chat): site icon (favicon.ico 16/32/48, favicon.svg, apple-touch-icon.png), a simplified gold Lo Shu grid on the site's dark ink color, linked from every page after <title>; country and language pages rebuilt (lang QA passed). Branch proposal/favicon, PR against staging.
+- IndexNow (Dec 12, owner asked): pinged the five new travel pages (Belgium, Argentina, India, Russia, Vietnam) and /worldwide; empty replies = accepted. Google: these five plus this morning's five pages are in tools/indexing-queue.md for the daily Search Console task.
