@@ -78,6 +78,10 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | 洗髓經 (Taiwan) | n/a | n/a | Dec 11; no Taiwan data; 50 global (CA 30, JP 20); variations are mostly video-game searches. |
 | internal kung fu (US) | 20 | n/a | Dec 11; 250 global (IN 30). Homepage title already 'Internal Kung Fu & Tai Chi Classes'. |
 
+| sesso taoista (Italy) | 0 | n/a | Dec 12; all 5 variations 0. Italians search 'shih shui' instead (3.6K/mo, site #4 with /it/). |
+| bone marrow washing | 20 | n/a | Dec 12; 120 global (AU, CA, DE, UK, US 20 each); 45 variations, 140 total (many are cooking searches). Shih Shui description now says 'bone marrow washing qigong'. |
+| xing yi quan | 720 | 11% (very easy) | Dec 12; informational; 4.0K global (ID 170, IN 170, BR 140, CA 140, DE 140). Hsing-I title/h1/alternateName already use it; Google ranks the blog's Hsing-I Part 1 for 'hsing i' instead of /system-hsing-i. |
+
 ## Daily watch list (owner, 2026-12-09)
 Checked by the daily run in Organic Rankings (filter the keyword list), rotating country databases over the week:
 - taoist sex: US, UK (Taoist Lovemaking page)

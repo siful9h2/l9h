@@ -505,3 +505,10 @@
 - Extra publish at the owner's request (second deploy today).
 - Extra publish pushed (main@0b37ee7) and confirmed live: /worldwide lists all 20 countries. Credits ~135 until Dec 24 (estimate). New pages added to the Search Console queue.
 - SEO (on staging, live Mon Dec 14): homepage WebSite JSON-LD (site name 'Little Nine Heaven SoCal') so Google can show the name instead of the domain. Prompted by the owner asking why Google shows no sitelinks under l9hkungfu.com. Language pages rebuilt.
+
+## 2026-12-12 (daily Semrush run; on staging, live with the next publish, Mon Dec 14)
+- SEO (international): Taoist Lovemaking meta/og/JSON-LD description now 'Taoist lovemaking (fang chung shu), or Taoist sex: a couples practice blending yin and yang sexual energy to strengthen both partners, taught worldwide.' (owner's Dec 11 couples description; was 'sexual practices that conserve sexual energy for health').
+- SEO (international): Shih Shui description now 'Shih Shui (Xi Sui Jing / Xi Sui Gong, bone marrow washing qigong): an individual practice that strengthens your own system and sexual energy, taught worldwide.' (owner's Dec 11 individual-practice description).
+- Both translated into all 15 languages (incl. the new Vietnamese), keeping each language's search terms; also fixes the Korean lovemaking description's doubled '방중술(방중술)' and translates the Vietnamese Shih Shui h1 (was English since the Dec 11 h1 change).
+- Rankings: 'hsing i' #50 in Position Tracking (was #48); backlinks 415. Keyword data: xing yi quan 720/KD 11 (US), bone marrow washing 20 (120 global), sesso taoista (IT) 0.
+- Language pages rebuilt (404; lang QA passed); QA passes.
