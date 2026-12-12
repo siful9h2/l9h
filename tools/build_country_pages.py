@@ -19,7 +19,7 @@ TEMPLATE = 'system-shih-shui.html'
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-LANGS = ['zh', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'th', 'ar', 'hi', 'it', 'el', 'ko', 'cs']
+LANGS = ['zh', 'es', 'fr', 'de', 'pt', 'ru', 'ja', 'th', 'ar', 'hi', 'it', 'el', 'ko', 'cs', 'vi']
 DATA = json.load(open(os.path.join(HERE, 'countries.json'), encoding='utf-8'))['countries']
 TPL = json.load(open(os.path.join(HERE, 'country_templates.json'), encoding='utf-8'))
 # slug, English name, language of the country's own page ('en' = English only)

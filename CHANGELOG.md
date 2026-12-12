@@ -478,21 +478,18 @@
 - Owner request (Dec 10, chat: 'track all of them'): daily watch list adds bagua/baguazhang, chen tai chi, tai chi, little nine heaven, nine chamber fist and huang ti (US). CLAUDE.md and tools/keyword-research.md updated. Owner's keyword spreadsheet (Claude Sheet 'L9H Keyword Rankings') lists them as not checked yet.
 - Owner (Dec 10, chat): keep the scan's open items for later. Saved in tools/open-questions.md; reminder set for Mon Dec 14, 10 AM PT.
 
+## 2026-12-11
+- Proposal (proposal/countries-be-ar-in-ru-vn): new travel pages for Belgium (French), Argentina (Spanish), India (Hindi), Russia (Russian) and Vietnam (Vietnamese, new focus-pages-only language like ko/cs), chosen from Semrush country search volume. Sitemap, hub list and language pages rebuilt.
 ## 2026-12-11 (daily Semrush run; on staging, live with the Sat Dec 12 publish)
 - SEO (domestic): Ba Kua title/og:title 'Ba Kua (Baguazhang) Classes in San Diego | Santee, CA' (was 'Bagua Zhang'): Semrush shows 'baguazhang' at 2.9K/mo US, KD 23, five times 'bagua zhang'. Translations updated.
 - SEO (international): Shih Shui h1 'Shih Shui (Xi Sui Gong, Xi Sui Jing): Bone Marrow Washing' (Xi Sui Jing 480 global vs Xi Sui Gong 50). 14 languages.
 - Rankings: two new US keywords ('hsing yi' #23, 'tai chi class san diego ca' #63); 13 organic keywords, 414 backlinks.
-- Language pages rebuilt (396; lang QA passed); QA passes.
-
 - 2026-12-11: New YouTube channel @LittleNineHeaven ("Little Nine Heaven SoCal") set up: banner, watermark, description, links, contact email; added to the homepage schema sameAs.
-
 - 2026-12-11: Backlink confirmed: Master McNeil's school directory https://littlenineheaven.com/schools.html links to https://l9hkungfu.com/ (Ajay Kumra, Santee, California).
-
 ## 2026-12-11 (daily Semrush run, Fri afternoon; on staging, live with the Sat Dec 12 publish)
 - SEO (international): German Taoist Lovemaking title 'Taoistische Liebeskunst & taoistische Sexualität | Weltweit' and meta description 'Taoistische Liebeskunst (Fang Chung Shu) und taoistische Sexualität: ...' (Semrush: 'taoistische sexualität' 90/mo in Germany, KD 11).
 - Keyword data: 洗髓經 (TW) no data (50 global); internal kung fu 20 US / 250 global.
 - Language pages rebuilt (396; lang QA passed; also carries the homepage YouTube sameAs to the language homepages); QA passes.
-
 - 2026-12-11: Owner correction: Shih Shui and Taoist lovemaking are separate practices, taught separately. Removed "usually taught together / students who come to one are taught the other" from worldwide, all country pages (template), the Taoist Lovemaking page and the tantra blog post, in English and all 14 languages; rebuilt pages.
 - 2026-12-11: Owner description: Shih Shui = individual practice; Taoist lovemaking = couples practice blending yin and yang. Updated country/worldwide intro, partner FAQ, format line, Shih Shui and lovemaking "What is" answers and the relation answer, all languages.
 
@@ -502,3 +499,7 @@
 - Language pages rebuilt (396; lang QA passed; also carries PR #18's photos to the language pages); QA passes.
 - Publish: merged staging into main and pushed once (main@708975a): PR #18 photos (22), Shih Shui / Taoist lovemaking separate-practice wording, Ba Kua 'Baguazhang' title, Shih Shui h1 'Xi Sui Jing', German lovemaking title/description, YouTube sameAs, llms.txt class hours, zh/ja Master Hsu surname fix, today's fr/de/pt fix. The site, IndexNow and the GitHub deploy status could not be reached from this run, so the live check and IndexNow pings are pending; owner asked to check Netlify Deploys. update-log 'Waiting' rows marked Live 2026-12-12. Credits ~150 until Dec 24 (estimate). Search Console queue: Ba Kua, Shih Shui, worldwide, German lovemaking, Master Hsu.
 - Live check (Dec 12, later, owner back in session): /system-ba-kua shows the 'Baguazhang' title; /fr/marrow-washing-france shows the lovemaking answer in French. Deploy ran. IndexNow pinged for /system-ba-kua, /de/system-taoist-lovemaking, /fr/marrow-washing-france, /de/marrow-washing-germany, /pt/marrow-washing-brazil (empty replies = accepted); /system-shih-shui came back as a cached Dec 8 reply, so that one may not have been re-sent.
+
+## 2026-12-12 (owner in chat: "i approve all. update the website now")
+- Owner approved PR #17: five new travel pages (Belgium, Argentina, India, Russia, Vietnam) plus Vietnamese for the international focus pages. Merged into staging; kept staging's newer German Taoist Lovemaking title/description (the proposal branch had the older wording) and the fr/de/pt country-page answer. Country pages and language pages rebuilt (404; lang QA passed); QA passes (52 pages).
+- Extra publish at the owner's request (second deploy today).
