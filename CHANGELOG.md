@@ -513,4 +513,6 @@
 - Rankings: 'hsing i' #50 in Position Tracking (was #48); backlinks 415. Keyword data: xing yi quan 720/KD 11 (US), bone marrow washing 20 (120 global), sesso taoista (IT) 0.
 - Language pages rebuilt (404; lang QA passed); QA passes.
 - Search Console read (owner's extra run): 28 days to Dec 10: 15 clicks, 486 impressions, avg position 20.5 (Dec 5 reading: 9 / 344 / 18.1). Logged in tools/semrush-log.md and the dashboard's gsc file.
+- Proposal (owner said "Yes" in chat): site icon (favicon.ico 16/32/48, favicon.svg, apple-touch-icon.png), a simplified gold Lo Shu grid on the site's dark ink color, linked from every page after <title>; country and language pages rebuilt (lang QA passed). Branch proposal/favicon, PR against staging.
 - IndexNow (Dec 12, owner asked): pinged the five new travel pages (Belgium, Argentina, India, Russia, Vietnam) and /worldwide; empty replies = accepted. Google: these five plus this morning's five pages are in tools/indexing-queue.md for the daily Search Console task.
+- PR #19 revised (owner: "use the blue and gold logo on Master McNeil's site"; owner sent the image): icon is now the copper medallion cut from the owner's image (circle only, no characters or lettering) on deep blue; favicon.ico (16/32/48), icon-192.png, apple-touch-icon.png; favicon.svg removed. Country and language pages rebuilt; QA passes.
