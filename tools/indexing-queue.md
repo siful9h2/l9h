@@ -5,6 +5,10 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-12 https://l9hkungfu.com/teacher-lefiti (new headshot; live 2026-12-12 evening)
+- [ ] 2026-12-12 https://l9hkungfu.com/system-splashing-hands (first photo; live 2026-12-12 evening)
+- [ ] 2026-12-12 https://l9hkungfu.com/teacher-chiao (Yi Wu Lü-Shan, subtitle, 2 photos; live 2026-12-12 evening)
+- [ ] 2026-12-12 https://l9hkungfu.com/system-iron-hand (3 photos, free-class line removed; live 2026-12-12 evening)
 - [x] 2026-12-12 https://l9hkungfu.com/marrow-washing-belgium (new travel page, live 2026-12-12) [2026-12-12: requested]
 - [x] 2026-12-12 https://l9hkungfu.com/marrow-washing-argentina (new travel page, live 2026-12-12) [2026-12-12: requested]
 - [x] 2026-12-12 https://l9hkungfu.com/marrow-washing-india (new travel page, live 2026-12-12) [2026-12-12: requested]

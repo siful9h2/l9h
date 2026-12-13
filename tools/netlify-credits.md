@@ -46,3 +46,6 @@ After the Dec 12 publish: ~150 left until Dec 24 (estimate, if the deploy ran). 
 | 2026-12-12 (PT, extra) | main@0b37ee7 | Extra publish at owner request ("i approve all. update the website now"): PR #17, five new travel pages; confirmed live (worldwide lists 20 countries) | 15 | ~135 |
 
 After the Dec 12 extra publish: ~135 left until Dec 24 (estimate). Next publish Mon Dec 14 (homepage WebSite markup waiting on staging); Thu Dec 17 releases What Makes a Kung Fu Master.
+| 2026-12-12 (evening PT, extra) | main@4de6786 | Extra publish at owner request ("update and post it now"): newsletter photos (PR #20), site icon (PR #19), site-name markup, open questions 1-6; confirmed live (Chiao page subtitle, Yi Wu Lü-Shan, new photos) | 15 | ~120 |
+
+After the Dec 12 evening publish: ~120 left until Dec 24 (estimate). Three deploys today (all owner-requested after the first). Next publish Mon Dec 14 only if staging has changes; Thu Dec 17 releases What Makes a Kung Fu Master.
