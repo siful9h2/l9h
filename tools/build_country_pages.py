@@ -97,8 +97,8 @@ ELSEWHERE = ('Sifu Ajay travels to students <a href="worldwide.html">anywhere in
 
 HUB = {
     'title': 'Shih Shui Marrow Washing & Taoist Lovemaking Worldwide',
-    'desc': ('Private, in-person Shih Shui (marrow washing, Xi Sui Gong) and Taoist lovemaking with Sifu Ajay Kumra, '
-             'who travels to students anywhere in the world.'),
+    'desc': ('Private, in-person Shih Shui (bone marrow washing, Xi Sui Gong) and Taoist lovemaking (fang chung shu) '
+             'with Sifu Ajay Kumra, who travels to students worldwide.'),
     'eyebrow': 'Private Instruction · Worldwide',
     'h1': 'Marrow Washing & Taoist Lovemaking, Anywhere in the World',
     'where': 'Anywhere in the world, at your location',
