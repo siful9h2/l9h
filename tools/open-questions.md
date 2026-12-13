@@ -11,5 +11,5 @@ Smaller items:
 - Duplicate IDs in tools/update-log.csv: 93, 96, 97, 98, 99 (left as they are in case the owner refers to them by number).
 - CLAUDE.md still has wording from the once-a-week schedule (heading "commit straight to main", "rank in all 10 languages",
   "back to once a week on Thursdays", "Cadence ... the weekly publish day", status "Waiting for weekly publish").
-- (Owner asked 2026-12-12: which wording is most searched in each country? Answered in chat; waiting for his choice.) "Taoist Lovemaking" is worded two ways in es, fr, pt, ru, th, ar: page h1 uses the "arts of the bedchamber" phrase,
+- (Owner 2026-12-13: yes for es/pt/ru headings, done; fr/th/ar: check Semrush search terms first, then propose.) "Taoist Lovemaking" is worded two ways in es, fr, pt, ru, th, ar: page h1 uses the "arts of the bedchamber" phrase,
   while page titles and the Tantra post use "Taoist love". Make them match?

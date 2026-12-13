@@ -535,3 +535,7 @@
 - SEO (international): worldwide description now 'Private, in-person Shih Shui (bone marrow washing, Xi Sui Gong) and Taoist lovemaking (fang chung shu) with Sifu Ajay Kumra, who travels to students worldwide.' (tools/build_country_pages.py HUB), translated into all 15 languages (Russian 'фан чжун шу'; Vietnamese newly translated).
 - Rankings: Semrush 15 organic keywords (was 13), backlinks 417; new US 'san diego tai chi' #58 (/system-chen-tai-chi, 110/mo, KD 16); Position Tracking 'hsing i' #50. Keyword data: taoistische liebeskunst (DE) 20.
 - Country pages and language pages rebuilt (404; lang QA passed); QA passes.
+
+## 2026-12-13 (owner in chat: "1 leave it off, 2 yes")
+- Sexual meditation photo: left off the site (owner decision; SafeSearch concern).
+- SEO (international): Taoist Lovemaking h1 in Spanish 'Sexo taoísta (Fang Chung Shu)', Portuguese 'Sexo taoista (Fang Chung Shu)', Russian 'Секс по-даосски (Фан Чжун Шу)' (were the 'arts of love/alcove/bedchamber' phrasing), matching searched terms (Semrush: sexo taoista 1.1K global). French/Thai/Arabic: Semrush lookups queued in tools/keyword-research.md before any change. Language pages rebuilt; goes live Mon Dec 14.

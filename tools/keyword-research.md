@@ -93,3 +93,5 @@ Checked by the daily run in Organic Rankings (filter the keyword list), rotating
 Dec 9 check (US, UK, DE, BR databases): none of the four watch-list terms ranks in the top 100 yet.
 | taoistische liebeskunst (Germany) | 20 | n/a | Dec 13; Germany only, 1 variation. Already in the German Taoist Lovemaking title ('Taoistische Liebeskunst & taoistische Sexualität'). |
 | san diego tai chi | 110 | 16% (easy) | Dec 13; commercial; 170 global (MX 30, CA 20). 101 variations, 1.9K total: 'tai chi san diego' 320 (KD 23), 'tai chi wellness center san diego' 260, 'tai chi chuan san diego' 210, 'tai chi in san diego' 170. Site now #58 with /system-chen-tai-chi. |
+
+- To check (owner OK 2026-12-13, for the Taoist Lovemaking heading): French (FR: sexualité taoïste, tao de l'amour, sexe taoïste), Thai (TH: เต๋า เพศ terms), Arabic (EG/SA/AE: الجنس الطاوي). Report the most-searched form to the owner before changing the fr/th/ar heading.
