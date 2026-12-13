@@ -517,3 +517,12 @@
 - IndexNow (Dec 12, owner asked): pinged the five new travel pages (Belgium, Argentina, India, Russia, Vietnam) and /worldwide; empty replies = accepted. Google: these five plus this morning's five pages are in tools/indexing-queue.md for the daily Search Console task.
 - PR #19 revised (owner: "use the blue and gold logo on Master McNeil's site"; owner sent the image): icon is now the copper medallion cut from the owner's image (circle only, no characters or lettering) on deep blue; favicon.ico (16/32/48), icon-192.png, apple-touch-icon.png; favicon.svg removed. Country and language pages rebuilt; QA passes.
 - Owner approved PR #19 in chat (couldn't find the merge button); merged into staging. Goes live with the Mon Dec 14 publish.
+
+## 2026-12-12 (owner answered open questions 1-6 in chat; on staging, live Mon Dec 14)
+- 1: 'by appointment only' -> 'by appointment' on all system pages, homepage contact line and FAQ answers (English + 12 languages; ja/ko already had no 'only').
+- 2: instructor meta/og description and homepage og/twitter description now 'First martial arts class free.' (12 languages).
+- 3: Iron Hand: removed 'Your first class is free.' (12 languages).
+- 4: kept the early-1800s temple founding date (owner: legend has it Lushan Daoren lived past 100). Recorded in CLAUDE.md.
+- 5: mountain spelled 'Yi Wu Lü-Shan' on lineage.html and teacher-chiao.html (text + JSON-LD); zh/ja 医巫闾山/医巫閭山, ru Иулюйшань, other languages transliterated. Recorded in CLAUDE.md.
+- 6: teacher-chiao subtitle 'Grandmaster · A Legend of the Internal Arts' (12 languages).
+- Owner approved these lineage wording changes directly in chat, so no proposal PR. tools/open-questions.md updated; item 7 (Taoist Lovemaking wording per language) waiting on the owner after search-term research.

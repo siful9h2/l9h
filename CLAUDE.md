@@ -201,7 +201,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   systems taught in addition to L9H (owner correction 2026-11-01). Don't describe L9H as their root or trunk.
 - Lineage rulings (owner, 2026-11-01), use these when newsletters disagree: Master Hsu died October 1983;
   McNeil met and began training with Chiao, Pan and Chin in 1984; Master Chin died in 2000; Chiao's temple teacher
-  is Lushan Daoren (use that name, not Liu Miao-Yuan); Chiao is the 32nd generation and McNeil the 33rd; Marilyn Kumra's Feb 2015 piece: keep it. McNeil trained with Lefiti
+  is Lushan Daoren (use that name, not Liu Miao-Yuan); the temple mountain is spelled Yi Wu Lü-Shan (owner 2026-12-12; Chinese 醫巫閭山/医巫闾山); keep "founded the temple in the early 1800s" alongside Chiao training under him around 1930 (owner 2026-12-12: legend has it Lushan Daoren lived past 100); Chiao is the 32nd generation and McNeil the 33rd; Marilyn Kumra's Feb 2015 piece: keep it. McNeil trained with Lefiti
   1968 until Lefiti's death in 1974. Taoist lovemaking: Master Hsu taught McNeil some of it;
   Master Huang ("Mr. Huang" in Feb 2017) and four women in the mountains who were experts in it also taught him
   (owner, 2026-11-05: four, correcting the earlier "three"). Master Huang may be named publicly
