@@ -52,3 +52,6 @@ After the Dec 12 evening publish: ~120 left until Dec 24 (estimate). Three deplo
 | 2026-12-13 (Sun PT, extra) | main@030df6d | Extra publish at owner request ("Update it now"): Hsing-I and worldwide descriptions, es/pt/ru Taoist Lovemaking headings; confirmed live (Hsing-I description shows 'Hsing Yi') | 15 | ~105 |
 
 After the Dec 13 extra publish: ~105 left until Dec 24 (estimate). Thu Dec 17 releases What Makes a Kung Fu Master; Mon Dec 14 publish only if staging has new changes.
+| 2026-12-14 | main@2ea83a2 | Pushed (Mon publish: fade-in text fix, PR #21 Tantra post illustration, PR #22 Etiquette post photo, sitemap dates, instructor description, blog title); live check pending (site not reachable from this run) | 15 | ~90 |
+
+After the Dec 14 publish: ~90 left until Dec 24 (estimate, if the deploy ran). Thu Dec 17 releases What Makes a Kung Fu Master; Sat Dec 19 and Mon Dec 21 only if staging has changes (~60 after those, ~45 after Thu Dec 24).
