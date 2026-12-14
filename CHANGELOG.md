@@ -543,3 +543,7 @@
 ## 2026-12-13 (Sun; owner in chat: "Update it now")
 - Extra publish (main@030df6d): Hsing-I description adds 'Hsing Yi'; worldwide description adds bone marrow washing / fang chung shu (all languages); Taoist Lovemaking h1 in es/pt/ru uses searched terms. Language pages rebuilt (780, QA passed). Confirmed live. Credits ~105 until Dec 24 (estimate).
 - IndexNow pings could not be sent from this session (api.indexnow.org not reachable); the five URLs are in tools/indexing-queue.md for Google, and the next Mon/Thu/Sat run can ping IndexNow.
+
+## 2026-12-13 (owner: Hsing-I Part 4 shows no words on his phone; "check every page")
+- Bug: the fade-in script used IntersectionObserver threshold .1 (index: .12). A text block taller than ~10x the screen (Hsing-I Part 4 on a phone, 8,500px) never reached 10% visible, so it stayed at opacity 0. Changed to threshold 0 with rootMargin -40px on all 51 pages; language pages rebuilt.
+- Verified with headless Chromium (375x812 phone, 1280x800 desktop), scrolling each page to the bottom and checking no text is left invisible: 52 English + 780 language pages, 0 problems. Live main before the fix: only Hsing-I Part 4 (phone) failed.
