@@ -539,3 +539,7 @@
 ## 2026-12-13 (owner in chat: "1 leave it off, 2 yes")
 - Sexual meditation photo: left off the site (owner decision; SafeSearch concern).
 - SEO (international): Taoist Lovemaking h1 in Spanish 'Sexo taoísta (Fang Chung Shu)', Portuguese 'Sexo taoista (Fang Chung Shu)', Russian 'Секс по-даосски (Фан Чжун Шу)' (were the 'arts of love/alcove/bedchamber' phrasing), matching searched terms (Semrush: sexo taoista 1.1K global). French/Thai/Arabic: Semrush lookups queued in tools/keyword-research.md before any change. Language pages rebuilt; goes live Mon Dec 14.
+
+## 2026-12-13 (Sun; owner in chat: "Update it now")
+- Extra publish (main@030df6d): Hsing-I description adds 'Hsing Yi'; worldwide description adds bone marrow washing / fang chung shu (all languages); Taoist Lovemaking h1 in es/pt/ru uses searched terms. Language pages rebuilt (780, QA passed). Confirmed live. Credits ~105 until Dec 24 (estimate).
+- IndexNow pings could not be sent from this session (api.indexnow.org not reachable); the five URLs are in tools/indexing-queue.md for Google, and the next Mon/Thu/Sat run can ping IndexNow.

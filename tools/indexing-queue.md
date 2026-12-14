@@ -5,6 +5,11 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-13 https://l9hkungfu.com/system-hsing-i (description adds 'Hsing Yi'; live 2026-12-13 extra publish)
+- [ ] 2026-12-13 https://l9hkungfu.com/worldwide (description adds bone marrow washing / fang chung shu; live 2026-12-13)
+- [ ] 2026-12-13 https://l9hkungfu.com/es/system-taoist-lovemaking (h1 'Sexo taoísta'; live 2026-12-13)
+- [ ] 2026-12-13 https://l9hkungfu.com/pt/system-taoist-lovemaking (h1 'Sexo taoista'; live 2026-12-13)
+- [ ] 2026-12-13 https://l9hkungfu.com/ru/system-taoist-lovemaking (h1 'Секс по-даосски'; live 2026-12-13)
 - [x] 2026-12-12 https://l9hkungfu.com/teacher-lefiti (new headshot; live 2026-12-12 evening) [2026-12-13: requested (re-crawl)]
 - [x] 2026-12-12 https://l9hkungfu.com/system-splashing-hands (first photo; live 2026-12-12 evening) [2026-12-13: requested (re-crawl)]
 - [x] 2026-12-12 https://l9hkungfu.com/teacher-chiao (Yi Wu Lü-Shan, subtitle, 2 photos; live 2026-12-12 evening) [2026-12-13: requested (re-crawl)]

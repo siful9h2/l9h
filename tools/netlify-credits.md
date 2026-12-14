@@ -49,3 +49,6 @@ After the Dec 12 extra publish: ~135 left until Dec 24 (estimate). Next publish 
 | 2026-12-12 (evening PT, extra) | main@4de6786 | Extra publish at owner request ("update and post it now"): newsletter photos (PR #20), site icon (PR #19), site-name markup, open questions 1-6; confirmed live (Chiao page subtitle, Yi Wu Lü-Shan, new photos) | 15 | ~120 |
 
 After the Dec 12 evening publish: ~120 left until Dec 24 (estimate). Three deploys today (all owner-requested after the first). Next publish Mon Dec 14 only if staging has changes; Thu Dec 17 releases What Makes a Kung Fu Master.
+| 2026-12-13 (Sun PT, extra) | main@030df6d | Extra publish at owner request ("Update it now"): Hsing-I and worldwide descriptions, es/pt/ru Taoist Lovemaking headings; confirmed live (Hsing-I description shows 'Hsing Yi') | 15 | ~105 |
+
+After the Dec 13 extra publish: ~105 left until Dec 24 (estimate). Thu Dec 17 releases What Makes a Kung Fu Master; Mon Dec 14 publish only if staging has new changes.
