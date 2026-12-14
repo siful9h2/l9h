@@ -547,3 +547,9 @@
 ## 2026-12-13 (owner: Hsing-I Part 4 shows no words on his phone; "check every page")
 - Bug: the fade-in script used IntersectionObserver threshold .1 (index: .12). A text block taller than ~10x the screen (Hsing-I Part 4 on a phone, 8,500px) never reached 10% visible, so it stayed at opacity 0. Changed to threshold 0 with rootMargin -40px on all 51 pages; language pages rebuilt.
 - Verified with headless Chromium (375x812 phone, 1280x800 desktop), scrolling each page to the bottom and checking no text is left invisible: 52 English + 780 language pages, 0 problems. Live main before the fix: only Hsing-I Part 4 (phone) failed.
+
+## 2026-12-14 (Monday run; publish day)
+- Audit: QA passes (52 pages); English titles/descriptions/h1 checked; translation gaps only names, noindex shop placeholders and country pages built in English + own language (expected). No open proposal PRs. No blog post due (next: What Makes a Kung Fu Master, Thu Dec 17).
+- SEO (sitemap): 44 English pages had stale lastmod dates (Oct) though their content changed in December. New tools/sitemap_lastmod.py sets each lastmod from git history, counting only changes to visible text, title/description, images or JSON-LD (not scripts/icons). Run it after content changes.
+- SEO: instructor meta/og description 165 -> 156 characters (dropped 'and more'); blog.html title 62 -> 52 characters ('| Little Nine Heaven'). 12 languages.
+- Index check (Monday): the web search tool ignores site: queries and returned no l9hkungfu.com results, so indexing of the Dec 3 and Nov 26 posts could not be confirmed from here; Search Console remains the source.
