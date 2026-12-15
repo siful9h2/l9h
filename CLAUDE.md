@@ -59,6 +59,11 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Reports: analytics.google.com (owner's account siful9h2, account "Little Nine Heaven", property l9hkungfu.com).
   Cookie notice (owner approved 2026-12-14, PR #24): every page has <div id="cookie-notice" hidden ...> + <script src="consent.js" defer>
   just before </body>; consent.js shows it only to visitors with a European time zone and grants analytics cookies on Accept. Keep it on new pages and posts.
+  Lead box A/B test (owner approved 2026-12-14, PR #25): every page has <aside id="cta-box" hidden data-cta="martial|international|general">
+  + <script src="cta.js" defer> before </body> (thank-you.html: cta.js only). Martial pages/homepage = free first martial arts class;
+  Shih Shui, Lovemaking, worldwide, marrow-washing-* = 'Sifu Ajay travels to students in any country' (NEVER the free-class line there);
+  everything else = general. A = after 50% scroll, B = after 45 s. GA events cta_shown/cta_click/cta_close/cta_lead with cta_variant.
+  New pages and posts get the box with the right type. Review results in GA about 6-8 weeks after it goes live, then keep the winner.
 - Writings by Sifu James W. McNeil (the owner's teacher) may be adapted into articles with credit to him.
   Articles drawn from his writings count as history/lineage content: always send them as a proposal PR.
   On 2026-10-17 the owner confirmed he has his teacher's explicit permission to use ALL of Master McNeil's

@@ -569,3 +569,6 @@
 
 ## 2026-12-14 (owner: "approve cookie pop up")
 - Merged PR #24: cookie notice for European visitors (consent.js + translated notice on every page, drafts too). Goes live with the next publish.
+
+## 2026-12-14 (owner: "merge it")
+- Merged PR #25: lead box A/B test (cta.js; translated messages by page type). Goes live with the next publish. Drafts updated too.
