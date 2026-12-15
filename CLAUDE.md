@@ -151,6 +151,11 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   reports can be read in the owner's built-in browser.
 - Hsing-I series (all credited to Sifu McNeil alone): Part 2 published 2026-11-01 (owner moved it up from Nov 5), Parts 3 and 4 (full original wording) approved
   2026-10-31 for Nov 12 and Nov 19.
+- PICTURES (owner rule 2026-12-14): NO blog post goes live without its own picture. Before a post's release, ask the owner
+  what picture to use (suggest 2-3 options from images/ or ask him to send one) and record his choice in the post's calendar
+  entry ("picture"). Use it in the post's photo frame, behind the title and as og:image/twitter:image. A generic system
+  photo that isn't about the post does not count. If no picture is approved by the release day, do NOT release the post:
+  hold it and ask the owner again. Adding the picture to an approved post is part of the release (no PR needed for one he chose).
 - Cadence: one post a week, on Thursdays (the weekly publish day). Don't bunch releases together; a steady cadence matters more than volume.
 
 ## Search research (Semrush)
