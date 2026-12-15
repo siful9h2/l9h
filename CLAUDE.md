@@ -21,12 +21,12 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Korean (ko) and Czech (cs) were added 2026-12-01 (owner request, for South Korea and the Czech Republic). They cover only
   the international focus pages (worldwide, Shih Shui, Taoist Lovemaking, their own country page, nav/footer); other ko/cs
   pages stay noindex until translated. Vietnamese (vi) was added the same way on 2026-12-11 (owner OK, for the Vietnam page). New English text on those focus pages needs ko and cs too.
-- Language pages for search engines (owner approved 2026-11-19: rank internationally in all 10 languages):
+- Language pages for search engines (owner approved 2026-11-19: rank internationally in every language the site offers):
   `python3 tools/build_lang_pages.py` renders every page with i18n.js and saves static copies in <lang>/<page>.html
   (live at https://l9hkungfu.com/<lang>/<page>), adds hreflang tags to every version (English included, between
   `<!-- hreflang:start/end -->`), and lists them in sitemap.xml (between `<!-- lang-pages:start/end -->`).
   The <lang>/ folders are GENERATED: never edit them by hand; edit the English page or lang/*.json and rebuild.
-  Rebuild after any English or translation change, and ALWAYS at the weekly publish after releasing that day's posts
+  Rebuild after any English or translation change, and ALWAYS at every publish (Mon/Thu/Sat), after releasing any posts due that day
   (it takes about 2 minutes and runs its own QA; commit the result). On static pages i18n.js only shows the picker;
   on English pages a visitor with another language stored/set goes to that language's page.
   hreflang uses language codes (zh-Hans for Chinese), which covers every country that reads that language.
@@ -74,7 +74,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   - Every run: `git checkout staging` (create it from origin/staging), make changes there, run QA,
     commit and push `staging`. Pushing `staging` does not deploy.
   - Proposal PRs (visual or history/lineage changes) target `staging`, not main. When the owner merges
-    one, it goes live with the next weekly publish.
+    one, it goes live with the next publish (Mon/Thu/Sat).
   - Publish (Monday, Thursday and Saturday runs): first release any blog posts due that day on staging (blog
     procedure below; posts are still released on Thursdays). Then check the live site reflects the last publish. Then
     rebuild the language pages (`python3 tools/build_lang_pages.py`, commit), then
@@ -84,7 +84,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   - One-time exception approved by the owner on 2026-10-16: a publish on Sunday 2026-10-25 (the day deploys
     resume), done by a separate one-time scheduled run, so the fixed sitemap and SEO work reach Google sooner.
     The Thursday 2026-10-29 publish still happens as normal (it releases that day's blog post); that week has
-    two deploys (30 of 300 credits). From then on, back to once a week on Thursdays.
+    two deploys (30 of 300 credits). (Historical; the current schedule is the Mon/Thu/Sat one above.)
   - Owner request 2026-11-01: that week's publish was done on Sunday 2026-11-01 instead of Thursday 2026-11-05.
     Do NOT publish on Thursday 2026-11-05 (no posts are due; Hsing-I Part 2 went out Nov 1). Next publish: Thursday 2026-11-12.
   - Owner request 2026-11-19 (evening PT): an extra publish the same day for the email contact line. Next publish Thu 2026-11-26.
@@ -117,7 +117,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   3. For each: `python3 tools/blog.py release <slug> <today's date>`. It copies the draft, sets the
      publish date, rebuilds the blog list, the "From the Blog" boxes and the sitemap, then runs QA.
   4. If QA fails, fix the problem (or skip the post and tell the owner). Never push a failing build.
-  5. Commit on staging. The post goes live with the weekly publish that same Thursday; after that
+  5. Commit on staging. The post goes live with that Thursday's publish; after that
      publish, fetch the live post and /blog and confirm they show it with the right title. Log it in CHANGELOG.md.
   6. Ping IndexNow (Bing, Yandex and other engines; Google doesn't support it) for the new post and /blog:
      `python3 tools/blog.py indexnow <slug> blog` prints the links. Open each with WebFetch. An empty
@@ -156,7 +156,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   entry ("picture"). Use it in the post's photo frame, behind the title and as og:image/twitter:image. A generic system
   photo that isn't about the post does not count. If no picture is approved by the release day, do NOT release the post:
   hold it and ask the owner again. Adding the picture to an approved post is part of the release (no PR needed for one he chose).
-- Cadence: one post a week, on Thursdays (the weekly publish day). Don't bunch releases together; a steady cadence matters more than volume.
+- Cadence (owner, 2026-12-14): the website publishes three times a week (Mon/Thu/Sat), but the blog stays at ONE post a week, released on Thursdays. Don't bunch releases together; a steady cadence matters more than volume.
 
 ## Search research (Semrush)
 - The owner's free Semrush account (project l9hkungfu.com, signed in via Google as siful9h2 in the built-in browser) is checked
@@ -164,7 +164,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
 - Owner's goal (2026-11-02): reach Google's top 3 for the school's main searches. Priority keywords: tai chi san diego (+ tai chi
   chuan / tai chi in san diego), xing yi quan / hsing i, qigong san diego, kung fu san diego, martial arts santee.
 - From the data, the agent may make text/SEO changes on its own (titles, descriptions, headings, alt text, internal links,
-  structured data, new non-lineage written content) on staging; they go live with the weekly publish. Anything visual,
+  structured data, new non-lineage written content) on staging; they go live with the next publish (Mon/Thu/Sat). Anything visual,
   lineage/history, new pages, or blog posts still needs the owner's approval. Never invent facts. Free plan: ~10 lookups/day.
 - Daily watch list (owner, 2026-12-09): besides Position Tracking, each daily run checks Semrush Organic Rankings for these
   international terms and notes any position in tools/semrush-log.md: 'taoist sex' (US, UK), 'sexo taoista' (MX, ES, BR, AR),
@@ -238,7 +238,7 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   advertised. Never add it, or any generation-number reference to him, to the website, blog, structured data,
   social posts, Skool or any other public content, and don't suggest adding it. Only the owner can lift this.
 
-## What the agent may change on its own (commit straight to main)
+## What the agent may change on its own (commit on staging; it goes live with the next publish)
 Text and SEO only (except history and lineage, see below): copy edits, new or expanded written content, new blog/article pages
 that reuse an existing page's template unchanged, titles, meta descriptions, headings, alt text,
 structured data (JSON-LD), canonical tags, sitemap.xml, robots.txt, fixing broken links and typos.
@@ -267,8 +267,8 @@ language, and wait. The owner approves by merging.
   Columns: ID, Update, Category, Pages affected, Approved by, Date developed, Date live, Status, Notes.
   - Add one row per meaningful update when it's developed, written in plain language for the owner
     (not commit messages). Dates are YYYY-MM-DD, Pacific time.
-  - Status values: Live, Waiting for weekly publish, Scheduled (blog posts with a date), Proposal
+  - Status values: Live, Waiting for publish, Scheduled (blog posts with a date), Proposal
     (waiting for owner approval, with the PR link in Notes), On hold, Removed.
-  - At each weekly publish, once the live site shows the changes, fill in "Date live" and set
+  - At each publish, once the live site shows the changes, fill in "Date live" and set
     Status to Live for every row that went out. When a proposal is approved or declined, update its row.
   - `python3 tools/update_log_xlsx.py out.xlsx` builds a formatted Excel copy if the owner wants one.
