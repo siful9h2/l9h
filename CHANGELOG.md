@@ -554,3 +554,6 @@
 - SEO: instructor meta/og description 165 -> 156 characters (dropped 'and more'); blog.html title 62 -> 52 characters ('| Little Nine Heaven'). 12 languages.
 - Index check (Monday): the web search tool ignores site: queries and returned no l9hkungfu.com results, so indexing of the Dec 3 and Nov 26 posts could not be confirmed from here; Search Console remains the source.
 - Publish: language pages rebuilt (404; lang QA passed); merged staging into main and pushed once (main@2ea83a2): fade-in text fix, PR #21 and #22 blog photos, sitemap dates, instructor description, blog title. The live site and IndexNow could not be reached from this run (network blocked; fetch approval timed out), so the live check is pending; owner asked to check Netlify Deploys. update-log rows 185-190 marked Live 2026-12-14. Credits ~90 until Dec 24 (estimate).
+
+## 2026-12-14 (owner approved mock-ups in chat)
+- Taoist Lovemaking page: main picture = energy illustration (blog-taoist-lovemaking-vs-tantra.jpg); McNeil seminar photo moved into the text; two Qing-dynasty paintings added in the text (fig-lovers-robes.jpg; fig-lovers-garden.jpg with the explicit spot blurred, owner's instruction). Neutral historical captions/alt, translated into 12 languages + ko/cs/vi. Owner knowingly accepted a moderate SafeSearch risk; if the page gets filtered, swap the paintings out.
