@@ -18,8 +18,8 @@ ID,Update,Category,Pages affected,Approved by,Date developed,Date live,Status,No
 17,Security headers added,Technical,Site-wide,Agent (PageSpeed fix),2026-10-04,2026-10-30,Live,Went live 2026-10-30 (Oct 25/29 publishes had been canceled by Netlify).
 18,Weekly publishing set up (one update every Thursday),Process,n/a,Owner,2026-10-04,2026-10-04,Live,Protects Netlify free-plan credits; first weekly publish Oct 29
 19,Blog post: Why the Internal Arts Must Be Taught in Person,Blog,Blog,Owner (PR #4),2026-10-03,2026-10-30,Live,Released on staging Thu Oct 29; goes live with today's publish Went live 2026-10-30 (Oct 25/29 publishes had been canceled by Netlify).
-20,"Blog post: Hsing-I Part 3 (Body, Seven Stars, Touch-Go-Kiss)",Blog,Blog,Owner,2026-10-03,,On hold,Waiting until Hsing-I Part 2 is found
-21,Blog post: Hsing-I Part 4 (Five Elements & Horse Form),Blog,Blog,Owner,2026-10-03,,On hold,Waiting until Hsing-I Part 2 is found
+20,"Blog post: Hsing-I Part 3 (Body, Seven Stars, Touch-Go-Kiss)",Blog,Blog,Owner,2026-10-03,2026-11-12,Live,Waiting until Hsing-I Part 2 is found; released 2026-11-12 (status corrected 2026-12-14)
+21,Blog post: Hsing-I Part 4 (Five Elements & Horse Form),Blog,Blog,Owner,2026-10-03,2026-11-19,Live,Waiting until Hsing-I Part 2 is found; released 2026-11-19 (status corrected 2026-12-14)
 22,"Blog post: Training in Taiwan and Thailand, 2015",Blog,Blog,Owner,2026-10-03,,Removed,"Removed by owner on Oct 4; draft kept, unpublished"
 23,"Homepage banner image: gold Lo Shu nine-square grid (enhanced: smaller grid, darker behind the title)",Design / Photos,Homepage,Owner (chose option C),2026-10-04,2026-10-30,Live,Went live 2026-10-30 (Oct 25/29 publishes had been canceled by Netlify).
 24,"Candid photo 'Training with Master James McNeil' (black and white, warm tone) added to the instructor page",Design / Photos,Instructor page,Owner (chose placement: 'where you think it should go'),2026-10-04,2026-10-30,Live,Went live 2026-10-30 (Oct 25/29 publishes had been canceled by Netlify).

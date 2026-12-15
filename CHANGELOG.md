@@ -559,3 +559,4 @@
 - update-log.csv: 9 rows with repeated IDs (93, 96 x2, 97 x2, 98 x2, 99, 174) renumbered 191-199, each with a note of its old ID (owner chose "Renumber them").
 - CLAUDE.md: once-a-week leftovers updated to the current schedule: three publishes a week (Mon/Thu/Sat), blog still one post a week on Thursdays (owner: "3 website publishes per week but still do the blog once per week"); 'all 10 languages', 'commit straight to main' heading, 'Waiting for weekly publish' status reworded. No rule changed.
 - Remaining open item: fr/th/ar Taoist Lovemaking headings, waiting on the Semrush check already queued in tools/keyword-research.md.
+- update-log rows 20 and 21 (Hsing-I Parts 3 and 4) changed from On hold to Live (released Nov 12 and Nov 19), owner OK.
