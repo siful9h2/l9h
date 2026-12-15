@@ -11,6 +11,10 @@
   <meta property="og:title" content="What Makes a Kung Fu Master? Not the Title | Little Nine Heaven SoCal"/>
   <meta property="og:description" content="Sifu James McNeil on why &quot;master&quot; is the most misused word in martial arts, what real mastery takes, and the daily schedule he followed."/>
   <meta property="og:url" content="https://l9hkungfu.com/blog-what-makes-a-kung-fu-master"/>
+  <meta property="og:image" content="https://l9hkungfu.com/images/teacher-mcneil.jpg"/>
+  <meta property="og:image:alt" content="Master James McNeil in the Little Nine Heaven cat form"/>
+  <meta name="twitter:image" content="https://l9hkungfu.com/images/teacher-mcneil.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -176,7 +180,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
-    <img class="page-hero-photo" src="images/system-hsing-i.jpg" alt="Little Nine Heaven practice" onerror="this.style.display='none'"/>
+    <picture><img fetchpriority="high" class="page-hero-photo" src="images/teacher-mcneil.jpg" alt="Master James McNeil in the Little Nine Heaven cat form" onerror="this.style.display='none'"/></picture>
     <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <video class="page-hero-video" autoplay loop muted playsinline aria-hidden="true">
@@ -194,13 +198,13 @@
     <div class="bio-grid">
       <div class="reveal">
         <div class="portrait-frame">
-          <img src="images/system-hsing-i.jpg" alt="Little Nine Heaven practice" onerror="this.style.display='none'"/>
+          <picture><img src="images/teacher-mcneil.jpg" alt="Master James McNeil in the Little Nine Heaven cat form" onerror="this.style.display='none'"/></picture>
           <div class="portrait-placeholder">☯</div>
           <p class="portrait-placeholder-text">Photo</p>
         </div>
         <div class="portrait-caption">
-          <strong>What Makes a Master</strong>
-          <span>From Sifu McNeil's newsletter</span>
+          <strong>Master James McNeil</strong>
+          <span>Little Nine Heaven</span>
         </div>
       </div>
       <div class="bio-content reveal">
@@ -211,6 +215,7 @@
         <p><em>Adapted for the web from Sifu James W. McNeil's newsletter, lightly edited. Sifu McNeil is the Gate Keeper of the Little Nine Heaven Wu Tao System and the teacher of Sifu Ajay Kumra, who teaches privately in Santee, California.</em></p>
 
         <p>The word "Master" is very misused in today's world. What makes a master of any sport is hard work, dedication and a lifetime of learning and training. I know a few kung fu and karate teachers who call themselves "Master," "Grandmaster" or even "Great Grandmaster," and they don't feel they need to practice what they teach anymore because they are "Masters." We even have black belts who call themselves "Masters." A black belt means two things: you have something to hold your pants up, or you are now ready to really begin learning.</p>
+        <figure class="bio-figure"><img src="images/fig-chiao-mcneil.jpg" alt="Master James McNeil standing beside Grandmaster Chiao Chang-Hung, who is seated in an orange robe" loading="lazy" style="width:auto;max-width:100%" /><figcaption>Master James McNeil and Grandmaster Chiao Chang-Hung</figcaption></figure>
         
         <p>I know of a few "Masters" who have gone to many different kung fu schools and learned a little of each style. They created their own system from the bits and pieces they "learned" and now consider themselves a master of the system they invented. Some go to China and have a picture taken with a true Master, or maybe study for a month or so, and return to their country as a black belt or even a "Master" of kung fu or karate.</p>
         
@@ -289,7 +294,7 @@
 
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:.1}).observe(el);
+      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:0,rootMargin:'0px 0px -40px 0px'}).observe(el);
     });
     const slug = document.body.dataset.slug;
     document.querySelectorAll('[data-slug]').forEach(a=>{if(a.dataset.slug===slug)a.classList.add('current');});

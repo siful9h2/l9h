@@ -11,6 +11,10 @@
   <meta property="og:title" content="What Is Internal Kung Fu? Neijia Explained | L9H SoCal"/>
   <meta property="og:description" content="Internal kung fu builds power from structure, breath and intention, not muscle alone. What it is, the main styles, and how it is taught in Santee."/>
   <meta property="og:url" content="https://l9hkungfu.com/blog-what-is-internal-kung-fu"/>
+  <meta property="og:image" content="https://l9hkungfu.com/images/sifu-ajay.jpg"/>
+  <meta property="og:image:alt" content="Sifu Ajay Kumra in a black kung fu uniform, holding a straight sword in a training stance"/>
+  <meta name="twitter:image" content="https://l9hkungfu.com/images/sifu-ajay.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,6 +165,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
+    <picture><img fetchpriority="high" class="page-hero-photo" src="images/sifu-ajay.jpg" alt="Sifu Ajay Kumra in a black kung fu uniform, holding a straight sword in a training stance" onerror="this.style.display='none'"/></picture>
     <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <div class="page-hero-content">
@@ -175,6 +180,7 @@
     <div class="bio-grid">
       <div class="reveal">
         <div class="portrait-frame">
+          <picture><img src="images/sifu-ajay.jpg" alt="Sifu Ajay Kumra in a black kung fu uniform, holding a straight sword in a training stance" onerror="this.style.display='none'"/></picture>
           <div class="portrait-placeholder">☯</div>
           <p class="portrait-placeholder-text">Photo</p>
         </div>
@@ -192,6 +198,7 @@
 
         <h3>Internal and External</h3>
         <p>Chinese martial arts are often divided into two families. External styles build power mainly through muscular strength, speed and conditioning. Internal styles, called <em>neijia</em> in Chinese, build power from the inside out: from relaxed structure, correct alignment, breathing and intention.</p>
+        <figure class="bio-figure"><img src="images/fig-mcneil-bagua.jpg" alt="Master James McNeil practicing Ba Kua" loading="lazy" style="width:auto;max-width:100%" /><figcaption>Master James McNeil practicing Ba Kua</figcaption></figure>
         <p>The difference is one of emphasis, not of effectiveness. An internal art is still a fighting art. It simply trains the body to move as one unit, so that power comes from the whole body working together rather than from the arms or legs alone.</p>
 
         <h3>The Four Classic Internal Arts</h3>
@@ -252,7 +259,7 @@
 
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:.1}).observe(el);
+      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:0,rootMargin:'0px 0px -40px 0px'}).observe(el);
     });
     const slug = document.body.dataset.slug;
     document.querySelectorAll('[data-slug]').forEach(a=>{if(a.dataset.slug===slug)a.classList.add('current');});

@@ -250,7 +250,7 @@
 
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:.1}).observe(el);
+      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:0,rootMargin:'0px 0px -40px 0px'}).observe(el);
     });
     const slug = document.body.dataset.slug;
     document.querySelectorAll('[data-slug]').forEach(a=>{if(a.dataset.slug===slug)a.classList.add('current');});

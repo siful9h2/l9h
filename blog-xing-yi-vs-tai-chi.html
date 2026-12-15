@@ -11,6 +11,10 @@
   <meta property="og:title" content="Xing Yi vs Tai Chi: A Difference of Emphasis | L9H SoCal"/>
   <meta property="og:description" content="Xing Yi (Hsing-I) and tai chi share the same internal components. Both can be slow or fast, soft or direct. What differs is the expression each emphasizes."/>
   <meta property="og:url" content="https://l9hkungfu.com/blog-xing-yi-vs-tai-chi"/>
+  <meta property="og:image" content="https://l9hkungfu.com/images/fig-pan-stance.jpg"/>
+  <meta property="og:image:alt" content="Master Pan Wing-Chow in a low stance, in a dark vest and tie"/>
+  <meta name="twitter:image" content="https://l9hkungfu.com/images/fig-pan-stance.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,6 +165,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
+    <picture><img fetchpriority="high" class="page-hero-photo" src="images/fig-pan-stance.jpg" alt="Master Pan Wing-Chow in a low stance, in a dark vest and tie" onerror="this.style.display='none'"/></picture>
     <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <div class="page-hero-content">
@@ -175,12 +180,13 @@
     <div class="bio-grid">
       <div class="reveal">
         <div class="portrait-frame">
+          <picture><img src="images/fig-pan-stance.jpg" alt="Master Pan Wing-Chow in a low stance, in a dark vest and tie" onerror="this.style.display='none'"/></picture>
           <div class="portrait-placeholder">☯</div>
           <p class="portrait-placeholder-text">Photo</p>
         </div>
         <div class="portrait-caption">
-          <strong>Sifu Ajay Kumra</strong>
-          <span>Santee, California</span>
+          <strong>Master Pan Wing-Chow</strong>
+          <span>Xing Yi and tai chi</span>
         </div>
       </div>
       <div class="bio-content reveal">
@@ -192,6 +198,7 @@
 
         <h3>The Same Components</h3>
         <p>Tai chi, Xing Yi, Ba Kua and Little Nine Heaven all train the same things: a relaxed, rooted structure; whole-body power that starts from the center; breathing coordinated with movement; and the mind leading the body. Each art can be practiced slowly or quickly. Each can be applied softly, by yielding and redirecting, or directly, by entering and striking. A skilled practitioner of any of them can do both.</p>
+        <figure class="bio-figure"><img src="images/fig-chiao-hsing-i.jpg" alt="Grandmaster Chiao Chang-Hung practicing Hsing-I in a blue track suit" loading="lazy" style="width:auto;max-width:100%" /><figcaption>Grandmaster Chiao Chang-Hung practicing Hsing-I</figcaption></figure>
 
         <h3>What Tai Chi Emphasizes</h3>
         <p>Tai chi emphasizes softness, continuity and spiraling power. Its forms are often practiced slowly, which lets the student feel every connection in the body. But tai chi also has fast, explosive movements, and its applications can be completely direct. Partner training such as push hands develops sensitivity: feeling an opponent's force and using it.</p>
@@ -251,7 +258,7 @@
 
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:.1}).observe(el);
+      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:0,rootMargin:'0px 0px -40px 0px'}).observe(el);
     });
     const slug = document.body.dataset.slug;
     document.querySelectorAll('[data-slug]').forEach(a=>{if(a.dataset.slug===slug)a.classList.add('current');});

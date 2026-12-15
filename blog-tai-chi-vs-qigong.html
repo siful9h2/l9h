@@ -11,6 +11,10 @@
   <meta property="og:title" content="Tai Chi vs Qigong: What&#x27;s the Difference? | L9H SoCal"/>
   <meta property="og:description" content="Tai chi and qigong both use slow movement and breath, but they are not the same. How they differ, where they overlap, and which one to start with."/>
   <meta property="og:url" content="https://l9hkungfu.com/blog-tai-chi-vs-qigong"/>
+  <meta property="og:image" content="https://l9hkungfu.com/images/system-chen-tai-chi.jpg"/>
+  <meta property="og:image:alt" content="Chen style Tai-Chi practice"/>
+  <meta name="twitter:image" content="https://l9hkungfu.com/images/system-chen-tai-chi.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,6 +165,7 @@
 
   <div class="page-hero">
     <div class="page-hero-bg"></div>
+    <picture><img fetchpriority="high" class="page-hero-photo" src="images/system-chen-tai-chi.jpg" alt="Chen style Tai-Chi practice" onerror="this.style.display='none'"/></picture>
     <!-- Optional looping video. Drop images/system-hsing-i.mp4 in place and it
          plays over the still above; absent, the still shows instead. -->
     <div class="page-hero-content">
@@ -175,12 +180,13 @@
     <div class="bio-grid">
       <div class="reveal">
         <div class="portrait-frame">
+          <picture><img src="images/system-chen-tai-chi.jpg" alt="Chen style Tai-Chi practice" onerror="this.style.display='none'"/></picture>
           <div class="portrait-placeholder">☯</div>
           <p class="portrait-placeholder-text">Photo</p>
         </div>
         <div class="portrait-caption">
-          <strong>Sifu Ajay Kumra</strong>
-          <span>Santee, California</span>
+          <strong>Chen Tai-Chi</strong>
+          <span>Tai chi and qigong</span>
         </div>
       </div>
       <div class="bio-content reveal">
@@ -192,6 +198,7 @@
 
         <h3>What Qigong Is</h3>
         <p>Qigong (also written chi-kung) means "breath work" or "energy skill." It is a broad name for thousands of exercises that combine posture, breathing, gentle movement and focused attention. Some are done standing still, some sitting, some moving.</p>
+        <figure class="bio-figure"><img src="images/system-taoist-meditation.jpg" alt="Grandmaster Chiao Chang-Hung in standing meditation" loading="lazy" style="width:auto;max-width:100%" /><figcaption>Grandmaster Chiao Chang-Hung in standing meditation</figcaption></figure>
         <p>Most qigong sets are short and repetitive. You might repeat one movement many times, coordinating it with the breath. The aim is to build and circulate energy, relax the body and calm the mind. Qigong is not a fighting art in itself, though martial artists use it to support their training.</p>
 
         <h3>What Tai Chi Is</h3>
@@ -252,7 +259,7 @@
 
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:.1}).observe(el);
+      new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');o.unobserve(x.target);}});},{threshold:0,rootMargin:'0px 0px -40px 0px'}).observe(el);
     });
     const slug = document.body.dataset.slug;
     document.querySelectorAll('[data-slug]').forEach(a=>{if(a.dataset.slug===slug)a.classList.add('current');});
