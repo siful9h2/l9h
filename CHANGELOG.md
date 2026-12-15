@@ -560,3 +560,5 @@
 - CLAUDE.md: once-a-week leftovers updated to the current schedule: three publishes a week (Mon/Thu/Sat), blog still one post a week on Thursdays (owner: "3 website publishes per week but still do the blog once per week"); 'all 10 languages', 'commit straight to main' heading, 'Waiting for weekly publish' status reworded. No rule changed.
 - Remaining open item: fr/th/ar Taoist Lovemaking headings, waiting on the Semrush check already queued in tools/keyword-research.md.
 - update-log rows 20 and 21 (Hsing-I Parts 3 and 4) changed from On hold to Live (released Nov 12 and Nov 19), owner OK.
+## 2026-12-14 (owner approved mock-ups in chat)
+- Taoist Lovemaking page: main picture = energy illustration (blog-taoist-lovemaking-vs-tantra.jpg); McNeil seminar photo moved into the text; two Qing-dynasty paintings added in the text (fig-lovers-robes.jpg; fig-lovers-garden.jpg with the explicit spot blurred, owner's instruction). Neutral historical captions/alt, translated into 12 languages + ko/cs/vi. Owner knowingly accepted a moderate SafeSearch risk; if the page gets filtered, swap the paintings out.
