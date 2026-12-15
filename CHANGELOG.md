@@ -572,3 +572,7 @@
 
 ## 2026-12-14 (owner: "merge it")
 - Merged PR #25: lead box A/B test (cta.js; translated messages by page type). Goes live with the next publish. Drafts updated too.
+
+## 2026-12-14 (owner: extra publish tonight, "get rid of 19th publishing this cycle")
+- Extra publish at the owner's request so Google Analytics starts counting before Thursday: main@05c3273 (GA4 tag, cookie notice PR #24, lead box A/B test PR #25, Taoist Lovemaking pictures PR #23). Confirmed live. Credits ~75 left until Dec 24 (estimate).
+- Sat Dec 19 publish cancelled by the owner to stay within credits (noted in CLAUDE.md "Publishing"). Update log rows 204-206 marked Live.

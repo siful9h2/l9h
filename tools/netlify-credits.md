@@ -55,3 +55,6 @@ After the Dec 13 extra publish: ~105 left until Dec 24 (estimate). Thu Dec 17 re
 | 2026-12-14 | main@2ea83a2 | Pushed (Mon publish: fade-in text fix, PR #21 Tantra post illustration, PR #22 Etiquette post photo, sitemap dates, instructor description, blog title); live check pending (site not reachable from this run) | 15 | ~90 |
 
 After the Dec 14 publish: ~90 left until Dec 24 (estimate, if the deploy ran). Thu Dec 17 releases What Makes a Kung Fu Master; Sat Dec 19 and Mon Dec 21 only if staging has changes (~60 after those, ~45 after Thu Dec 24).
+| 2026-12-14 (evening PT, extra) | main@05c3273 | Extra publish at owner request (so Google Analytics starts counting before Thursday): GA4 tag, cookie notice for Europe (PR #24), lead box A/B test (PR #25), Taoist Lovemaking pictures (PR #23); confirmed live (Taoist Lovemaking page serves fig-lovers-garden/robes) | 15 | ~75 |
+
+After the Dec 14 evening publish: ~75 left until Dec 24 (estimate). To make room, the owner cancelled the Sat Dec 19 publish. Remaining this cycle: Thu Dec 17 (What Makes a Kung Fu Master), Mon Dec 21, Thu Dec 24, about ~30 left after those.
