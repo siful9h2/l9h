@@ -566,3 +566,6 @@
 ## 2026-12-14 (owner: "lets add google analytics")
 - GA4 set up in the owner's Google account (siful9h2): account "Little Nine Heaven" (a420629170), property l9hkungfu.com (p569865000), web stream 16551856344, Measurement ID G-NW6J2R9SHP. Owner accepted the terms (incl. GDPR Data Processing Terms); Google marketing emails unchecked.
 - gtag snippet added right after <head> on all 52 English pages (+ all language pages via rebuild, + drafts/blog posts). Consent mode: analytics_storage denied by default for EEA/UK/CH (cookieless pings), granted elsewhere; ad_storage/ad_user_data/ad_personalization denied everywhere. A consent notice for Europe would be a visual proposal.
+
+## 2026-12-14 (owner: "approve cookie pop up")
+- Merged PR #24: cookie notice for European visitors (consent.js + translated notice on every page, drafts too). Goes live with the next publish.

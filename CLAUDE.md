@@ -57,6 +57,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
 - Google Analytics (owner, 2026-12-14): every page has the GA4 tag (Measurement ID G-NW6J2R9SHP) right after <head>, with consent mode
   (no analytics cookies for EEA/UK/CH visitors, no ads data anywhere). Keep it on every new page and blog post (drafts have it).
   Reports: analytics.google.com (owner's account siful9h2, account "Little Nine Heaven", property l9hkungfu.com).
+  Cookie notice (owner approved 2026-12-14, PR #24): every page has <div id="cookie-notice" hidden ...> + <script src="consent.js" defer>
+  just before </body>; consent.js shows it only to visitors with a European time zone and grants analytics cookies on Accept. Keep it on new pages and posts.
 - Writings by Sifu James W. McNeil (the owner's teacher) may be adapted into articles with credit to him.
   Articles drawn from his writings count as history/lineage content: always send them as a proposal PR.
   On 2026-10-17 the owner confirmed he has his teacher's explicit permission to use ALL of Master McNeil's
