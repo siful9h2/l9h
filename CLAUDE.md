@@ -54,6 +54,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   owner request 2026-12-02) and rebuild the language pages. Adding photos is a
   visual change, so send it as a proposal PR (resize to under ~300KB first and write descriptive alt text).
 - _headers holds the security headers (Netlify). Don't remove it.
+- Google Analytics (owner, 2026-12-14): every page has the GA4 tag (Measurement ID G-NW6J2R9SHP) right after <head>, with consent mode
+  (no analytics cookies for EEA/UK/CH visitors, no ads data anywhere). Keep it on every new page and blog post (drafts have it).
+  Reports: analytics.google.com (owner's account siful9h2, account "Little Nine Heaven", property l9hkungfu.com).
 - Writings by Sifu James W. McNeil (the owner's teacher) may be adapted into articles with credit to him.
   Articles drawn from his writings count as history/lineage content: always send them as a proposal PR.
   On 2026-10-17 the owner confirmed he has his teacher's explicit permission to use ALL of Master McNeil's

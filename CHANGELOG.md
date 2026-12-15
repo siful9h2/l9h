@@ -562,3 +562,7 @@
 - update-log rows 20 and 21 (Hsing-I Parts 3 and 4) changed from On hold to Live (released Nov 12 and Nov 19), owner OK.
 ## 2026-12-14 (owner approved mock-ups in chat)
 - Taoist Lovemaking page: main picture = energy illustration (blog-taoist-lovemaking-vs-tantra.jpg); McNeil seminar photo moved into the text; two Qing-dynasty paintings added in the text (fig-lovers-robes.jpg; fig-lovers-garden.jpg with the explicit spot blurred, owner's instruction). Neutral historical captions/alt, translated into 12 languages + ko/cs/vi. Owner knowingly accepted a moderate SafeSearch risk; if the page gets filtered, swap the paintings out.
+
+## 2026-12-14 (owner: "lets add google analytics")
+- GA4 set up in the owner's Google account (siful9h2): account "Little Nine Heaven" (a420629170), property l9hkungfu.com (p569865000), web stream 16551856344, Measurement ID G-NW6J2R9SHP. Owner accepted the terms (incl. GDPR Data Processing Terms); Google marketing emails unchecked.
+- gtag snippet added right after <head> on all 52 English pages (+ all language pages via rebuild, + drafts/blog posts). Consent mode: analytics_storage denied by default for EEA/UK/CH (cookieless pings), granted elsewhere; ad_storage/ad_user_data/ad_personalization denied everywhere. A consent notice for Europe would be a visual proposal.
