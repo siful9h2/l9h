@@ -588,3 +588,8 @@
 ## 2026-12-15 (owner in chat: "Change the French to the one that gets searched")
 - French Taoist Lovemaking h1: 'Le Tao de l'amour (Fang Chung Shu)' (was 'Arts taoïstes de la chambre'); Semrush: "tao de l'amour" 10 FR / 30 global, the only French form with searches. Language pages rebuilt; goes live Thu Dec 17.
 - More Thai/Arabic lookups in native script (owner asked): Thai forms not in Semrush's database; Arabic 'الطاوية والجنس' 10 global (Algeria). Thai/Arabic headings unchanged pending the owner's decision.
+
+## 2026-12-16 (Wed daily search-ranking run)
+- Semrush: Position Tracking unchanged (homepage #2 'kung fu san diego' and 'tai chi san diego', #5 'tai chi chuan san diego'). France: 'shih shui' #12 (English Shih Shui page); Spain: 'shih shui' #20 (/es/) and 'maestro chin' #43 (/es/teacher-chin).
+- Google Analytics reading Dec 9-15 logged (15 users, all Direct; 12 Singapore visits with 0 s engagement look automated).
+- No site changes (data unchanged since yesterday; yesterday's edits go live Thu Dec 17).
