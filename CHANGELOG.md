@@ -594,3 +594,7 @@
 - Google Analytics reading Dec 9-15 logged (15 users, all Direct; 12 Singapore visits with 0 s engagement look automated).
 - No site changes (data unchanged since yesterday; yesterday's edits go live Thu Dec 17).
 - Owner asked to filter bots out of the dashboard: rule added to CLAUDE.md (country with 3+ users and 0 engaged sessions = bots, excluded by a report filter); Dec 9-15 GA figures re-read without Singapore (3 real users instead of 15) and the dashboard updated; the scheduled search-ranking task now applies the filter on every run.
+
+## 2026-12-16 (owner: cancel the next 2 Tuesday classes for the holidays)
+- Meetup: cancelled the Dec 22 and Dec 29 occurrences only (series continues; Jan 5 onward unchanged). No comment posted.
+- Website: holiday notice <p data-temp="holiday-2026"> under the Tuesday class line on index, system-chen-tai-chi, system-chi-kung; translated (12 languages). Remove at the Mon 2027-01-04 publish (noted in CLAUDE.md).
