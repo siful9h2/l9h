@@ -585,3 +585,6 @@
 
 ## 2026-12-15 (owner: "Do the ga settings")
 - Google Analytics custom dimensions created (event scope): "CTA variant" (cta_variant) and "CTA type" (cta_type), so the lead box A/B results split by group from launch (Dec 17).
+## 2026-12-15 (owner in chat: "Change the French to the one that gets searched")
+- French Taoist Lovemaking h1: 'Le Tao de l'amour (Fang Chung Shu)' (was 'Arts taoïstes de la chambre'); Semrush: "tao de l'amour" 10 FR / 30 global, the only French form with searches. Language pages rebuilt; goes live Thu Dec 17.
+- More Thai/Arabic lookups in native script (owner asked): Thai forms not in Semrush's database; Arabic 'الطاوية والجنس' 10 global (Algeria). Thai/Arabic headings unchanged pending the owner's decision.

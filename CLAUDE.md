@@ -183,10 +183,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   international terms and notes any position in tools/semrush-log.md: 'taoist sex' (US, UK), 'sexo taoista' (MX, ES, BR, AR),
   'genital weight lifting' and 'iron crotch qigong' (US, UK, AU); plus (owner, 2026-12-10) the domestic terms 'bagua' / 'baguazhang' / 'bagua zhang',
   'chen tai chi', 'tai chi', 'little nine heaven', 'nine chamber fist' and 'huang ti' (US). Rotate databases over the week to stay within the free plan.
-- PRIORITY (owner, 2026-12-13): on the next Semrush run, before anything else, look up which wording people search for "Taoist sex /
-  Taoist lovemaking" in French (FR), Thai (TH) and Arabic (EG/SA/AE) (candidates in tools/keyword-research.md). Report the
-  most-searched form to the owner and propose it for the fr/th/ar Taoist Lovemaking heading (es/pt/ru already switched 2026-12-13).
-  Remove this line once the owner has decided.
+- Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
+  Thai and Arabic: still waiting for the owner's decision (Semrush has almost no Thai/Arabic search data; see tools/keyword-research.md).
 
 ## School facts (confirmed by the owner)
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
