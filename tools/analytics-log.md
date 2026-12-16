@@ -15,3 +15,8 @@ Tag live since the extra publish on the evening of 2026-12-14. Visitors in the E
 - Countries (active users; sessions per country not shown): Singapore 12 (0 engaged, 0 s), United States 2 (1 engaged, 1m 06s average), China 1.
 - Top pages by views (27 views on 23 pages): / 3, /system-little-nine-heaven 2, /zh/system-hsing-i 2, /cs/marrow-washing-france 1, /cs/system-shih-shui 1, /cs/system-taoist-lovemaking 1, /cs/teacher-chin 1, /ko/system-shih-shui 1, /ko/system-taoist-lovemaking 1, /ko/worldwide 1.
 - Insight: the 12 Singapore "users" each viewed one page for 0 s, mostly Korean/Czech language pages: almost certainly automated visits (crawlers or uptime/SEO bots), not people. No search-engine visits recorded yet; real visitors so far are the 2 US users. Too early to judge; the first full week ends Dec 21.
+
+### Bot filter (owner, 2026-12-16: "filter out the bots on the dashboard moving forward")
+- Rule: a country with 3+ users and 0 engaged sessions in the 7-day reading is treated as bot traffic and excluded with a report filter (Country does not exactly match / does not match regex). Not a GA settings change.
+- Dec 9-15 without bots (Singapore excluded): users 3, new users 3, sessions 3, engaged sessions 2, engagement rate 66.67%, average engagement 44 s; all Direct. Countries: United States 2, China 1. Top pages by views (15 views): / 3, /system-little-nine-heaven 2, /system-ba-kua 1, /system-hsing-i 1, /system-splashing-hands 1, /system-taoist-lovemaking 1, /system-taoist-meditation 1, /teacher-chiao 1, /teacher-chin 1, /teacher-hsu 1.
+- The dashboard's Dec 15 GA row and top lists now use these filtered figures. The Dec 14 row (3 users, incl. 1 Singapore user) is left as it was read.

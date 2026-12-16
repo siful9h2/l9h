@@ -593,3 +593,4 @@
 - Semrush: Position Tracking unchanged (homepage #2 'kung fu san diego' and 'tai chi san diego', #5 'tai chi chuan san diego'). France: 'shih shui' #12 (English Shih Shui page); Spain: 'shih shui' #20 (/es/) and 'maestro chin' #43 (/es/teacher-chin).
 - Google Analytics reading Dec 9-15 logged (15 users, all Direct; 12 Singapore visits with 0 s engagement look automated).
 - No site changes (data unchanged since yesterday; yesterday's edits go live Thu Dec 17).
+- Owner asked to filter bots out of the dashboard: rule added to CLAUDE.md (country with 3+ users and 0 engaged sessions = bots, excluded by a report filter); Dec 9-15 GA figures re-read without Singapore (3 real users instead of 15) and the dashboard updated; the scheduled search-ranking task now applies the filter on every run.

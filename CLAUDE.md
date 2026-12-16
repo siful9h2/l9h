@@ -57,6 +57,10 @@ Pushing to `main` publishes the live site automatically. There is no build step.
 - Google Analytics (owner, 2026-12-14): every page has the GA4 tag (Measurement ID G-NW6J2R9SHP) right after <head>, with consent mode
   (no analytics cookies for EEA/UK/CH visitors, no ads data anywhere). Keep it on every new page and blog post (drafts have it).
   Reports: analytics.google.com (owner's account siful9h2, account "Little Nine Heaven", property l9hkungfu.com).
+  Bot filter (owner, 2026-12-16: "filter out the bots on the dashboard"): in each 7-day reading, a country with 3+ users and 0 engaged
+  sessions is treated as bot traffic (first seen: Singapore, 12 users at 0 s, Dec 9-15). Read the reports with a report filter
+  (Add filter > Country > does not exactly match / does not match regex) excluding those countries; this is a report filter, not a
+  settings change. The dashboard's ga/ga_top files get the filtered figures; tools/analytics-log.md keeps both raw and filtered.
   Cookie notice (owner approved 2026-12-14, PR #24): every page has <div id="cookie-notice" hidden ...> + <script src="consent.js" defer>
   just before </body>; consent.js shows it only to visitors with a European time zone and grants analytics cookies on Accept. Keep it on new pages and posts.
   Lead box A/B test (owner approved 2026-12-14, PR #25): every page has <aside id="cta-box" hidden data-cta="martial|international|general">
