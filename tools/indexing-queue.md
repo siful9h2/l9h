@@ -164,3 +164,4 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - [x] 2026-10-30 https://l9hkungfu.com/system-chi-kung (already indexed)
 - Skip /shop: it is noindex until real products are listed.
 <!-- quota hit 2026-12-14 -->
+<!-- quota hit 2026-12-16 -->
