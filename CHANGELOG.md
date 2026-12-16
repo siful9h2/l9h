@@ -582,3 +582,6 @@
 - Owner's priority check (Taoist lovemaking wording in fr/th/ar): only French "tao de l'amour" has measurable searches (10 in France, 30 worldwide); Thai and Arabic show none. Reported to the owner; headings unchanged until he decides.
 - SEO: Chinese homepage title/description lead with 小九天; Italian Shih Shui title 'lavaggio del midollo osseo'; Ba Kua alternateName adds 'Pakua Chang'. Language pages rebuilt; sitemap lastmod dates refreshed (tools/sitemap_lastmod.py).
 - Google Analytics: first reading logged in tools/analytics-log.md (Dec 8-14: 3 users, all Direct; the post-publish checks).
+
+## 2026-12-15 (owner: "Do the ga settings")
+- Google Analytics custom dimensions created (event scope): "CTA variant" (cta_variant) and "CTA type" (cta_type), so the lead box A/B results split by group from launch (Dec 17).
