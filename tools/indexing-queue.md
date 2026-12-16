@@ -5,6 +5,22 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-15 https://l9hkungfu.com/ja/worldwide (Search Console: Discovered - not indexed; never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/th/worldwide (Discovered - not indexed; never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/it/worldwide (Discovered - not indexed; never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/el/worldwide (Discovered - not indexed; never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/marrow-washing-thailand (Discovered - not indexed; English page never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/marrow-washing-italy (Discovered - not indexed; English page never requested)
+- [ ] 2026-12-15 https://l9hkungfu.com/marrow-washing-greece (Discovered - not indexed; English page never requested)
+- [x] 2026-12-15 https://l9hkungfu.com/it/blog-hsing-i-part-2-holdings-sinkings-curves (listed Crawled - not indexed in the Dec 10 report) [2026-12-15: already indexed]
+- [x] 2026-12-15 https://l9hkungfu.com/el/blog-hsing-i-part-4-five-elements-and-horse-form (Crawled - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/es/worldwide (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/pt/worldwide (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/fr/worldwide (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/ru/worldwide (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/ar/worldwide (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/marrow-washing-mexico (Discovered - not indexed) [2026-12-15: requested]
+- [x] 2026-12-15 https://l9hkungfu.com/marrow-washing-spain (Discovered - not indexed) [2026-12-15: requested; 10 of 10 used today]
 - [x] 2026-12-13 https://l9hkungfu.com/system-hsing-i (description adds 'Hsing Yi'; live 2026-12-13 extra publish) [2026-12-14: requested (was Crawled - not indexed)]
 - [x] 2026-12-13 https://l9hkungfu.com/worldwide (description adds bone marrow washing / fang chung shu; live 2026-12-13) [2026-12-14: requested (was Crawled - not indexed)]
 - [x] 2026-12-13 https://l9hkungfu.com/es/system-taoist-lovemaking (h1 'Sexo taoísta'; live 2026-12-13) [2026-12-15: requested]
