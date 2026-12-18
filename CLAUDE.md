@@ -296,3 +296,23 @@ language, and wait. The owner approves by merging.
   - At each publish, once the live site shows the changes, fill in "Date live" and set
     Status to Live for every row that went out. When a proposal is approved or declined, update its row.
   - `python3 tools/update_log_xlsx.py out.xlsx` builds a formatted Excel copy if the owner wants one.
+
+## Lessons learned (owner rule, 2026-12-18: "yes")
+- Standing rule: whenever a mistake, a failed run or a fix teaches something (SEO, publishing, logs, the dashboard, scheduled tasks),
+  add a one- or two-line lesson here on staging in the same run, with its date. Keep each short and practical; don't repeat a rule
+  already written above. Read this section before starting work.
+- 2026-10-25/29: an ignore rule in netlify.toml made Netlify cancel publishes. Never add one; confirm every publish actually went live.
+- 2026-12-14: the fade-in script left very tall text blocks invisible on phones (Hsing-I Part 4). After any script or layout change,
+  check long pages at phone size (375 px wide) scrolled to the bottom.
+- 2026-12-14: repeated IDs crept into tools/update-log.csv. Before adding a row, use the highest existing ID + 1.
+- 2026-12-18: an update-log row (203) stayed "Waiting for publish" after an extra publish. Mark rows Live after EVERY publish,
+  extra ones included.
+- 2026-12-16: a dashboard row was copied forward from the day before when Semrush hadn't updated. If a source shows no new data, add no row.
+- 2026-12-14: the web search tool ignores site: queries, so it can't confirm Google indexing. Use Search Console (URL Inspection) instead.
+- 2026-12-13: typing a /search-console/inspect URL returns 404. Use Search Console's own search bar to inspect a page.
+- 2026-12-15: Semrush's free plan allows only ~100 Site Audit pages a month; "Rerun campaign" is refused once that's used. Don't retry.
+- 2026-12-12: most of the site's 400+ backlinks are automated spam. Google ignores them; don't disavow unless Search Console shows a manual action.
+- 2026-12-17: a scheduled run failed on the Claude usage limit. Tell the owner when a run fails, and never run two checks at the same time
+  (wait or skip instead).
+- 2026-12-18: Semrush Position Tracking can drop keywords for a day or two (kung fu / tai chi san diego went from #2 to "lost" Dec 16-19).
+  Confirm a drop on the next reading before changing anything on the site because of it.
