@@ -6,6 +6,8 @@
   python3 tools/blog.py check                    pre-release QA over the whole site (exit 1 on problems)
   python3 tools/blog.py photos                   point img/video tags only at photo files that exist (run after adding photos)
   python3 tools/blog.py indexnow URL [URL...]     print IndexNow ping links (fetch each one; 200/202 = accepted)
+  python3 tools/blog.py main                     wrap every English page's content in <main> (accessibility)
+  python3 tools/blog.py schema                   add picture, time-zone dates and breadcrumbs to every published post's JSON-LD
 """
 import json, re, subprocess, sys, os, datetime, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,6 +41,59 @@ def add_social_image(s, slug):
     if 'name="twitter:card"' not in s: tags += '\n  <meta name="twitter:card" content="summary_large_image" />'
     tags += f'\n  <meta name="twitter:image" content="{SITE}/{img}" />'
     return re.sub(r'(<meta property="og:url"[^>]*>)', lambda m: m.group(1) + tags, s, count=1)
+
+LD_RE = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
+def pacific_dt(d):
+    """'2026-12-18' -> '2026-12-18T00:00:00-08:00' (Pacific time, DST-aware); full datetimes are left as they are."""
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', d or ''): return d
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.fromisoformat(d).replace(tzinfo=ZoneInfo('America/Los_Angeles')).isoformat()
+
+def post_schema(s, slug):
+    """Rich Results Test fixes for a blog post (Dec 18 audit): BlogPosting gets image (from og:image) and
+    dates with a time zone; a BreadcrumbList (Home > Blog > post) is added if the page has none."""
+    og = re.search(r'<meta property="og:image" content="([^"]+)"', s)
+    post = None
+    def fix(m):
+        nonlocal post
+        try: d = json.loads(m.group(2))
+        except ValueError: return m.group(0)
+        if not isinstance(d, dict) or d.get('@type') != 'BlogPosting': return m.group(0)
+        if og and 'image' not in d: d['image'] = og.group(1)
+        for k in ('datePublished', 'dateModified'):
+            if k in d: d[k] = pacific_dt(d[k])
+        post = d
+        return m.group(1) + '\n' + json.dumps(d, indent=2, ensure_ascii=False) + '\n' + m.group(3)
+    s = LD_RE.sub(fix, s)
+    if post and '"BreadcrumbList"' not in s:
+        bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Blog', 'item': SITE + '/blog'},
+            {'@type': 'ListItem', 'position': 3, 'name': post.get('headline', slug), 'item': f'{SITE}/{slug}'}]}
+        block = '<script type="application/ld+json">\n' + json.dumps(bc, indent=2, ensure_ascii=False) + '\n</script>'
+        i = s.index('</script>', s.index('"BlogPosting"')) + len('</script>')
+        s = s[:i] + '\n  ' + block + s[i:]
+    return s
+
+def add_main(s):
+    """Wrap the page content (between the nav and the footer) in <main> so screen readers find it
+    (PageSpeed accessibility, Dec 18 audit). No visual change: no CSS targets body's direct children."""
+    if '<main' in s or '  </nav>\n' not in s or '\n  <footer>' not in s: return s
+    s = s.replace('  </nav>\n', '  </nav>\n\n  <main>\n', 1)
+    i = s.rindex('\n  <footer>')
+    return s[:i] + '\n  </main>\n' + s[i:]
+
+FONT_RE = re.compile(r'<link href="(https://fonts\.googleapis\.com/css2\?[^"]+)" rel="stylesheet"\s*/>')
+def async_fonts(s):
+    """Load Google Fonts without blocking the first paint, like every other page (page-speed request, Dec 2026)."""
+    return FONT_RE.sub(lambda m: f'<link rel="preload" as="style" href="{m.group(1)}" onload="this.onload=null;this.rel=\'stylesheet\'" />'
+                                 f'<noscript><link rel="stylesheet" href="{m.group(1)}" /></noscript>', s)
+
+def schema_all():
+    for p in published(load()):
+        f = p['slug'] + '.html'
+        h = read(f); n = post_schema(h, p['slug'])
+        if n != h: write(f, n); print('updated', f)
 
 def published(c): return sorted([p for p in c['posts'] if p['status'] == 'published'], key=lambda p: p['release'])
 
@@ -137,6 +192,9 @@ def release(slug, date):
     if os.path.exists('i18n.js') and 'i18n.js' not in s:
         s = s.replace('</head>', '  <script src="i18n.js" defer></script>\n</head>', 1)
     s = add_social_image(s, slug)
+    s = post_schema(s, slug)
+    s = add_main(s)
+    s = async_fonts(s)
     # The Systems menu gained Chi-Kung (PR #7); drafts made before that lack it.
     menu_ba_kua = '<a href="system-ba-kua.html">Ba Kua</a>\n'
     if 'href="system-chi-kung.html">Chi-Kung</a>' not in s and menu_ba_kua in s:
@@ -225,5 +283,11 @@ if __name__ == '__main__':
     elif a[0] == 'check': sys.exit(check())
     elif a[0] == 'indexnow': indexnow(a[1:])
     elif a[0] == 'photos': photos()
+    elif a[0] == 'schema': schema_all()
+    elif a[0] == 'main':
+        import glob
+        for f in sorted(glob.glob('*.html')):
+            h = read(f); n = add_main(h)
+            if n != h: write(f, n); print('main:', f)
     elif a[0] == 'feed': write_feed(published(load()))
     else: sys.exit(__doc__)

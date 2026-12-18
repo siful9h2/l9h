@@ -197,7 +197,7 @@ def body(t, others):
 def build(fname, t, others, area):
     src = open(TEMPLATE, encoding='utf-8').read()
     head, rest = src.split('  <div class="page-hero">', 1)
-    footer = rest[rest.index('  <footer>'):]
+    footer = rest[rest.index('  </main>') if '  </main>' in rest else rest.index('  <footer>'):]
     url = f'{BASE}/{fname[:-5]}'
     head = re.sub(r'<title>.*?</title>', f'<title>{esc(t["title"])}</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*"/>', f'<meta name="description" content="{esc(t["desc"])}"/>', head)
