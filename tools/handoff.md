@@ -10,7 +10,7 @@ Rules: CLAUDE.md (binding). Readable copy for the owner: https://claude.ai/artif
 ## Scheduled tasks (account-level; they keep running whatever chat he uses)
 - L9H website & SEO agent: Mon/Thu/Sat 8:52 AM PT (publishes)
 - L9H daily Semrush SEO check: every other day (requires his computer)
-- L9H daily Google indexing: hourly 7:52 AM-10:52 PM PT, one batch a day (requires his computer)
+- L9H daily Google indexing: once a day, 11:23 AM PT (owner, Dec 18, to save usage; does nothing if his laptop is off)
 - L9H monthly Naver check-in: 1st of the month
 - L9H lead box A/B test results: one-off, Thu 2027-02-04 1:23 PM PT
 

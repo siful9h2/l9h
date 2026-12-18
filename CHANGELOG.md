@@ -646,3 +646,6 @@
 - Ahrefs Site Audit (first crawl, 222 URLs, health 100%, 0 errors) flagged 238 pages with a schema.org validation error: the school's JSON-LD type "MartialArtsSchool" does not exist in schema.org (schema.org/MartialArtsSchool is a 404), so validators and possibly Google ignored the school entity. Changed to ["EducationalOrganization", "LocalBusiness"] on every page, in build_country_pages.py, make_post.py and in `blog.py release` (drafts still say MartialArtsSchool).
   Not changed: 295 "links to redirect" (internal .html links that Netlify redirects to clean URLs; CLAUDE.md keeps .html links), meta description length notices (mostly translations), hreflang pages not crawled (crawl limit).
 - Language pages rebuilt (Lang QA passed: 795 pages). Waiting on staging; live with the Thu Dec 24 publish (Mon Dec 21 publish skipped).
+
+## 2026-12-18 (owner: indexing task once a day)
+- "L9H daily Google indexing" scheduled task changed from hourly (7:52 AM-10:52 PM) to once a day at 11:23 AM PT, to save Claude usage. Prompt wording (laptop check first) needs the owner's approval on his laptop; unchanged for now.
