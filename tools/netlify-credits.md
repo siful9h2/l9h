@@ -58,3 +58,6 @@ After the Dec 14 publish: ~90 left until Dec 24 (estimate, if the deploy ran). T
 | 2026-12-14 (evening PT, extra) | main@05c3273 | Extra publish at owner request (so Google Analytics starts counting before Thursday): GA4 tag, cookie notice for Europe (PR #24), lead box A/B test (PR #25), Taoist Lovemaking pictures (PR #23); confirmed live (Taoist Lovemaking page serves fig-lovers-garden/robes) | 15 | ~75 |
 
 After the Dec 14 evening publish: ~75 left until Dec 24 (estimate). To make room, the owner cancelled the Sat Dec 19 publish. Remaining this cycle: Thu Dec 17 (What Makes a Kung Fu Master), Mon Dec 21, Thu Dec 24, about ~30 left after those.
+| 2026-12-18 (Fri PT, owner moved Thu publish) | main@08485e1 | Pushed (What Makes a Kung Fu Master post, holiday class notice, Dec 15 SEO edits, French lovemaking heading, llms.txt); confirmed live 2026-12-18 (post and /blog show it) | 15 | ~60 |
+
+After the Dec 18 publish: ~60 left until Dec 24 (estimate). Sat Dec 19: no publish (owner). Remaining this cycle: Mon Dec 21 (only if staging has changes) and Thu Dec 24 (What Is Internal Kung Fu); ~30 left after both.

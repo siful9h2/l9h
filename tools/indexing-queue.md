@@ -5,6 +5,8 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-18 https://l9hkungfu.com/blog-what-makes-a-kung-fu-master (new post; IndexNow pinged)
+- [ ] 2026-12-18 https://l9hkungfu.com/blog (new post listed)
 - [x] 2026-12-15 https://l9hkungfu.com/ja/worldwide (Search Console: Discovered - not indexed; never requested) [2026-12-17: requested]
 - [x] 2026-12-15 https://l9hkungfu.com/th/worldwide (Discovered - not indexed; never requested) [2026-12-17: requested]
 - [x] 2026-12-15 https://l9hkungfu.com/it/worldwide (Discovered - not indexed; never requested) [2026-12-17: requested]

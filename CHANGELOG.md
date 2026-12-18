@@ -602,6 +602,7 @@
 ## 2026-12-18 (Fri; Thursday's publish moved here by the owner after the Dec 17 run failed)
 - Blog: released 'What Makes a Kung Fu Master? Not the Title' (Sifu McNeil, May 2018 newsletter) dated 2026-12-18, with the owner's chosen pictures (teacher-mcneil.jpg main, fig-chiao-mcneil.jpg in text). Blog list, From the Blog boxes, sitemap and feed rebuilt by tools/blog.py. Post text, card, link and meta description translated into all 12 languages.
 - SEO (AI search): llms.txt now lists all 9 published blog posts (was only the Tantra post).
+- Publish (main@08485e1): confirmed live (post and /blog show it). IndexNow pinged for the post (accepted; /blog ping returned a cached reply). Post and /blog added to tools/indexing-queue.md. Update log rows marked Live. Credits ~60 until Dec 24 (estimate).
 
 ## 2026-12-18 (update log fix)
 - tools/update-log.csv row 203 (Taoist Lovemaking page pictures, PR #23): was still "Waiting for weekly publish"; it went live with the Dec 14 evening publish (main@05c3273). Set Date live 2026-12-14, Status Live.
