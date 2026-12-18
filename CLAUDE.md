@@ -98,6 +98,11 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   - Owner request 2026-12-14 (evening PT): extra publish so Google Analytics starts counting sooner (GA tag, PR #23, #24, #25).
     To pay for it the owner CANCELLED the Saturday 2026-12-19 publish: do NOT push main on Sat Dec 19 (do that run's staging work as usual;
     it goes live Mon Dec 21). Thu Dec 17, Mon Dec 21 and Thu Dec 24 publishes happen as normal.
+  - Owner request 2026-12-18 (Fri PT): the Thu Dec 17 run failed (Claude usage limit), so Thursday's publish (incl. the
+    'What Makes a Kung Fu Master' release and the holiday notice) is done on FRIDAY 2026-12-18 instead. The owner also MOVED
+    everything planned for Saturday 2026-12-19 to Friday Dec 18 (the website & SEO agent's Saturday work and the Semrush check).
+    On Sat 2026-12-19 both scheduled runs (website & SEO agent, Semrush/Analytics check) end at once with no changes and no message.
+    Mon Dec 21 and Thu Dec 24 publishes happen as normal.
   - Never push to main on any other day, and never more than once a day, unless the owner explicitly asks.
   - If a publish doesn't go live within about 10 minutes, deploys are paused: tell the owner and
     don't push again.
