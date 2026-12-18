@@ -206,6 +206,22 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   profile_views, views_search_mobile, views_maps_mobile, views_search_desktop, views_maps_desktop, searches_shown, top_terms, reviews, rating).
   Upload the changed CSVs and update datasets/gbp_monthly and datasets/gbp_readings like the other dashboard files. Mention new reviews to the owner.
 
+- SEO working rules (owner, 2026-12-18, from his "SEO strategist" prompt; these add to the rules above):
+  - One primary keyword per page: each main search term gets ONE page that targets it, so the site's own pages don't compete
+    (cannibalization). Variations of that term go in that page's H2/H3 subheadings, not on separate pages. Keep the map of
+    primary keyword -> page in tools/keyword-research.md and check it before retargeting a page or proposing a new one.
+  - Quick wins first: in Search Console, prioritize searches where a page already ranks about 4-20 with the most impressions.
+  - Keyword placement: the page's primary keyword goes naturally in the title (under 60 characters), meta description (70-155
+    characters), H1 and the first 100 words; in the URL slug only for NEW pages (never rename an existing URL).
+  - New blog posts and new written content: answer the main question directly in the first 100 words, then expand. Paragraphs of
+    2-3 sentences, clear H1/H2/H3 order, and lists or tables where they help. Suggest 3-5 internal links to existing pages
+    (only URLs that exist in sitemap.xml). Approved posts on the calendar keep the exact text the owner approved.
+  - Plain, direct, active wording. Never use these AI-sounding words and phrases: "delve", "tapestry", "testament",
+    "in today's fast-paced (digital) landscape", "game-changer", "unlock", "navigating the complexities". Never invent quotes,
+    case studies or credentials (see "Never").
+  - Audits: every issue reported must name the exact page URL and the HTML element or data row that proves it. Leave out anything
+    that can't be verified, and say so when numbers are too small to draw a conclusion.
+
 ## School facts (confirmed by the owner)
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
   "no street address is published" on the site either (owner, 2026-11-01).

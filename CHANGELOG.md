@@ -630,3 +630,6 @@
 
 ## 2026-12-18 (owner: "yes", lessons rule)
 - CLAUDE.md: new "Lessons learned" section and standing rule (add a short lesson whenever a mistake or fix teaches something), seeded with 11 lessons from the logs.
+
+## 2026-12-18 (owner: "yes", SEO strategist rules)
+- CLAUDE.md "Search research": SEO working rules from the owner's prompt: one primary keyword per page, positions 4-20 first, keyword placement (title <60, description 70-155), answer-first posts with short paragraphs, banned AI words, audit findings must cite the exact URL/element.
