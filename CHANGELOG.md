@@ -618,3 +618,8 @@
 ## 2026-12-18 (owner: "update it now and show me", rankings dashboard)
 - Manual Semrush / Search Console / Google Analytics reading (the Dec 17 scheduled run failed on the usage limit). Logged in tools/semrush-log.md and tools/analytics-log.md; dashboard CSVs refreshed (daily, keywords, Search Console, GA, GA top lists). No site changes.
 - Semrush Position Tracking (Santee) no longer shows the homepage for 'kung fu san diego', 'tai chi san diego', 'tai chi chuan san diego' (were #2/#2/#5 on Dec 16). Watch on the next runs.
+
+## 2026-12-18 (owner: Google Business Profile numbers on the dashboard, "every 2 days")
+- First read-only reading of the Google Business Profile (Jul-Dec 2026): 320 profile views, 196 direction requests, 14 website clicks, 0 calls, fewer than 50 searches showed it, 1 review (5.0). Logged in tools/gbp-log.md.
+- Rankings dashboard: new "Google Business Profile" section (gbp_monthly and gbp_readings files).
+- CLAUDE.md: new rule "Google Business Profile readings" so the every-other-day Semrush/Analytics check reads the profile and updates the dashboard. No site changes.

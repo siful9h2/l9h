@@ -1,0 +1,25 @@
+# Google Business Profile log
+
+Read-only readings of the Google Business Profile "Little Nine Heaven" (store code 02709075749835062857), from its Performance
+and Reviews pages in the owner's signed-in browser. How to read it: CLAUDE.md, "Google Business Profile readings".
+Dashboard files: gbp_monthly.csv and gbp_readings.csv.
+
+## 2026-12-18 (first reading, owner asked)
+Period Google showed: Jul 2026 - Dec 2026 (December not finished).
+
+| Month | Interactions | Directions | Website clicks | Calls | Bookings |
+|---|---|---|---|---|---|
+| 2026-07 | 0 | 0 | 0 | 0 | 0 |
+| 2026-08 | 51 | 49 | 2 | 0 | 0 |
+| 2026-09 | 50 | 48 | 2 | 0 | 0 |
+| 2026-10 | 35 | 32 | 3 | 0 | 0 |
+| 2026-11 | 39 | 36 | 3 | 0 | 0 |
+| 2026-12 | 35 | 31 | 4 | 0 | 0 |
+| Total | 210 | 196 | 14 | 0 | 0 |
+
+- People who viewed the profile: 320 (Google Search mobile 118, Google Maps mobile 94, Google Search desktop 86, Google Maps desktop 71;
+  Google's split adds to more than 320 because one person can use several).
+- Searches that showed the profile: fewer than 50. Search terms listed: "24hr fitness", "martial arts", "taichi" (each fewer than 15).
+- Reviews: 1, rating 5.0 (Laurie McIntyre, Local Guide, about a week before Dec 18). No reply yet.
+- Google's suggestions seen (not acted on): answer a new question on the profile, add posts, add services, holiday hours,
+  a $500 ads credit (costs money), add a phone number (owner rule: no phone number).

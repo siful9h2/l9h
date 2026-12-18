@@ -183,6 +183,19 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   'chen tai chi', 'tai chi', 'little nine heaven', 'nine chamber fist' and 'huang ti' (US). Rotate databases over the week to stay within the free plan.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic: still waiting for the owner's decision (Semrush has almost no Thai/Arabic search data; see tools/keyword-research.md).
+- Google Business Profile readings (owner, 2026-12-18: put the profile's numbers on the dashboard and update them "every 2 days"): the
+  every-other-day Semrush/Analytics scheduled check also reads the profile, READ ONLY (never edit it, reply to reviews, answer questions,
+  add a phone number or claim the ad credit; suggest those to the owner). In the built-in browser (owner signed in to Google; if a sign-in page
+  shows, ask him to sign in and skip): open https://www.google.com/local/business/14731604135890870971/promote/performance?hl=en directly
+  (the panel on Google Search is an iframe that can't be read). get_page_text gives monthly interactions, "People viewed your Business Profile"
+  with the platform/device split, "Searches showed your Business Profile" (a range like "<50": record Google's wording, never a guessed number)
+  and the top search terms (all: .../promote/performance/queries?hl=en). The Calls, Bookings, Directions and Website clicks tabs (role=tab;
+  click with javascript_tool, wait ~2.5 s, read main's innerText) give each one's monthly figures. Reviews (count, rating, newest, replied or not):
+  https://www.google.com/local/business/14731604135890870971/customers/reviews?hl=en (wait ~3 s).
+  Log each reading in tools/gbp-log.md. Dashboard files: gbp_monthly.csv (month YYYY-MM, interactions, directions, website_clicks, calls,
+  bookings, read_on; one row per month, replaced by the latest reading's figures) and gbp_readings.csv (one row per reading: read_on, period,
+  profile_views, views_search_mobile, views_maps_mobile, views_search_desktop, views_maps_desktop, searches_shown, top_terms, reviews, rating).
+  Upload the changed CSVs and update datasets/gbp_monthly and datasets/gbp_readings like the other dashboard files. Mention new reviews to the owner.
 
 ## School facts (confirmed by the owner)
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
