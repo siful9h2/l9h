@@ -53,4 +53,9 @@ The site is available in Chinese, Spanish, French, German, Portuguese, Russian, 
 ## Blog
 - [Blog](https://l9hkungfu.com/blog): articles on Hsing-I and the internal arts, many adapted from Sifu James W. McNeil's newsletters
 - [Taoist Lovemaking vs Tantra: Older and Deeper](https://l9hkungfu.com/blog-taoist-lovemaking-vs-tantra): where Taoist lovemaking (fang chung shu) and tantra come from and how they differ (breath and energy practice versus mantra and ritual)
+- [What Makes a Kung Fu Master? Not the Title](https://l9hkungfu.com/blog-what-makes-a-kung-fu-master): Sifu James McNeil on why "master" is the most misused word in martial arts, what real mastery takes, and his daily training schedule
+- [Why the Internal Arts Must Be Taught in Person](https://l9hkungfu.com/blog-why-internal-arts-are-taught-in-person): why tai chi, Hsing-I (Xing Yi) and Ba Kua (Bagua) need hands-on correction from a teacher, and how private lessons in Santee (San Diego County) work
+- [Kung Fu Etiquette: Loyalty, Respect and the Bow](https://l9hkungfu.com/blog-kung-fu-etiquette-loyalty-respect): Sifu James McNeil on traditional kung fu etiquette
+- [Tao Cycle of Life and Hsing-I's Five Elements](https://l9hkungfu.com/blog-tao-cycle-of-life-and-five-elements): the Taoist cycle of life, the three principles of Hsing-I, and how the five elements create and overcome one another
+- Hsing-I (Xing Yi Quan) series by Sifu James W. McNeil: [Part 1, history and Eight Fundamentals](https://l9hkungfu.com/blog-hsing-i-part-1-origins-and-eight-fundamentals), [Part 2, Holdings and Sinkings](https://l9hkungfu.com/blog-hsing-i-part-2-holdings-sinkings-curves), [Part 3, Seven Stars and Touch-Go-Kiss](https://l9hkungfu.com/blog-hsing-i-part-3-body-power-and-touch-go-kiss), [Part 4, Five Elements and Horse Form](https://l9hkungfu.com/blog-hsing-i-part-4-five-elements-and-horse-form)
 - [Blog RSS feed](https://l9hkungfu.com/feed.xml)

@@ -598,3 +598,7 @@
 ## 2026-12-16 (owner: cancel the next 2 Tuesday classes for the holidays)
 - Meetup: cancelled the Dec 22 and Dec 29 occurrences only (series continues; Jan 5 onward unchanged). No comment posted.
 - Website: holiday notice <p data-temp="holiday-2026"> under the Tuesday class line on index, system-chen-tai-chi, system-chi-kung; translated (12 languages). Remove at the Mon 2027-01-04 publish (noted in CLAUDE.md).
+
+## 2026-12-18 (Fri; Thursday's publish moved here by the owner after the Dec 17 run failed)
+- Blog: released 'What Makes a Kung Fu Master? Not the Title' (Sifu McNeil, May 2018 newsletter) dated 2026-12-18, with the owner's chosen pictures (teacher-mcneil.jpg main, fig-chiao-mcneil.jpg in text). Blog list, From the Blog boxes, sitemap and feed rebuilt by tools/blog.py. Post text, card, link and meta description translated into all 12 languages.
+- SEO (AI search): llms.txt now lists all 9 published blog posts (was only the Tantra post).
