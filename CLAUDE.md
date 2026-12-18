@@ -106,6 +106,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
     everything planned for Saturday 2026-12-19 to Friday Dec 18 (the website & SEO agent's Saturday work and the Semrush check).
     On Sat 2026-12-19 both scheduled runs (website & SEO agent, Semrush/Analytics check) end at once with no changes and no message.
     Mon Dec 21 and Thu Dec 24 publishes happen as normal.
+  - Owner request 2026-12-18 (Fri PT, "skip mondays publish"): NO publish on Mon 2026-12-21, to keep credits for the Thu Dec 24
+    blog release (only log files differed from main). Do that run's staging work as usual (it goes live Thu Dec 24); do NOT push main on Dec 21.
   - Never push to main on any other day, and never more than once a day, unless the owner explicitly asks.
   - If a publish doesn't go live within about 10 minutes, deploys are paused: tell the owner and
     don't push again.
