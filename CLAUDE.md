@@ -181,6 +181,15 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   international terms and notes any position in tools/semrush-log.md: 'taoist sex' (US, UK), 'sexo taoista' (MX, ES, BR, AR),
   'genital weight lifting' and 'iron crotch qigong' (US, UK, AU); plus (owner, 2026-12-10) the domestic terms 'bagua' / 'baguazhang' / 'bagua zhang',
   'chen tai chi', 'tai chi', 'little nine heaven', 'nine chamber fist' and 'huang ti' (US). Rotate databases over the week to stay within the free plan.
+- Authority Score and competitors on the dashboard (owner, 2026-12-18: "add my DA to the dashboard and my top 4 competitors"): once a week
+  (first Semrush run on or after Monday) read Semrush Backlink Analytics > Overview with Compare for l9hkungfu.com and the 4 competitors,
+  in ONE lookup: https://www.semrush.com/analytics/backlinks/overview/?q=l9hkungfu.com&searchType=domain&compareWith=taichimasterhenry.com%3Adomain%7Cgoldenrishi.com%3Adomain%7Ctaoistsanctuary.org%3Adomain%7Cwhitedragonmartialarts.com%3Adomain
+  (Authority Score, referring domains, backlinks, organic traffic), plus each site's visibility in Position Tracking > Competitors Discovery
+  (Santee; free, not a lookup). Append one row per site to the dashboard's "competitors" dataset (competitors.csv: date, domain, is_you, authority_score,
+  referring_domains, backlinks, organic_traffic, santee_visibility_pct; "1.6K" is written 1600) and note the figures in tools/semrush-log.md.
+  The 4 competitors are the schools Semrush shows as most visible in Santee for the tracked keywords (directories like YouTube, Wikipedia, Yelp,
+  Reddit and sandiegocounty.gov left out): first chosen Dec 18 as taichimasterhenry.com, goldenrishi.com, taoistsanctuary.org, whitedragonmartialarts.com.
+  Keep the same 4 unless the owner changes them; mention it to him if another school clearly overtakes one.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic: still waiting for the owner's decision (Semrush has almost no Thai/Arabic search data; see tools/keyword-research.md).
 - Google Business Profile readings (owner, 2026-12-18: put the profile's numbers on the dashboard and update them "every 2 days"): the

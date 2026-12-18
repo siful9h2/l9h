@@ -623,3 +623,7 @@
 - First read-only reading of the Google Business Profile (Jul-Dec 2026): 320 profile views, 196 direction requests, 14 website clicks, 0 calls, fewer than 50 searches showed it, 1 review (5.0). Logged in tools/gbp-log.md.
 - Rankings dashboard: new "Google Business Profile" section (gbp_monthly and gbp_readings files).
 - CLAUDE.md: new rule "Google Business Profile readings" so the every-other-day Semrush/Analytics check reads the profile and updates the dashboard. No site changes.
+
+## 2026-12-18 (owner: "add my DA to the dashboard and my top 4 competitors too")
+- Dashboard: new Authority Score card and a "You and your top 4 competitors" table (Semrush Authority Score, linking sites, backlinks, est. Google visits, Santee visibility). Dec 18 reading: l9hkungfu.com 8; taichimasterhenry.com 11; goldenrishi.com 9; taoistsanctuary.org 23; whitedragonmartialarts.com 22.
+- CLAUDE.md: weekly refresh rule for these figures (one Semrush lookup), so the every-other-day check keeps them current.
