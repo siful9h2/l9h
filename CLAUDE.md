@@ -95,17 +95,6 @@ Pushing to `main` publishes the live site automatically. There is no build step.
     merge staging into main (`git checkout main && git merge --no-edit staging`), run QA, and push main
     once. Confirm the live site updated, then do the IndexNow pings. Skip the publish if main already matches staging.
     Wherever these rules say "weekly publish" or "the next weekly publish", read "the next publish (Mon/Thu/Sat)".
-  - One-time exception approved by the owner on 2026-10-16: a publish on Sunday 2026-10-25 (the day deploys
-    resume), done by a separate one-time scheduled run, so the fixed sitemap and SEO work reach Google sooner.
-    The Thursday 2026-10-29 publish still happens as normal (it releases that day's blog post); that week has
-    two deploys (30 of 300 credits). (Historical; the current schedule is the Mon/Thu/Sat one above.)
-  - Owner request 2026-11-01: that week's publish was done on Sunday 2026-11-01 instead of Thursday 2026-11-05.
-    Do NOT publish on Thursday 2026-11-05 (no posts are due; Hsing-I Part 2 went out Nov 1). Next publish: Thursday 2026-11-12.
-  - Owner request 2026-11-19 (evening PT): an extra publish the same day for the email contact line. Next publish Thu 2026-11-26.
-  - Owner request 2026-11-20 (PT): another extra publish ("Update it now") for the Italian/Greek site and travel pages.
-  - Owner request 2026-11-24: extra publish ("Publish now") of the Nov 23 staging work. The Thu 2026-11-26 publish still happens (Tao post).
-  - Owner request 2026-12-01 (evening PT): extra publish ("publish the changes now") of PRs #12 and #13. The Thu 2026-12-03 publish still happens.
-  - Owner request 2026-12-04 (Fri, PT): extra publish ("push the updates now"): Meetup link, title fixes, Naver verification file.
   - Owner request 2026-12-14 (evening PT): extra publish so Google Analytics starts counting sooner (GA tag, PR #23, #24, #25).
     To pay for it the owner CANCELLED the Saturday 2026-12-19 publish: do NOT push main on Sat Dec 19 (do that run's staging work as usual;
     it goes live Mon Dec 21). Thu Dec 17, Mon Dec 21 and Thu Dec 24 publishes happen as normal.
@@ -160,14 +149,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (title, description and full body as it will read) and get his approval for that post individually. Never
   schedule a post he hasn't read and approved. Send drafts in small batches for review; record each approval
   (date, and any edits he asked for) in the post's calendar entry.
-- Google Search Console is set up (verified via the meta tag in index.html, which must stay). The
-  sitemap was submitted on 2026-10-03.
-- Bing Webmaster Tools is set up (owner, 2026-12-01: imported from Google Search Console; sitemap imported,
-  374 URLs discovered): https://www.bing.com/webmasters/home?siteUrl=https://l9hkungfu.com/ . Bing also feeds
-  DuckDuckGo, Yahoo, Ecosia and much of ChatGPT/Copilot search. Its Search Performance and Keyword Research
-  reports can be read in the owner's built-in browser.
-- Hsing-I series (all credited to Sifu McNeil alone): Part 2 published 2026-11-01 (owner moved it up from Nov 5), Parts 3 and 4 (full original wording) approved
-  2026-10-31 for Nov 12 and Nov 19.
+- Google Search Console and Bing Webmaster Tools are both verified (GSC via the meta tag in index.html, which must stay;
+  Bing imported from GSC). Bing feeds DuckDuckGo, Yahoo, Ecosia and much of ChatGPT/Copilot search; its reports can be read
+  in the owner's built-in browser: https://www.bing.com/webmasters/home?siteUrl=https://l9hkungfu.com/
 - PICTURES (owner rule 2026-12-14): NO blog post goes live without its own picture. Before a post's release, ask the owner
   what picture to use (suggest 2-3 options from images/ or ask him to send one) and record his choice in the post's calendar
   entry ("picture"). Use it in the post's photo frame, behind the title and as og:image/twitter:image. A generic system
@@ -205,16 +189,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   No phone number on the site, Google profile or listings (owner, 2026-11-20). Exception (owner, 2026-12-07): Yelp and Apple Business require
   one, so they use the owner's Google Voice number (on those two listings only; still not on the site, Google or Bing). Stripe (2026-12-11): support phone is the Google Voice number (hidden on receipts) and support address is the LLC's Wyoming address (30 N Gould St Ste R, Sheridan, WY 82801), never the Santee home address.
 - Classes meet outdoors, the way these arts were traditionally practiced (confirmed by owner 2026-11-19).
-- Google Business Profile: two verified profiles existed (2026-11-19). Owner decided (option 1) to keep the older one
-  (store code 02709075749835062857) WITH its street address shown on Google, because its "Martial arts school" category
-  requires a visitable location. The address still never goes on the website. The newer duplicate (13090909771712720109,
-  service-area only) is to be removed; "Remove business" only takes it off the account and leaves it on Maps, so ask
-  Google support to remove or merge it as a duplicate instead.
-  2026-12-04: Google's support assistant said live support won't remove profiles; the duplicate was reported on Google Maps
-  (Suggest an edit > Place is closed or not here > Duplicate of another place > the Woodglen Vista Dr listing); Google emails
-  the owner when reviewed. 2026-12-07: Google marked it Duplicate (hidden from Search/Maps) and, with the owner's OK, it was removed from the account; only 02709075749835062857 remains (verified). Neither profile had reviews.
-  Bing Places (set up 2026-12-04, synced from Google): keep 02709075749835062857; the duplicate's Bing copy needs Bing support
-  (US: live chat only). 2026-12-07: the duplicate was still pending publish (never live), so the owner deleted it from the account; only 02709075749835062857 (bizid 38a236c4) remains, pending publish, synced with Google (hours included).
+- Google Business Profile: ONE profile (store code 02709075749835062857), WITH its street address shown on Google (its "Martial arts
+  school" category needs it); the address still never goes on the website. Bing Places: same listing (bizid 38a236c4), synced
+  from Google. The old duplicates were removed in Dec 2026 (history: tools/claude-archive.md).
 - How to describe the internal arts (owner, 2026-12-04): there are FOUR classic internal arts: tai chi, Hsing-I (Xing Yi),
   Ba Kua and Little Nine Heaven (the least known; once thought to be a dead system, kept alive by Grandmaster Chiao Chang-Hung,
   Master James McNeil and Sifu Ajay Kumra). All four contain the same components: each can be practiced slow or fast and
