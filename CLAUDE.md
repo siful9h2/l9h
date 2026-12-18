@@ -314,5 +314,5 @@ language, and wait. The owner approves by merging.
 - 2026-12-12: most of the site's 400+ backlinks are automated spam. Google ignores them; don't disavow unless Search Console shows a manual action.
 - 2026-12-17: a scheduled run failed on the Claude usage limit. Tell the owner when a run fails, and never run two checks at the same time
   (wait or skip instead).
-- 2026-12-18: Semrush Position Tracking can drop keywords for a day or two (kung fu / tai chi san diego went from #2 to "lost" Dec 16-19).
-  Confirm a drop on the next reading before changing anything on the site because of it.
+- 2026-12-18: Semrush Position Tracking showed kung fu / tai chi san diego going from #2 to "lost" between Dec 16 and 19, with no data in between.
+  A sudden drop may be a tracking gap: confirm it on the next reading before changing anything on the site because of it.
