@@ -211,7 +211,7 @@ def build(fname, t, others, area):
     ld = jsonld({"@context": "https://schema.org", "@type": "Service",
                  "name": t['title'], "description": t['desc'], "url": url,
                  "serviceType": "Shih Shui (bone marrow washing) and Taoist lovemaking instruction",
-                 "provider": {"@type": "MartialArtsSchool", "@id": f"{BASE}/#school", "name": "Little Nine Heaven SoCal",
+                 "provider": {"@type": ["EducationalOrganization", "LocalBusiness"], "@id": f"{BASE}/#school", "name": "Little Nine Heaven SoCal",
                               "url": BASE, "email": "info@l9hkungfu.com"},
                  "areaServed": area, "inLanguage": "en"})
     ld += jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

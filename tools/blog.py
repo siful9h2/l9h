@@ -195,6 +195,8 @@ def release(slug, date):
     s = post_schema(s, slug)
     s = add_main(s)
     s = async_fonts(s)
+    # 'MartialArtsSchool' is not a schema.org type (Ahrefs audit, Dec 18): use valid types instead.
+    s = re.sub(r'"@type":\s*"MartialArtsSchool"', '"@type": ["EducationalOrganization", "LocalBusiness"]', s)
     # The Systems menu gained Chi-Kung (PR #7); drafts made before that lack it.
     menu_ba_kua = '<a href="system-ba-kua.html">Ba Kua</a>\n'
     if 'href="system-chi-kung.html">Chi-Kung</a>' not in s and menu_ba_kua in s:
