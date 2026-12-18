@@ -606,3 +606,8 @@
 
 ## 2026-12-18 (update log fix)
 - tools/update-log.csv row 203 (Taoist Lovemaking page pictures, PR #23): was still "Waiting for weekly publish"; it went live with the Dec 14 evening publish (main@05c3273). Set Date live 2026-12-14, Status Live.
+
+## 2026-12-18 (owner's PR and business-assistant handoff)
+- CLAUDE.md: new rule (owner chose on a decision card): the website keeps "Sifu Ajay Kumra"; press releases, pitches and bios never use "sifu". Also recorded: never say he learned Bajiquan or Taekwondo.
+- Proposal PR #26 (lineage, owner approval needed): instructor training at 16 = Hsing-I and Splashing Hands; lineage page adds Chiao's 1949 flight to Taiwan and ten disciples, McNeil's Oct 1984 acceptance, 1988 sword (last of ten) and 1999 gatekeeper title, and a paragraph on Chiao's book. 12 languages.
+- Proposal PR #27 (visual, owner approval needed): optional "How did you hear about us?" dropdown on the contact form, for the press measurement plan. 12 languages.

@@ -30,6 +30,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (it takes about 2 minutes and runs its own QA; commit the result). On static pages i18n.js only shows the picker;
   on English pages a visitor with another language stored/set goes to that language's page.
   hreflang uses language codes (zh-Hans for Chinese), which covers every country that reads that language.
+- "Sifu" (owner, 2026-12-18): the WEBSITE keeps "Sifu Ajay Kumra" as it is. Press releases, media pitches, podcast pitches,
+  bios (Qwoted etc.) and other PR material NEVER call him "sifu": use "Ajay Kumra" (then "Kumra"). Never say he learned
+  Bajiquan or Taekwondo; he began training at 16 in Hsing-I and Splashing Hands.
 - Teacher name spellings: Chiao Chang-Hung, Pan Wing-Chow, Hsu Hong-Chi, Haumea Lefiti,
   Chin Cheng-Yen, James McNeil, Ajay Kumra.
   Chinese names: Chiao Chang-Hung = 喬長虹 (simplified 乔长虹; confirmed by owner 2026-11-05); Hsu Hong-Chi = 許鴻基
