@@ -649,3 +649,4 @@
 
 ## 2026-12-18 (owner: indexing task once a day)
 - "L9H daily Google indexing" scheduled task changed from hourly (7:52 AM-10:52 PM) to once a day at 11:23 AM PT, to save Claude usage. Prompt wording (laptop check first) needs the owner's approval on his laptop; unchanged for now.
+- Owner follow-up: every 4 hours instead (9:23 AM, 1:23 PM, 5:23 PM, 9:23 PM PT), still one batch a day.
