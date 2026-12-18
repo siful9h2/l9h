@@ -614,3 +614,7 @@
 
 ## 2026-12-18 (owner: "skip mondays publish")
 - Mon Dec 21 publish cancelled to save Netlify credits for the Thu Dec 24 blog release (recorded in CLAUDE.md "Publishing"). Staging work that day goes live Thu Dec 24.
+
+## 2026-12-18 (owner: "update it now and show me", rankings dashboard)
+- Manual Semrush / Search Console / Google Analytics reading (the Dec 17 scheduled run failed on the usage limit). Logged in tools/semrush-log.md and tools/analytics-log.md; dashboard CSVs refreshed (daily, keywords, Search Console, GA, GA top lists). No site changes.
+- Semrush Position Tracking (Santee) no longer shows the homepage for 'kung fu san diego', 'tai chi san diego', 'tai chi chuan san diego' (were #2/#2/#5 on Dec 16). Watch on the next runs.
