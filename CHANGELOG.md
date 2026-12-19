@@ -653,3 +653,4 @@
 
 ## 2026-12-18 (Fri evening PT; owner in chat: "Yes" to the Thai/Arabic Taoist Lovemaking headings)
 - Thai Taoist Lovemaking h1: 'ศิลปะรักแบบเต๋า (Fang Chung Shu)' (was 'ศิลปะห้องในแบบเต๋า', a literal 'room art'); Arabic h1: 'فن الحب الطاوي (Fang Chung Shu)' (was 'فنون الحجرة الطاوية', 'chamber arts'). Both mean 'the Taoist art of love', like the French heading and the wording already on the travel pages and the Tantra post. Semrush had no usable Thai/Arabic data, so this is a natural-reading choice. th/ar pages rebuilt (Lang QA passed). On staging; live with the Thu Dec 24 publish.
+- Owner approved PR #26 (instructor and lineage facts) and PR #27 ('How did you hear about us?' on the contact form) in chat ("Ok to pr 26 and 27"). Merged into staging (translation files merged key by key; no clashes). Language pages rebuilt (Lang QA passed: 795 pages). Live with the Thu Dec 24 publish.
