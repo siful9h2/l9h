@@ -675,3 +675,7 @@
 ## 2026-12-19 (owner: page list spreadsheet)
 - tools/build_page_list.py + tools/page-list.xlsx: every live page (from main's sitemap) with its link, by language and by country, English name alongside; a "Not live yet" tab for staging-only pages. CLAUDE.md: rebuild and send it whenever a page is added or removed.
 - Backlinks (owner, 2026-12-19): spreadsheet of all 774 Ahrefs backlinks (3 real: Meetup, littlenineheaven.com, 5amchulavistaca.com; 771 automated spam) in project files seo/l9h-backlinks-2026-12-19.xlsx. Free listings: Curlie (Santee > Recreation and Sports) submitted; Patch Santee business listing submitted on the free option, in Patch review (owner account, Meetup cover photo, website link, hours, no phone, address "Santee, CA"). Not usable: World Tai Chi Day directory (offline), Black Belt Mag directory (gone), USADojo free tier (no website link), Qigong Institute (no links), San Diego Reader (blocks the Claude browser).
+
+### 2026-12-19 — Patch event posted (free)
+- Posted the Tuesday Chen Tai Chi & Qigong class (first date Jan 5, 2027, J St Harbor Park, Chula Vista) on the Santee Patch events calendar, using the free "home community only, no featured placement" option (the paid promotion, $63 for 8 communities, was declined). No picture yet. The website address shows as plain text, not a clickable link, so it is not a backlink.
+  https://patch.com/california/santee/calendar/event/20270105/fd94fcfe-6cfe-4c44-a6e2-b8e2b22a35fc/chen-tai-chi-qigong-class-in-the-park-tuesdays-chula-vista
