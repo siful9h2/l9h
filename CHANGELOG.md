@@ -657,3 +657,6 @@
 
 ## 2026-12-18 (evening PT): owner merged proposals #26 and #27
 - Instructor/lineage facts (#26) and the contact form's "How did you hear about us?" question (#27) are on staging; update-log rows 213-214 set to Waiting for publish. They go live Thu Dec 24 (Mon Dec 21 publish skipped by the owner).
+
+## 2026-12-19 (owner: "okay add that")
+- Homepage H1: added a small line "Internal Kung Fu & Tai Chi in San Diego" inside the H1 under "Little Nine Heaven" (puts the main San Diego keyword in the H1; styled like the hero subtitle). Translations added for all 12 languages (reusing existing translations of the phrase). Checked desktop and phone. Language pages rebuild at the Thu Dec 24 publish.
