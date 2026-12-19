@@ -203,7 +203,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Profile (above, read only) and Bing Webmaster Tools (https://www.bing.com/webmasters/home?siteUrl=https://l9hkungfu.com/ : clicks, impressions,
   indexed pages, Site Scan / SEO issues). Add a row only where the source shows new data (see Lessons learned); Bing goes in the dashboard's "bing"
   dataset (bing.csv: date, clicks, impressions, avg_position, indexed_pages, issues) and tools/semrush-log.md. If one tool shows a sign-in page or
-  fails, skip it, finish the rest and tell the owner which one. Not in this check: Naver (monthly scheduled task; the owner sends screenshots)
+  fails, skip it, finish the rest and tell the owner which one. Sign-in pages (owner, 2026-12-19: "let me know to sign in so that you can
+  rerun it"): message him right away with the tool's name and "please sign in to it in the Claude app's browser", never enter passwords
+  yourself, and re-read just that tool once he says he's signed in (if no reply comes, schedule one re-check of that tool about 1 hour later). Not in this check: Naver (monthly scheduled task; the owner sends screenshots)
   and IndexNow (a ping sent at each publish, it has no data to read).
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
