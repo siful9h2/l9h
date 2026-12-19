@@ -671,3 +671,6 @@
 ## 2026-12-19 (owner: Shih Shui SEO and AI answers)
 - system-shih-shui: new opening paragraph "What is Shih Shui?" (direct answer for Google and AI tools; facts from CLAUDE.md only), translated into all 15 languages (12 + ko, cs, vi). Checked in es/ko/ar/zh with Playwright. QA passed.
 - CLAUDE.md: AI answers check every 2 weeks (Perplexity, Copilot, Google AI Overview), logged in tools/ai-visibility-log.md and the dashboard "ai" dataset.
+
+## 2026-12-19 (owner: page list spreadsheet)
+- tools/build_page_list.py + tools/page-list.xlsx: every live page (from main's sitemap) with its link, by language and by country, English name alongside; a "Not live yet" tab for staging-only pages. CLAUDE.md: rebuild and send it whenever a page is added or removed.

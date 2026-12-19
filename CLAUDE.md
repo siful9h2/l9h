@@ -48,6 +48,11 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (lang "en" = English only). A new country page is a new page: send it to the owner as a proposal PR.
   Countries whose language isn't one of the 12 need that language added to the site first (ask the owner).
 - When you add or remove a page, update sitemap.xml (thank-you.html stays out: it is noindex).
+- Page list spreadsheet (owner, 2026-12-19: "whenever we add a webpage, update this spreadsheet"): tools/page-list.xlsx lists every
+  live page with its link, sorted by language and by country, with the English page name next to it. Whenever a page is added or removed
+  (new blog post, country page, language page), and at the publish that puts it live, run `git fetch origin main staging &&
+  python3 tools/build_page_list.py`, commit it on staging, and send the owner the updated file (a project thread: also copy it to
+  /mnt/project-files/spreadsheets/l9h-pages-by-language.xlsx). Pages on staging that aren't live yet show on its "Not live yet" tab.
 - If mobile.css exists in the repo, every page must link it just before </head>:
   `<link rel="stylesheet" href="mobile.css" />` (add it to any page that is missing it).
 - Photos: pages reference files in images/ (see images/README.txt). Tags for files that don't exist yet
