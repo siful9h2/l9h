@@ -30,6 +30,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   (it takes about 2 minutes and runs its own QA; commit the result). On static pages i18n.js only shows the picker;
   on English pages a visitor with another language stored/set goes to that language's page.
   hreflang uses language codes (zh-Hans for Chinese), which covers every country that reads that language.
+- "Sifu" (owner, 2026-12-18): the WEBSITE keeps "Sifu Ajay Kumra" as it is. Press releases, media pitches, podcast pitches,
+  bios (Qwoted etc.) and other PR material NEVER call him "sifu": use "Ajay Kumra" (then "Kumra"). Never say he learned
+  Bajiquan or Taekwondo; he began training at 16 in Hsing-I and Splashing Hands.
 - Teacher name spellings: Chiao Chang-Hung, Pan Wing-Chow, Hsu Hong-Chi, Haumea Lefiti,
   Chin Cheng-Yen, James McNeil, Ajay Kumra.
   Chinese names: Chiao Chang-Hung = 喬長虹 (simplified 乔长虹; confirmed by owner 2026-11-05); Hsu Hong-Chi = 許鴻基
@@ -103,6 +106,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
     everything planned for Saturday 2026-12-19 to Friday Dec 18 (the website & SEO agent's Saturday work and the Semrush check).
     On Sat 2026-12-19 both scheduled runs (website & SEO agent, Semrush/Analytics check) end at once with no changes and no message.
     Mon Dec 21 and Thu Dec 24 publishes happen as normal.
+  - Owner request 2026-12-18 (Fri PT, "skip mondays publish"): NO publish on Mon 2026-12-21, to keep credits for the Thu Dec 24
+    blog release (only log files differed from main). Do that run's staging work as usual (it goes live Thu Dec 24); do NOT push main on Dec 21.
   - Never push to main on any other day, and never more than once a day, unless the owner explicitly asks.
   - If a publish doesn't go live within about 10 minutes, deploys are paused: tell the owner and
     don't push again.
@@ -176,8 +181,47 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   international terms and notes any position in tools/semrush-log.md: 'taoist sex' (US, UK), 'sexo taoista' (MX, ES, BR, AR),
   'genital weight lifting' and 'iron crotch qigong' (US, UK, AU); plus (owner, 2026-12-10) the domestic terms 'bagua' / 'baguazhang' / 'bagua zhang',
   'chen tai chi', 'tai chi', 'little nine heaven', 'nine chamber fist' and 'huang ti' (US). Rotate databases over the week to stay within the free plan.
+- Authority Score and competitors on the dashboard (owner, 2026-12-18: "add my DA to the dashboard and my top 4 competitors"): once a week
+  (first Semrush run on or after Monday) read Semrush Backlink Analytics > Overview with Compare for l9hkungfu.com and the 4 competitors,
+  in ONE lookup: https://www.semrush.com/analytics/backlinks/overview/?q=l9hkungfu.com&searchType=domain&compareWith=taichimasterhenry.com%3Adomain%7Cgoldenrishi.com%3Adomain%7Ctaoistsanctuary.org%3Adomain%7Cwhitedragonmartialarts.com%3Adomain
+  (Authority Score, referring domains, backlinks, organic traffic), plus each site's visibility in Position Tracking > Competitors Discovery
+  (Santee; free, not a lookup). Append one row per site to the dashboard's "competitors" dataset (competitors.csv: date, domain, is_you, authority_score,
+  referring_domains, backlinks, organic_traffic, santee_visibility_pct; "1.6K" is written 1600) and note the figures in tools/semrush-log.md.
+  The 4 competitors are the schools Semrush shows as most visible in Santee for the tracked keywords (directories like YouTube, Wikipedia, Yelp,
+  Reddit and sandiegocounty.gov left out): first chosen Dec 18 as taichimasterhenry.com, goldenrishi.com, taoistsanctuary.org, whitedragonmartialarts.com.
+  Keep the same 4 unless the owner changes them; mention it to him if another school clearly overtakes one.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
-  Thai and Arabic: still waiting for the owner's decision (Semrush has almost no Thai/Arabic search data; see tools/keyword-research.md).
+  Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
+  Thai h1 "ศิลปะรักแบบเต๋า (Fang Chung Shu)", Arabic h1 "فن الحب الطاوي (Fang Chung Shu)" (Semrush had no usable Thai/Arabic data).
+- Google Business Profile readings (owner, 2026-12-18: put the profile's numbers on the dashboard and update them "every 2 days"): the
+  every-other-day Semrush/Analytics scheduled check also reads the profile, READ ONLY (never edit it, reply to reviews, answer questions,
+  add a phone number or claim the ad credit; suggest those to the owner). In the built-in browser (owner signed in to Google; if a sign-in page
+  shows, ask him to sign in and skip): open https://www.google.com/local/business/14731604135890870971/promote/performance?hl=en directly
+  (the panel on Google Search is an iframe that can't be read). get_page_text gives monthly interactions, "People viewed your Business Profile"
+  with the platform/device split, "Searches showed your Business Profile" (a range like "<50": record Google's wording, never a guessed number)
+  and the top search terms (all: .../promote/performance/queries?hl=en). The Calls, Bookings, Directions and Website clicks tabs (role=tab;
+  click with javascript_tool, wait ~2.5 s, read main's innerText) give each one's monthly figures. Reviews (count, rating, newest, replied or not):
+  https://www.google.com/local/business/14731604135890870971/customers/reviews?hl=en (wait ~3 s).
+  Log each reading in tools/gbp-log.md. Dashboard files: gbp_monthly.csv (month YYYY-MM, interactions, directions, website_clicks, calls,
+  bookings, read_on; one row per month, replaced by the latest reading's figures) and gbp_readings.csv (one row per reading: read_on, period,
+  profile_views, views_search_mobile, views_maps_mobile, views_search_desktop, views_maps_desktop, searches_shown, top_terms, reviews, rating).
+  Upload the changed CSVs and update datasets/gbp_monthly and datasets/gbp_readings like the other dashboard files. Mention new reviews to the owner.
+
+- SEO working rules (owner, 2026-12-18, from his "SEO strategist" prompt; these add to the rules above):
+  - One primary keyword per page: each main search term gets ONE page that targets it, so the site's own pages don't compete
+    (cannibalization). Variations of that term go in that page's H2/H3 subheadings, not on separate pages. Keep the map of
+    primary keyword -> page in tools/keyword-research.md and check it before retargeting a page or proposing a new one.
+  - Quick wins first: in Search Console, prioritize searches where a page already ranks about 4-20 with the most impressions.
+  - Keyword placement: the page's primary keyword goes naturally in the title (under 60 characters), meta description (70-155
+    characters), H1 and the first 100 words; in the URL slug only for NEW pages (never rename an existing URL).
+  - New blog posts and new written content: answer the main question directly in the first 100 words, then expand. Paragraphs of
+    2-3 sentences, clear H1/H2/H3 order, and lists or tables where they help. Suggest 3-5 internal links to existing pages
+    (only URLs that exist in sitemap.xml). Approved posts on the calendar keep the exact text the owner approved.
+  - Plain, direct, active wording. Never use these AI-sounding words and phrases: "delve", "tapestry", "testament",
+    "in today's fast-paced (digital) landscape", "game-changer", "unlock", "navigating the complexities". Never invent quotes,
+    case studies or credentials (see "Never").
+  - Audits: every issue reported must name the exact page URL and the HTML element or data row that proves it. Leave out anything
+    that can't be verified, and say so when numbers are too small to draw a conclusion.
 
 ## School facts (confirmed by the owner)
 - Location: Santee, California (San Diego County). No street address is published; do not add one, and don't say
@@ -269,3 +313,23 @@ language, and wait. The owner approves by merging.
   - At each publish, once the live site shows the changes, fill in "Date live" and set
     Status to Live for every row that went out. When a proposal is approved or declined, update its row.
   - `python3 tools/update_log_xlsx.py out.xlsx` builds a formatted Excel copy if the owner wants one.
+
+## Lessons learned (owner rule, 2026-12-18: "yes")
+- Standing rule: whenever a mistake, a failed run or a fix teaches something (SEO, publishing, logs, the dashboard, scheduled tasks),
+  add a one- or two-line lesson here on staging in the same run, with its date. Keep each short and practical; don't repeat a rule
+  already written above. Read this section before starting work.
+- 2026-10-25/29: an ignore rule in netlify.toml made Netlify cancel publishes. Never add one; confirm every publish actually went live.
+- 2026-12-14: the fade-in script left very tall text blocks invisible on phones (Hsing-I Part 4). After any script or layout change,
+  check long pages at phone size (375 px wide) scrolled to the bottom.
+- 2026-12-14: repeated IDs crept into tools/update-log.csv. Before adding a row, use the highest existing ID + 1.
+- 2026-12-18: an update-log row (203) stayed "Waiting for publish" after an extra publish. Mark rows Live after EVERY publish,
+  extra ones included.
+- 2026-12-16: a dashboard row was copied forward from the day before when Semrush hadn't updated. If a source shows no new data, add no row.
+- 2026-12-14: the web search tool ignores site: queries, so it can't confirm Google indexing. Use Search Console (URL Inspection) instead.
+- 2026-12-13: typing a /search-console/inspect URL returns 404. Use Search Console's own search bar to inspect a page.
+- 2026-12-15: Semrush's free plan allows only ~100 Site Audit pages a month; "Rerun campaign" is refused once that's used. Don't retry.
+- 2026-12-12: most of the site's 400+ backlinks are automated spam. Google ignores them; don't disavow unless Search Console shows a manual action.
+- 2026-12-17: a scheduled run failed on the Claude usage limit. Tell the owner when a run fails, and never run two checks at the same time
+  (wait or skip instead).
+- 2026-12-18: Semrush Position Tracking showed kung fu / tai chi san diego going from #2 to "lost" between Dec 16 and 19, with no data in between.
+  A sudden drop may be a tracking gap: confirm it on the next reading before changing anything on the site because of it.

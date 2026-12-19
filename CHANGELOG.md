@@ -606,3 +606,50 @@
 
 ## 2026-12-18 (update log fix)
 - tools/update-log.csv row 203 (Taoist Lovemaking page pictures, PR #23): was still "Waiting for weekly publish"; it went live with the Dec 14 evening publish (main@05c3273). Set Date live 2026-12-14, Status Live.
+
+## 2026-12-18 (owner's PR and business-assistant handoff)
+- CLAUDE.md: new rule (owner chose on a decision card): the website keeps "Sifu Ajay Kumra"; press releases, pitches and bios never use "sifu". Also recorded: never say he learned Bajiquan or Taekwondo.
+- Proposal PR #26 (lineage, owner approval needed): instructor training at 16 = Hsing-I and Splashing Hands; lineage page adds Chiao's 1949 flight to Taiwan and ten disciples, McNeil's Oct 1984 acceptance, 1988 sword (last of ten) and 1999 gatekeeper title, and a paragraph on Chiao's book. 12 languages.
+- Proposal PR #27 (visual, owner approval needed): optional "How did you hear about us?" dropdown on the contact form, for the press measurement plan. 12 languages.
+
+## 2026-12-18 (owner: "skip mondays publish")
+- Mon Dec 21 publish cancelled to save Netlify credits for the Thu Dec 24 blog release (recorded in CLAUDE.md "Publishing"). Staging work that day goes live Thu Dec 24.
+
+## 2026-12-18 (owner: "update it now and show me", rankings dashboard)
+- Manual Semrush / Search Console / Google Analytics reading (the Dec 17 scheduled run failed on the usage limit). Logged in tools/semrush-log.md and tools/analytics-log.md; dashboard CSVs refreshed (daily, keywords, Search Console, GA, GA top lists). No site changes.
+- Semrush Position Tracking (Santee) no longer shows the homepage for 'kung fu san diego', 'tai chi san diego', 'tai chi chuan san diego' (were #2/#2/#5 on Dec 16). Watch on the next runs.
+
+## 2026-12-18 (owner: Google Business Profile numbers on the dashboard, "every 2 days")
+- First read-only reading of the Google Business Profile (Jul-Dec 2026): 320 profile views, 196 direction requests, 14 website clicks, 0 calls, fewer than 50 searches showed it, 1 review (5.0). Logged in tools/gbp-log.md.
+- Rankings dashboard: new "Google Business Profile" section (gbp_monthly and gbp_readings files).
+- CLAUDE.md: new rule "Google Business Profile readings" so the every-other-day Semrush/Analytics check reads the profile and updates the dashboard. No site changes.
+
+## 2026-12-18 (owner: "add my DA to the dashboard and my top 4 competitors too")
+- Dashboard: new Authority Score card and a "You and your top 4 competitors" table (Semrush Authority Score, linking sites, backlinks, est. Google visits, Santee visibility). Dec 18 reading: l9hkungfu.com 8; taichimasterhenry.com 11; goldenrishi.com 9; taoistsanctuary.org 23; whitedragonmartialarts.com 22.
+- CLAUDE.md: weekly refresh rule for these figures (one Semrush lookup), so the every-other-day check keeps them current.
+
+## 2026-12-18 (owner: "yes", lessons rule)
+- CLAUDE.md: new "Lessons learned" section and standing rule (add a short lesson whenever a mistake or fix teaches something), seeded with 11 lessons from the logs.
+
+## 2026-12-18 (owner: "yes", SEO strategist rules)
+- CLAUDE.md "Search research": SEO working rules from the owner's prompt: one primary keyword per page, positions 4-20 first, keyword placement (title <60, description 70-155), answer-first posts with short paragraphs, banned AI words, audit findings must cite the exact URL/element.
+
+## 2026-12-18 (owner: free SEO audit, "yes and sign up for ahrefs")
+- Audit with Google PageSpeed Insights (mobile: homepage 99, Shih Shui 100, newest post 92; SEO 100 everywhere), Google Rich Results Test
+  (blog posts valid as Articles; system pages valid breadcrumbs; homepage shows no Local Business result because no street address is on the site, as intended)
+  and Bing Webmaster Site Scan (started, 500-page limit). Ahrefs Webmaster Tools (free) set up by the owner with Google; site verified via Search Console import; first Site Audit crawl started (weekly, Fridays).
+- Fixes (owner OK'd in chat), no visual change (before/after screenshots identical):
+  - Photos of the new 'What Makes a Kung Fu Master' post (and the lovemaking page's two figures) shrunk + WebP copies (tools/optimize_images.py).
+  - Blog posts' BlogPosting JSON-LD: image (from og:image) and dates with the Pacific time zone; BreadcrumbList (Home > Blog > post) added to the 8 posts that lacked it. New `tools/blog.py schema`; `release` now does this automatically.
+  - Every English page's content wrapped in <main> (accessibility "main landmark"); `tools/blog.py main`; release adds it; build_country_pages.py keeps it.
+  - The 3 newest posts loaded Google Fonts in the old render-blocking way; switched to the non-blocking load every other page already uses (release does it too).
+- Ahrefs Site Audit (first crawl, 222 URLs, health 100%, 0 errors) flagged 238 pages with a schema.org validation error: the school's JSON-LD type "MartialArtsSchool" does not exist in schema.org (schema.org/MartialArtsSchool is a 404), so validators and possibly Google ignored the school entity. Changed to ["EducationalOrganization", "LocalBusiness"] on every page, in build_country_pages.py, make_post.py and in `blog.py release` (drafts still say MartialArtsSchool).
+  Not changed: 295 "links to redirect" (internal .html links that Netlify redirects to clean URLs; CLAUDE.md keeps .html links), meta description length notices (mostly translations), hreflang pages not crawled (crawl limit).
+- Language pages rebuilt (Lang QA passed: 795 pages). Waiting on staging; live with the Thu Dec 24 publish (Mon Dec 21 publish skipped).
+
+## 2026-12-18 (owner: indexing task once a day)
+- "L9H daily Google indexing" scheduled task changed from hourly (7:52 AM-10:52 PM) to once a day at 11:23 AM PT, to save Claude usage. Prompt wording (laptop check first) needs the owner's approval on his laptop; unchanged for now.
+- Owner follow-up: every 4 hours instead (9:23 AM, 1:23 PM, 5:23 PM, 9:23 PM PT), still one batch a day.
+
+## 2026-12-18 (Fri evening PT; owner in chat: "Yes" to the Thai/Arabic Taoist Lovemaking headings)
+- Thai Taoist Lovemaking h1: 'ศิลปะรักแบบเต๋า (Fang Chung Shu)' (was 'ศิลปะห้องในแบบเต๋า', a literal 'room art'); Arabic h1: 'فن الحب الطاوي (Fang Chung Shu)' (was 'فنون الحجرة الطاوية', 'chamber arts'). Both mean 'the Taoist art of love', like the French heading and the wording already on the travel pages and the Tantra post. Semrush had no usable Thai/Arabic data, so this is a natural-reading choice. th/ar pages rebuilt (Lang QA passed). On staging; live with the Thu Dec 24 publish.
