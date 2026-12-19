@@ -663,3 +663,6 @@
 
 ## 2026-12-19 (owner: Ahrefs on every Semrush check)
 - Dashboard: new "Ahrefs, a second opinion" section (Domain Rating 2, linking sites 774, Site Audit health 100, AI discoverability 82, organic keywords 0). CLAUDE.md: the every-other-day check reads Ahrefs too.
+
+## 2026-12-19 (owner: every dashboard update checks all tools)
+- CLAUDE.md: each dashboard update (every-other-day check and any manual refresh) now reads Semrush, Search Console, Google Analytics, Ahrefs, Google Business Profile and Bing Webmaster Tools; Bing gets its own dashboard dataset. Naver stays monthly (screenshots); IndexNow has no data.

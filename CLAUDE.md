@@ -196,6 +196,15 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   dashboard's "ahrefs" dataset (ahrefs.csv: date, domain_rating, referring_domains, health_score, ai_discoverability_score, organic_keywords,
   est_organic_traffic) and note it in tools/semrush-log.md. If Ahrefs shows a sign-in page, skip it and tell the owner. If Site Audit's health
   drops or shows new errors, open Site Audit and report the exact pages (Ahrefs re-crawls weekly on Fridays). Doesn't use Semrush lookups.
+- Every dashboard update reads ALL the tools (owner, 2026-12-19: "whenever you do your dashboard update, can you check all of those and add
+  relevent updated data"). The every-other-day Semrush/Analytics check, and any refresh the owner asks for, reads in one pass: Semrush (Position
+  Tracking + watch list, within ~10 lookups/day), Google Search Console (Performance, last 28 days: clicks, impressions, average position, top
+  pages/queries in positions 4-20; Pages report for indexing errors), Google Analytics (bot-filtered, see above), Ahrefs (above), the Google Business
+  Profile (above, read only) and Bing Webmaster Tools (https://www.bing.com/webmasters/home?siteUrl=https://l9hkungfu.com/ : clicks, impressions,
+  indexed pages, Site Scan / SEO issues). Add a row only where the source shows new data (see Lessons learned); Bing goes in the dashboard's "bing"
+  dataset (bing.csv: date, clicks, impressions, avg_position, indexed_pages, issues) and tools/semrush-log.md. If one tool shows a sign-in page or
+  fails, skip it, finish the rest and tell the owner which one. Not in this check: Naver (monthly scheduled task; the owner sends screenshots)
+  and IndexNow (a ping sent at each publish, it has no data to read).
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
   Thai h1 "ศิลปะรักแบบเต๋า (Fang Chung Shu)", Arabic h1 "فن الحب الطاوي (Fang Chung Shu)" (Semrush had no usable Thai/Arabic data).
