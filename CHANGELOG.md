@@ -674,3 +674,4 @@
 
 ## 2026-12-19 (owner: page list spreadsheet)
 - tools/build_page_list.py + tools/page-list.xlsx: every live page (from main's sitemap) with its link, by language and by country, English name alongside; a "Not live yet" tab for staging-only pages. CLAUDE.md: rebuild and send it whenever a page is added or removed.
+- Backlinks (owner, 2026-12-19): spreadsheet of all 774 Ahrefs backlinks (3 real: Meetup, littlenineheaven.com, 5amchulavistaca.com; 771 automated spam) in project files seo/l9h-backlinks-2026-12-19.xlsx. Free listings: Curlie (Santee > Recreation and Sports) submitted; Patch Santee business listing submitted on the free option, in Patch review (owner account, Meetup cover photo, website link, hours, no phone, address "Santee, CA"). Not usable: World Tai Chi Day directory (offline), Black Belt Mag directory (gone), USADojo free tier (no website link), Qigong Institute (no links), San Diego Reader (blocks the Claude browser).
