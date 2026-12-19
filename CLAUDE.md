@@ -191,7 +191,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   Reddit and sandiegocounty.gov left out): first chosen Dec 18 as taichimasterhenry.com, goldenrishi.com, taoistsanctuary.org, whitedragonmartialarts.com.
   Keep the same 4 unless the owner changes them; mention it to him if another school clearly overtakes one.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
-  Thai and Arabic: still waiting for the owner's decision (Semrush has almost no Thai/Arabic search data; see tools/keyword-research.md).
+  Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
+  Thai h1 "ศิลปะรักแบบเต๋า (Fang Chung Shu)", Arabic h1 "فن الحب الطاوي (Fang Chung Shu)" (Semrush had no usable Thai/Arabic data).
 - Google Business Profile readings (owner, 2026-12-18: put the profile's numbers on the dashboard and update them "every 2 days"): the
   every-other-day Semrush/Analytics scheduled check also reads the profile, READ ONLY (never edit it, reply to reviews, answer questions,
   add a phone number or claim the ad credit; suggest those to the owner). In the built-in browser (owner signed in to Google; if a sign-in page

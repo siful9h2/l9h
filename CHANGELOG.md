@@ -650,3 +650,6 @@
 ## 2026-12-18 (owner: indexing task once a day)
 - "L9H daily Google indexing" scheduled task changed from hourly (7:52 AM-10:52 PM) to once a day at 11:23 AM PT, to save Claude usage. Prompt wording (laptop check first) needs the owner's approval on his laptop; unchanged for now.
 - Owner follow-up: every 4 hours instead (9:23 AM, 1:23 PM, 5:23 PM, 9:23 PM PT), still one batch a day.
+
+## 2026-12-18 (Fri evening PT; owner in chat: "Yes" to the Thai/Arabic Taoist Lovemaking headings)
+- Thai Taoist Lovemaking h1: 'ศิลปะรักแบบเต๋า (Fang Chung Shu)' (was 'ศิลปะห้องในแบบเต๋า', a literal 'room art'); Arabic h1: 'فن الحب الطاوي (Fang Chung Shu)' (was 'فنون الحجرة الطاوية', 'chamber arts'). Both mean 'the Taoist art of love', like the French heading and the wording already on the travel pages and the Tantra post. Semrush had no usable Thai/Arabic data, so this is a natural-reading choice. th/ar pages rebuilt (Lang QA passed). On staging; live with the Thu Dec 24 publish.
