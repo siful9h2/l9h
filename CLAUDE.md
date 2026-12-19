@@ -207,6 +207,13 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   rerun it"): message him right away with the tool's name and "please sign in to it in the Claude app's browser", never enter passwords
   yourself, and re-read just that tool once he says he's signed in (if no reply comes, schedule one re-check of that tool about 1 hour later). Not in this check: Naver (monthly scheduled task; the owner sends screenshots)
   and IndexNow (a ping sent at each publish, it has no data to read).
+- AI answers check (owner, 2026-12-19: "yes"): every 2 weeks (first dashboard check on or after the 1st and the 15th), ask the same questions in
+  the built-in browser on Perplexity (perplexity.ai) and Bing Copilot (copilot.microsoft.com), and note whether Google's AI Overview shows for them
+  on google.com: "What is Shih Shui bone marrow washing?", "Who teaches Shih Shui in person?", "Who teaches Taoist lovemaking to couples?",
+  "What is Little Nine Heaven kung fu?", "Where can I learn tai chi in Santee / San Diego?", "Who teaches Hsing-I in San Diego?". Record for each
+  whether l9hkungfu.com or Ajay Kumra is named or linked (yes/no, which page, which competitors are named) in tools/ai-visibility-log.md and the
+  dashboard's "ai" dataset (ai.csv: date, tool, question, mentioned, linked_page, others_named). Never sign in or type anything but the question.
+  Main pages open with a plain one- or two-sentence answer to "What is X?" (started on system-shih-shui, Dec 19) so these tools can quote it.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
   Thai h1 "ศิลปะรักแบบเต๋า (Fang Chung Shu)", Arabic h1 "فن الحب الطاوي (Fang Chung Shu)" (Semrush had no usable Thai/Arabic data).

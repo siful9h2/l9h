@@ -667,3 +667,7 @@
 ## 2026-12-19 (owner: every dashboard update checks all tools)
 - CLAUDE.md: each dashboard update (every-other-day check and any manual refresh) now reads Semrush, Search Console, Google Analytics, Ahrefs, Google Business Profile and Bing Webmaster Tools; Bing gets its own dashboard dataset. Naver stays monthly (screenshots); IndexNow has no data.
 - Naver (owner, 2026-12-19): Collection Status showed only 6 pages fetched once (~Dec 7), 0 restricted; Site Diagnosis 0 issues. Owner requested collection of the 4 Korean pages (ko/marrow-washing-south-korea, ko/system-shih-shui, ko/system-taoist-lovemaking, ko/worldwide) and checked the sitemap. Naver is blocked in the Claude browser; check again via screenshots at the Jan 1 Naver check-in.
+
+## 2026-12-19 (owner: Shih Shui SEO and AI answers)
+- system-shih-shui: new opening paragraph "What is Shih Shui?" (direct answer for Google and AI tools; facts from CLAUDE.md only), translated into all 15 languages (12 + ko, cs, vi). Checked in es/ko/ar/zh with Playwright. QA passed.
+- CLAUDE.md: AI answers check every 2 weeks (Perplexity, Copilot, Google AI Overview), logged in tools/ai-visibility-log.md and the dashboard "ai" dataset.

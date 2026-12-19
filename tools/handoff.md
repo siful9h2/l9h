@@ -26,3 +26,5 @@ Rules: CLAUDE.md (binding). Readable copy for the owner: https://claude.ai/artif
 - Sat Dec 19: NO publish (cancelled by owner). Mon Dec 21: NO publish (owner, Dec 18). Thu Dec 24 publishes as normal. Netlify cycle resets Dec 25.
 - Mon Jan 4 publish: remove the holiday notice (data-temp="holiday-2026") on index, system-chen-tai-chi, system-chi-kung.
 - Blog: Dec 24 What Is Internal Kung Fu?, Dec 31 Tai Chi vs Qigong, Jan 7 Xing Yi vs Tai Chi (pictures chosen, in blog-calendar.json).
+
+- Thu Dec 24 publish: after it is live, IndexNow-ping and add to tools/indexing-queue.md https://l9hkungfu.com/system-shih-shui, /es/system-shih-shui, /fr/system-shih-shui (new "What is Shih Shui?" opening, update-log 219).
