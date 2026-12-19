@@ -20,3 +20,11 @@ Tag live since the extra publish on the evening of 2026-12-14. Visitors in the E
 - Rule: a country with 3+ users and 0 engaged sessions in the 7-day reading is treated as bot traffic and excluded with a report filter (Country does not exactly match / does not match regex). Not a GA settings change.
 - Dec 9-15 without bots (Singapore excluded): users 3, new users 3, sessions 3, engaged sessions 2, engagement rate 66.67%, average engagement 44 s; all Direct. Countries: United States 2, China 1. Top pages by views (15 views): / 3, /system-little-nine-heaven 2, /system-ba-kua 1, /system-hsing-i 1, /system-splashing-hands 1, /system-taoist-lovemaking 1, /system-taoist-meditation 1, /teacher-chiao 1, /teacher-chin 1, /teacher-hsu 1.
 - The dashboard's Dec 15 GA row and top lists now use these filtered figures. The Dec 14 row (3 users, incl. 1 Singapore user) is left as it was read.
+
+## Reading 2026-12-18 (Dec 11 - Dec 17, 2026; manual run, owner asked)
+- Raw (unfiltered): 52 users, 52 new; Singapore 40 users with 0 engaged sessions (bots), United States 6 (5 engaged, 1m 35s), China 5 (1 engaged), Colombia 1.
+- Excluded as bots: Singapore (40 users, 0 engaged sessions). China kept (1 engaged session, so the rule does not apply).
+- Filtered: users 12, new users 12, sessions 12, engaged sessions 6, engagement rate 50%, average engagement 47 s. Channels: Direct 9, Organic Search 2 (both engaged, 3m 01s average), Referral 1.
+- Countries: United States 6, China 5, Colombia 1.
+- Top pages by views (30 views): / 8 (7 users), /zh/ 3, /instructor 2, /system-chi-kung 2 (2m 37s), /system-little-nine-heaven 2, /system-splashing-hands 2, /el/blog-why-internal-arts-are-taught-in-person 1, /lineage 1, /system-ba-kua 1, /system-hsing-i 1.
+- Insight: first visits from Google search (2). Still very small numbers.

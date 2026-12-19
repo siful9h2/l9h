@@ -58,7 +58,7 @@ def build(t, p):
           "description": p['description'], "datePublished": "RELEASE_DATE", "dateModified": "RELEASE_DATE",
           "author": {"@type": "Person", "name": "James W. McNeil", "jobTitle": "Gate Keeper, Little Nine Heaven Wu Tao System",
                      "url": "https://l9hkungfu.com/teacher-mcneil"},
-          "publisher": {"@type": "MartialArtsSchool", "name": "Little Nine Heaven SoCal", "url": "https://l9hkungfu.com"},
+          "publisher": {"@type": ["EducationalOrganization", "LocalBusiness"], "name": "Little Nine Heaven SoCal", "url": "https://l9hkungfu.com"},
           "mainEntityOfPage": url,
           "isPartOf": {"@type": "Blog", "name": "Little Nine Heaven SoCal Blog", "url": "https://l9hkungfu.com/blog"},
           "isBasedOn": p['issue']}

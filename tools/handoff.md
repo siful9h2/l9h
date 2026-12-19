@@ -10,7 +10,7 @@ Rules: CLAUDE.md (binding). Readable copy for the owner: https://claude.ai/artif
 ## Scheduled tasks (account-level; they keep running whatever chat he uses)
 - L9H website & SEO agent: Mon/Thu/Sat 8:52 AM PT (publishes)
 - L9H daily Semrush SEO check: every other day (requires his computer)
-- L9H daily Google indexing: hourly 7:52 AM-10:52 PM PT, one batch a day (requires his computer)
+- L9H daily Google indexing: every 4 hours, 9:23 AM, 1:23, 5:23 and 9:23 PM PT (owner, Dec 18); one batch a day; stops at once if his laptop is off or the batch is done
 - L9H monthly Naver check-in: 1st of the month
 - L9H lead box A/B test results: one-off, Thu 2027-02-04 1:23 PM PT
 
@@ -23,6 +23,6 @@ Rules: CLAUDE.md (binding). Readable copy for the owner: https://claude.ai/artif
 6. Optional: social post about the holiday break (no class Dec 22, Dec 29).
 
 ## Dates
-- Sat Dec 19: NO publish (cancelled by owner). Mon Dec 21 and Thu Dec 24 publish as normal. Netlify cycle resets Dec 25.
+- Sat Dec 19: NO publish (cancelled by owner). Mon Dec 21: NO publish (owner, Dec 18). Thu Dec 24 publishes as normal. Netlify cycle resets Dec 25.
 - Mon Jan 4 publish: remove the holiday notice (data-temp="holiday-2026") on index, system-chen-tai-chi, system-chi-kung.
 - Blog: Dec 24 What Is Internal Kung Fu?, Dec 31 Tai Chi vs Qigong, Jan 7 Xing Yi vs Tai Chi (pictures chosen, in blog-calendar.json).

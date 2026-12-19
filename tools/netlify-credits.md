@@ -61,3 +61,5 @@ After the Dec 14 evening publish: ~75 left until Dec 24 (estimate). To make room
 | 2026-12-18 (Fri PT, owner moved Thu publish) | main@08485e1 | Pushed (What Makes a Kung Fu Master post, holiday class notice, Dec 15 SEO edits, French lovemaking heading, llms.txt); confirmed live 2026-12-18 (post and /blog show it) | 15 | ~60 |
 
 After the Dec 18 publish: ~60 left until Dec 24 (estimate). Sat Dec 19: no publish (owner). Remaining this cycle: Mon Dec 21 (only if staging has changes) and Thu Dec 24 (What Is Internal Kung Fu); ~30 left after both.
+
+Owner (Dec 18): Mon Dec 21 publish skipped. Remaining this cycle: Thu Dec 24 only; ~45 left after it (estimate).
