@@ -333,3 +333,4 @@ language, and wait. The owner approves by merging.
   (wait or skip instead).
 - 2026-12-18: Semrush Position Tracking showed kung fu / tai chi san diego going from #2 to "lost" between Dec 16 and 19, with no data in between.
   A sudden drop may be a tracking gap: confirm it on the next reading before changing anything on the site because of it.
+  (Dec 20 reading: tai chi san diego back at #3, tai chi chuan san diego #79, kung fu san diego still out. New local rankings swing for weeks; the homepage didn't change.)
