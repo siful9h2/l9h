@@ -660,3 +660,6 @@
 
 ## 2026-12-19 (owner: "okay add that")
 - Homepage H1: added a small line "Internal Kung Fu & Tai Chi in San Diego" inside the H1 under "Little Nine Heaven" (puts the main San Diego keyword in the H1; styled like the hero subtitle). Translations added for all 12 languages (reusing existing translations of the phrase). Checked desktop and phone. Language pages rebuild at the Thu Dec 24 publish.
+
+## 2026-12-19 (owner: Ahrefs on every Semrush check)
+- Dashboard: new "Ahrefs, a second opinion" section (Domain Rating 2, linking sites 774, Site Audit health 100, AI discoverability 82, organic keywords 0). CLAUDE.md: the every-other-day check reads Ahrefs too.

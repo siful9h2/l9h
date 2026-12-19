@@ -190,6 +190,12 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   The 4 competitors are the schools Semrush shows as most visible in Santee for the tracked keywords (directories like YouTube, Wikipedia, Yelp,
   Reddit and sandiegocounty.gov left out): first chosen Dec 18 as taichimasterhenry.com, goldenrishi.com, taoistsanctuary.org, whitedragonmartialarts.com.
   Keep the same 4 unless the owner changes them; mention it to him if another school clearly overtakes one.
+- Ahrefs on every Semrush check (owner, 2026-12-19: "check it everytime you check semrush"): the every-other-day check also reads the owner's
+  free Ahrefs Webmaster Tools in the built-in browser (signed in): https://app.ahrefs.com/dashboard (wait ~8 s, read body text). The project card
+  "L9hkungfu" gives Health Score, AI Discoverability Score, DR, Referring domains, Est. organic traffic, Organic keywords. Append one row to the
+  dashboard's "ahrefs" dataset (ahrefs.csv: date, domain_rating, referring_domains, health_score, ai_discoverability_score, organic_keywords,
+  est_organic_traffic) and note it in tools/semrush-log.md. If Ahrefs shows a sign-in page, skip it and tell the owner. If Site Audit's health
+  drops or shows new errors, open Site Audit and report the exact pages (Ahrefs re-crawls weekly on Fridays). Doesn't use Semrush lookups.
 - Taoist Lovemaking heading wording (owner, 2026-12-15): French h1 is "Le Tao de l'amour (Fang Chung Shu)", the most-searched French form (Semrush Dec 15).
   Thai and Arabic (owner, 2026-12-18: "Yes"): "the Taoist art of love", matching the French choice and the wording already on the travel pages:
   Thai h1 "ศิลปะรักแบบเต๋า (Fang Chung Shu)", Arabic h1 "فن الحب الطاوي (Fang Chung Shu)" (Semrush had no usable Thai/Arabic data).

@@ -39,3 +39,5 @@
 2026-12-18 (manual, owner asked; competitors): Authority Score / referring domains / backlinks / organic traffic / Santee visibility: l9hkungfu.com 8 / 316 / 425 / 349 / 0.12%; taichimasterhenry.com 11 / 1.6K / 1.8K / 1K / 32.17%; goldenrishi.com 9 / 2K / 2.3K / 272 / 25.22%; taoistsanctuary.org 23 / 688 / 2.9K / 1.1K / 14.83%; whitedragonmartialarts.com 22 / 4.5K / 12.5K / 1.8K / 14.60%. Also visible in Santee: taichihealthways.com 14.11%; tracked competitors sdtaichi.com 1.62%, sdbagua.com 0.32%.
 
 2026-12-19 (owner asked why ranks dropped): Position Tracking Santee, data Dec 20: tai chi san diego #3 (back; lost Dec 19), tai chi chuan san diego #79 (was #5 Dec 16), kung fu san diego not in top 100 (was #2 Dec 16), hsing i #57. Homepage text/title unchanged Dec 12-18 except the holiday notice line.
+
+2026-12-19 (Ahrefs, first dashboard reading): DR 2, referring domains 774 (-10), Site Audit health 100, AI Discoverability 82, est. organic traffic 0, organic keywords 0.
