@@ -666,3 +666,4 @@
 
 ## 2026-12-19 (owner: every dashboard update checks all tools)
 - CLAUDE.md: each dashboard update (every-other-day check and any manual refresh) now reads Semrush, Search Console, Google Analytics, Ahrefs, Google Business Profile and Bing Webmaster Tools; Bing gets its own dashboard dataset. Naver stays monthly (screenshots); IndexNow has no data.
+- Naver (owner, 2026-12-19): Collection Status showed only 6 pages fetched once (~Dec 7), 0 restricted; Site Diagnosis 0 issues. Owner requested collection of the 4 Korean pages (ko/marrow-washing-south-korea, ko/system-shih-shui, ko/system-taoist-lovemaking, ko/worldwide) and checked the sitemap. Naver is blocked in the Claude browser; check again via screenshots at the Jan 1 Naver check-in.
