@@ -679,3 +679,6 @@
 ### 2026-12-19 — Patch event posted (free)
 - Posted the Tuesday Chen Tai Chi & Qigong class (first date Jan 5, 2027, J St Harbor Park, Chula Vista) on the Santee Patch events calendar, using the free "home community only, no featured placement" option (the paid promotion, $63 for 8 communities, was declined). No picture yet. The website address shows as plain text, not a clickable link, so it is not a backlink.
   https://patch.com/california/santee/calendar/event/20270105/fd94fcfe-6cfe-4c44-a6e2-b8e2b22a35fc/chen-tai-chi-qigong-class-in-the-park-tuesdays-chula-vista
+
+### 2026-12-19 — Nextdoor business page: not created
+- The owner made a Nextdoor account (Google sign-in). Two "Create page" attempts failed with "Something went wrong", and Nextdoor then showed "Account indefinitely suspended ... for breaking community guidelines" on the brand-new account (likely an automatic flag on a new account filled in by the browser). No page exists. Only the owner can appeal, via Nextdoor's Contact us link; don't retry the signup.
