@@ -81,6 +81,7 @@ Free plan limits: about 10 keyword lookups a day; bulk analysis shows only the f
 | sesso taoista (Italy) | 0 | n/a | Dec 12; all 5 variations 0. Italians search 'shih shui' instead (3.6K/mo, site #4 with /it/). |
 | bone marrow washing | 20 | n/a | Dec 12; 120 global (AU, CA, DE, UK, US 20 each); 45 variations, 140 total (many are cooking searches). Shih Shui description now says 'bone marrow washing qigong'. |
 | xing yi quan | 720 | 11% (very easy) | Dec 12; informational; 4.0K global (ID 170, IN 170, BR 140, CA 140, DE 140). Hsing-I title/h1/alternateName already use it; Google ranks the blog's Hsing-I Part 1 for 'hsing i' instead of /system-hsing-i. |
+| shih shui (Germany) | 9,900 | 31% (possible) | Dec 21; 62.7K global (BR 27.1K, ES 12.1K, DE 9.9K, FR 4.4K, IT 4.4K, BE 2.4K). Only variation: 'shih shui jack russel'; Semrush's clusters are all Shih Tzu dog terms. Much of this volume is probably people misspelling the dog breed 'Shih Tzu', which would explain 0 clicks at position ~9-15 in Search Console. Treat the big 'shih shui' numbers with caution. |
 
 ## Daily watch list (owner, 2026-12-09)
 Checked by the daily run in Organic Rankings (filter the keyword list), rotating country databases over the week:

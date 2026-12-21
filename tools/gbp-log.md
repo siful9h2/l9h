@@ -23,3 +23,8 @@ Period Google showed: Jul 2026 - Dec 2026 (December not finished).
 - Reviews: 1, rating 5.0 (Laurie McIntyre, Local Guide, about a week before Dec 18). No reply yet.
 - Google's suggestions seen (not acted on): answer a new question on the profile, add posts, add services, holiday hours,
   a $500 ads credit (costs money), add a phone number (owner rule: no phone number).
+
+## 2026-12-21 (Monday run)
+- Interactions by month (Jul-Dec 2026): 0, 51, 50, 35, 39, 40 (Dec so far). December: 34 direction requests, 6 website clicks, 0 calls, 0 bookings.
+- People who viewed the profile: 285 (Search mobile 126, Maps mobile 97, Search desktop 90, Maps desktop 72). Searches that showed the profile: "<50"; terms "24hr fitness", "martial arts", "taichi" (each "< 15").
+- Reviews: still 1, rating 5.0 (Laurie McIntyre), not replied to. No new reviews.

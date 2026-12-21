@@ -370,3 +370,5 @@ language, and wait. The owner approves by merging.
   publish from a page already fetched in the run (homepage or /blog) showing a change that went out, and don't retry the refused URL.
 - 2026-12-19: Semrush free plan allows ONE Position Tracking location (Santee) and greys out changing it; a second target needs a paid plan.
   Don't promise location switching; the only way is deleting and rebuilding the tracker (loses its history).
+- 2026-12-21: a newly released post's meta description stayed English on all 12 language versions (tools/i18n_missing.py doesn't list it).
+  After a release, grep the language versions for the English description and translate it.

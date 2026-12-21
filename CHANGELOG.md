@@ -697,3 +697,9 @@
 - Blog: released 'What Is Internal Kung Fu?' dated 2026-12-21 (owner-approved text Dec 4; pictures sifu-ajay.jpg main, fig-mcneil-bagua.jpg in text, chosen Dec 14). Blog list, From the Blog boxes, sitemap and feed rebuilt by tools/blog.py. Post text, card and title translated into all 12 languages.
 - Language pages rebuilt (Lang QA passed: 810 pages). QA passed (54 pages, 10 posts).
 - Published: main@3451a9c pushed; confirmed live (homepage H1 shows the new "Internal Kung Fu & Tai Chi in San Diego" line). IndexNow pinged for the new post and /blog. Update-log rows 130, 213-214, 216-219, 221-223 set Live (2026-12-21). Credits ~45 left until Dec 25 (estimate). Indexing queue: 7 URLs added. Page list rebuilt (461 live pages).
+
+## 2026-12-21 (Mon, search-ranking run)
+- zh/ja homepage meta descriptions lengthened (Bing Webmaster Tools flagged /zh/ and /ja/ as "meta description too short"): Sifu Ajay Kumra, one-on-one or small-group lessons in Santee, the martial systems, Shih Shui in person worldwide, free first martial arts class. Facts from CLAUDE.md only.
+- 'What Is Internal Kung Fu?' (released today): its meta/og description was still English on every language version; translated into the 12 languages.
+- Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26 or later; no main push Thu Dec 24).
+- Readings: Semrush, Position Tracking, competitors (weekly), Search Console (28 days to Dec 19), Google Analytics (Dec 14-20, Singapore filtered as bots), Ahrefs, Google Business Profile, Bing. Details in tools/semrush-log.md, tools/analytics-log.md, tools/gbp-log.md.

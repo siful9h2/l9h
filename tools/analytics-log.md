@@ -28,3 +28,11 @@ Tag live since the extra publish on the evening of 2026-12-14. Visitors in the E
 - Countries: United States 6, China 5, Colombia 1.
 - Top pages by views (30 views): / 8 (7 users), /zh/ 3, /instructor 2, /system-chi-kung 2 (2m 37s), /system-little-nine-heaven 2, /system-splashing-hands 2, /el/blog-why-internal-arts-are-taught-in-person 1, /lineage 1, /system-ba-kua 1, /system-hsing-i 1.
 - Insight: first visits from Google search (2). Still very small numbers.
+
+## Reading 2026-12-21 (Dec 14 - Dec 20, 2026; Monday run)
+- Raw (unfiltered): 75 users, 75 new, 16 engaged sessions; Singapore 47 users with 0 engaged sessions (bots), United States 20, China 6, Canada 1, Colombia 1.
+- Excluded as bots: Singapore (47 users, 0 engaged sessions). China kept (2 engaged sessions), Colombia kept (only 1 user).
+- Filtered: users 28, new users 28, sessions 29, engaged sessions 16, engagement rate 55.17%, average engagement per session 54 s. Channels: Direct 18, Referral 7, Organic Search 4 (all 4 engaged, 2m 22s average), other 0.
+- Countries: United States 20 (61.9% engagement, 1m 17s), China 6, Canada 1, Colombia 1.
+- Top pages by views (62 views on 26 pages): / 21 (19 users), /instructor 4, /system-little-nine-heaven 4 (3 users), /system-splashing-hands 4, /zh/ 3, /blog-what-makes-a-kung-fu-master 2, /lineage 2, /system-chi-kung 2 (1 user, 2m 37s), /system-shih-shui 2, /system-taoist-lovemaking 2.
+- Insight: more than double the previous week's real visitors (28 vs 12), mostly US and Direct; Referral visits (7) are new. Search visits still few (4) but every one engaged. Europe reads low (consent mode).
