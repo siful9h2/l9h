@@ -366,5 +366,7 @@ language, and wait. The owner approves by merging.
 - 2026-12-18: Semrush Position Tracking showed kung fu / tai chi san diego going from #2 to "lost" between Dec 16 and 19, with no data in between.
   A sudden drop may be a tracking gap: confirm it on the next reading before changing anything on the site because of it.
   (Dec 20 reading: tai chi san diego back at #3, tai chi chuan san diego #79, kung fu san diego still out. New local rankings swing for weeks; the homepage didn't change.)
+- 2026-12-21: WebFetch may refuse a new post's URL right after a publish ("client_error"; the shell can't reach the site at all). Confirm the
+  publish from a page already fetched in the run (homepage or /blog) showing a change that went out, and don't retry the refused URL.
 - 2026-12-19: Semrush free plan allows ONE Position Tracking location (Santee) and greys out changing it; a second target needs a paid plan.
   Don't promise location switching; the only way is deleting and rebuilding the tracker (loses its history).

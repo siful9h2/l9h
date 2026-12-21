@@ -696,3 +696,4 @@
 - Thursday Dec 24's publish moved to today; no main push on Thu Dec 24 (CLAUDE.md publishing rules updated).
 - Blog: released 'What Is Internal Kung Fu?' dated 2026-12-21 (owner-approved text Dec 4; pictures sifu-ajay.jpg main, fig-mcneil-bagua.jpg in text, chosen Dec 14). Blog list, From the Blog boxes, sitemap and feed rebuilt by tools/blog.py. Post text, card and title translated into all 12 languages.
 - Language pages rebuilt (Lang QA passed: 810 pages). QA passed (54 pages, 10 posts).
+- Published: main@3451a9c pushed; confirmed live (homepage H1 shows the new "Internal Kung Fu & Tai Chi in San Diego" line). IndexNow pinged for the new post and /blog. Update-log rows 130, 213-214, 216-219, 221-223 set Live (2026-12-21). Credits ~45 left until Dec 25 (estimate). Indexing queue: 7 URLs added. Page list rebuilt (461 live pages).

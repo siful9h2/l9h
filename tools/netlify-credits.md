@@ -63,3 +63,6 @@ After the Dec 14 evening publish: ~75 left until Dec 24 (estimate). To make room
 After the Dec 18 publish: ~60 left until Dec 24 (estimate). Sat Dec 19: no publish (owner). Remaining this cycle: Mon Dec 21 (only if staging has changes) and Thu Dec 24 (What Is Internal Kung Fu); ~30 left after both.
 
 Owner (Dec 18): Mon Dec 21 publish skipped. Remaining this cycle: Thu Dec 24 only; ~45 left after it (estimate).
+| 2026-12-21 (Mon PT; owner: "Skip thursday and do it today instead") | main@3451a9c | Pushed (What Is Internal Kung Fu post, Shih Shui/Taoist Lovemaking/Chen/Chi-Kung opening answers, homepage H1 line, PR #26/#27, schema type fix, Thai/Arabic lovemaking headings); confirmed live 2026-12-21 (homepage H1 shows the new San Diego line) | 15 | ~45 |
+
+After the Dec 21 publish: ~45 left until the reset on Dec 25 (estimate, plus bandwidth). No publish Thu Dec 24 (owner moved it to today). New cycle of 300 starts Dec 25; next publish Sat Dec 26 if staging has changes.
