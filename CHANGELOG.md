@@ -691,3 +691,8 @@
 - Audit (English pages): titles <=60, descriptions 70-160, one h1, alt text on all images: no issues. blog.py check passed. Language pages rebuilt (Lang QA passed: 795 pages; also picks up the Dec 18-19 staging changes).
 - Blog: next release Thu Dec 24 'What Is Internal Kung Fu' (picture chosen Dec 14). Indexing check for posts 7+ days old not possible from this run (web search ignores site:, see Lessons; Search Console needs the owner's browser).
 - Waiting on staging for the Thu Dec 24 publish.
+
+## 2026-12-21 (Mon, owner in chat: "Skip thursday and do it today instead")
+- Thursday Dec 24's publish moved to today; no main push on Thu Dec 24 (CLAUDE.md publishing rules updated).
+- Blog: released 'What Is Internal Kung Fu?' dated 2026-12-21 (owner-approved text Dec 4; pictures sifu-ajay.jpg main, fig-mcneil-bagua.jpg in text, chosen Dec 14). Blog list, From the Blog boxes, sitemap and feed rebuilt by tools/blog.py. Post text, card and title translated into all 12 languages.
+- Language pages rebuilt (Lang QA passed: 810 pages). QA passed (54 pages, 10 posts).

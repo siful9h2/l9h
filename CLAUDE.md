@@ -113,6 +113,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
     Mon Dec 21 and Thu Dec 24 publishes happen as normal.
   - Owner request 2026-12-18 (Fri PT, "skip mondays publish"): NO publish on Mon 2026-12-21, to keep credits for the Thu Dec 24
     blog release (only log files differed from main). Do that run's staging work as usual (it goes live Thu Dec 24); do NOT push main on Dec 21.
+  - Owner request 2026-12-21 (Mon PT, in chat: "Skip thursday and do it today instead"): Thursday Dec 24's publish (incl. the
+    'What Is Internal Kung Fu' release) is done on MON 2026-12-21 instead. Do NOT push main on Thu Dec 24 (do that run's staging work as usual;
+    it goes live at the next publish, Sat Dec 26 or later, in the new credit cycle).
   - Never push to main on any other day, and never more than once a day, unless the owner explicitly asks.
   - If a publish doesn't go live within about 10 minutes, deploys are paused: tell the owner and
     don't push again.
