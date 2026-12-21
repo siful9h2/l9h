@@ -682,3 +682,12 @@
 
 ### 2026-12-19 — Nextdoor business page: not created
 - The owner made a Nextdoor account (Google sign-in). Two "Create page" attempts failed with "Something went wrong", and Nextdoor then showed "Account indefinitely suspended ... for breaking community guidelines" on the brand-new account (likely an automatic flag on a new account filled in by the browser). No page exists. Only the owner can appeal, via Nextdoor's Contact us link; don't retry the signup.
+
+## 2026-12-21 (Mon run; no publish: owner skipped Mon Dec 21 to keep credits for Thu Dec 24)
+- Answer-first openers (same approach as the Shih Shui opener of Dec 19, so Google and AI tools can quote a plain answer; facts from CLAUDE.md only):
+  - system-taoist-lovemaking: "What is Taoist lovemaking?" (couples practice, fang chung shu, private lessons for partners in Santee, travels to any country). 15 languages.
+  - system-chen-tai-chi: "What is Chen style tai chi?" (internal art practiced slow and fast, emphasizing softness, continuity and silk-reeling spiral; Santee private lessons with free first martial arts class; Tuesday morning group class in Chula Vista). 12 languages.
+  - system-chi-kung: "What is qigong?" (no free-class wording, owner rule). 12 languages.
+- Audit (English pages): titles <=60, descriptions 70-160, one h1, alt text on all images: no issues. blog.py check passed. Language pages rebuilt (Lang QA passed: 795 pages; also picks up the Dec 18-19 staging changes).
+- Blog: next release Thu Dec 24 'What Is Internal Kung Fu' (picture chosen Dec 14). Indexing check for posts 7+ days old not possible from this run (web search ignores site:, see Lessons; Search Console needs the owner's browser).
+- Waiting on staging for the Thu Dec 24 publish.
