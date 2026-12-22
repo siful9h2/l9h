@@ -703,3 +703,8 @@
 - 'What Is Internal Kung Fu?' (released today): its meta/og description was still English on every language version; translated into the 12 languages.
 - Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26 or later; no main push Thu Dec 24).
 - Readings: Semrush, Position Tracking, competitors (weekly), Search Console (28 days to Dec 19), Google Analytics (Dec 14-20, Singapore filtered as bots), Ahrefs, Google Business Profile, Bing. Details in tools/semrush-log.md, tools/analytics-log.md, tools/gbp-log.md.
+
+## 2026-12-22 (Tue, owner in chat: reinstate the Dec 24 publish if it leaves enough credits)
+- Checked Netlify's Usage & billing page: 17.4 credits left, not the ~45 estimated. A publish (15) would leave about 2.4, under the ~30 floor, so the Dec 24 publish stays off.
+  Update-log rows 224 and 225 go live at the next publish, Sat Dec 26. No website changes; main not touched.
+- tools/netlify-credits.md, CLAUDE.md (publishing note, lesson) and tools/handoff.md corrected. Google review marked as replied, per the owner (tools/gbp-log.md).

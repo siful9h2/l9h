@@ -116,6 +116,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   - Owner request 2026-12-21 (Mon PT, in chat: "Skip thursday and do it today instead"): Thursday Dec 24's publish (incl. the
     'What Is Internal Kung Fu' release) is done on MON 2026-12-21 instead. Do NOT push main on Thu Dec 24 (do that run's staging work as usual;
     it goes live at the next publish, Sat Dec 26 or later, in the new credit cycle).
+    Owner asked 2026-12-22 to bring the Dec 24 publish back only if enough credits remain. They don't: Netlify's own page showed 17.4 left
+    (not the ~45 estimated), so a publish would leave about 2. Dec 24 stays OFF.
   - Never push to main on any other day, and never more than once a day, unless the owner explicitly asks.
   - If a publish doesn't go live within about 10 minutes, deploys are paused: tell the owner and
     don't push again.
@@ -372,3 +374,6 @@ language, and wait. The owner approves by merging.
   Don't promise location switching; the only way is deleting and rebuilding the tracker (loses its history).
 - 2026-12-21: a newly released post's meta description stayed English on all 12 language versions (tools/i18n_missing.py doesn't list it).
   After a release, grep the language versions for the English description and translate it.
+- 2026-12-22: the credits estimate was far too high (~45 vs 17.4 real: bandwidth and web requests used 12.6, and Netlify counted 18 deploys,
+  one more than logged). Before relying on the estimate, read the real balance (read only) in the built-in browser when it's reachable:
+  https://app.netlify.com/teams/siful9h2/billing/general

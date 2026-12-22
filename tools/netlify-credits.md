@@ -66,3 +66,8 @@ Owner (Dec 18): Mon Dec 21 publish skipped. Remaining this cycle: Thu Dec 24 onl
 | 2026-12-21 (Mon PT; owner: "Skip thursday and do it today instead") | main@3451a9c | Pushed (What Is Internal Kung Fu post, Shih Shui/Taoist Lovemaking/Chen/Chi-Kung opening answers, homepage H1 line, PR #26/#27, schema type fix, Thai/Arabic lovemaking headings); confirmed live 2026-12-21 (homepage H1 shows the new San Diego line) | 15 | ~45 |
 
 After the Dec 21 publish: ~45 left until the reset on Dec 25 (estimate, plus bandwidth). No publish Thu Dec 24 (owner moved it to today). New cycle of 300 starts Dec 25; next publish Sat Dec 26 if staging has changes.
+
+REAL FIGURE, read from Netlify's Usage & billing page on 2026-12-22 (PT): 17.4 of 300 left until the cycle ends Dec 24. Used 282.6: 18 production deploys (270),
+web requests 6.4, bandwidth 6.2. This replaces the ~45 estimate above (which left out requests and bandwidth, and counts 17 deploys this cycle; Netlify counts 18).
+Owner asked on Dec 22 to bring back the Thu Dec 24 publish if enough credits remain: they don't (a publish would leave about 2.4), so still NO publish Dec 24.
+Next publish Sat Dec 26, in the new cycle of 300. Allow about 13 credits a cycle for requests and bandwidth.

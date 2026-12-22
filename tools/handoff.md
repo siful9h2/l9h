@@ -23,7 +23,7 @@ Rules: CLAUDE.md (binding). Readable copy for the owner: https://claude.ai/artif
 6. Optional: social post about the holiday break (no class Dec 22, Dec 29).
 
 ## Dates
-- Sat Dec 19: NO publish (cancelled by owner). Mon Dec 21: NO publish (owner, Dec 18). Thu Dec 24 publishes as normal. Netlify cycle resets Dec 25.
+- Sat Dec 19: NO publish (cancelled by owner). Mon Dec 21: NO publish (owner, Dec 18). Thu Dec 24: NO publish (its release was done Mon Dec 21; rechecked Dec 22, only 17.4 credits left). Next publish Sat Dec 26. Netlify cycle resets Dec 25.
 - Mon Jan 4 publish: remove the holiday notice (data-temp="holiday-2026") on index, system-chen-tai-chi, system-chi-kung.
 - Blog: Dec 24 What Is Internal Kung Fu?, Dec 31 Tai Chi vs Qigong, Jan 7 Xing Yi vs Tai Chi (pictures chosen, in blog-calendar.json).
 

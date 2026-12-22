@@ -28,3 +28,6 @@ Period Google showed: Jul 2026 - Dec 2026 (December not finished).
 - Interactions by month (Jul-Dec 2026): 0, 51, 50, 35, 39, 40 (Dec so far). December: 34 direction requests, 6 website clicks, 0 calls, 0 bookings.
 - People who viewed the profile: 285 (Search mobile 126, Maps mobile 97, Search desktop 90, Maps desktop 72). Searches that showed the profile: "<50"; terms "24hr fitness", "martial arts", "taichi" (each "< 15").
 - Reviews: still 1, rating 5.0 (Laurie McIntyre), not replied to. No new reviews.
+
+## 2026-12-22 (owner's note, not a reading)
+- The owner says they have replied to the Google review (Laurie McIntyre, 5.0). Not checked on the profile; confirm at the next reading.
