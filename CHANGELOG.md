@@ -708,3 +708,9 @@
 - Checked Netlify's Usage & billing page: 17.4 credits left, not the ~45 estimated. A publish (15) would leave about 2.4, under the ~30 floor, so the Dec 24 publish stays off.
   Update-log rows 224 and 225 go live at the next publish, Sat Dec 26. No website changes; main not touched.
 - tools/netlify-credits.md, CLAUDE.md (publishing note, lesson) and tools/handoff.md corrected. Google review marked as replied, per the owner (tools/gbp-log.md).
+
+## 2026-12-23 (Wed, search-ranking run)
+- system-little-nine-heaven: h1 'Little Nine Heaven' -> 'Little Nine Heaven Kung Fu' (Search Console: 'little nine heaven kung fu' #14.4, 'little nine heaven' #13.9); translated into the 12 languages.
+- French Shih Shui title: 'Shih Shui : lavage de la moelle osseuse | Cours privés' (/fr/system-shih-shui at #9.2 for 'shih shui', 15 impressions, 0 clicks).
+- Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26 or later).
+- Readings: Semrush (Projects, Position Tracking, US rankings, owner's 8 San Diego style lookups), Search Console (28 days to Dec 21), Google Analytics (Dec 16-22, Singapore filtered as bots), Ahrefs, Bing (no new data), Google Business Profile. Details in tools/semrush-log.md, tools/analytics-log.md, tools/gbp-log.md, tools/keyword-research.md.

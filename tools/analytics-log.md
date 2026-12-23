@@ -36,3 +36,11 @@ Tag live since the extra publish on the evening of 2026-12-14. Visitors in the E
 - Countries: United States 20 (61.9% engagement, 1m 17s), China 6, Canada 1, Colombia 1.
 - Top pages by views (62 views on 26 pages): / 21 (19 users), /instructor 4, /system-little-nine-heaven 4 (3 users), /system-splashing-hands 4, /zh/ 3, /blog-what-makes-a-kung-fu-master 2, /lineage 2, /system-chi-kung 2 (1 user, 2m 37s), /system-shih-shui 2, /system-taoist-lovemaking 2.
 - Insight: more than double the previous week's real visitors (28 vs 12), mostly US and Direct; Referral visits (7) are new. Search visits still few (4) but every one engaged. Europe reads low (consent mode).
+
+## Reading 2026-12-23 (Dec 16 - Dec 22, 2026; Wednesday run)
+- Raw (unfiltered): 70 users, 70 new, 16 engaged sessions; Singapore 41 users with 0 engaged sessions (bots), United States 22, China 5, Canada 1, Colombia 1.
+- Excluded as bots: Singapore (41 users, 0 engaged sessions). China kept (1 engaged session); Colombia kept (only 1 user).
+- Filtered: users 29, new users 29, sessions 32, engaged sessions 16, engagement rate 50%, average engagement per session 47 s. Channels: Direct 18, Organic Search 7 (5 engaged, 1m 32s average), Referral 7 (5 engaged, 1m 21s), other 0.
+- Countries (users; sessions per country not shown): United States 22 (56% engagement, 1m 07s), China 5, Canada 1, Colombia 1.
+- Top pages by views (57 views): / 22 (19 users), /system-splashing-hands 6 (4), /instructor 5 (5), /blog-what-makes-a-kung-fu-master 2, /lineage 2, /system-chi-kung 2 (1 user, 2m 37s), /system-little-nine-heaven 2, /system-shih-shui 2, /zh/ 2, /blog 1.
+- Insight: about the same number of real visitors as last week (29 vs 28), but search visits rose from 4 to 7. Still almost all US; Europe reads low (consent mode).
