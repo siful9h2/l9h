@@ -281,6 +281,9 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   applied softly (yielding) or directly. NEVER contrast them as opposites (e.g. "tai chi is soft/slow, Xing Yi is fast/direct").
   The difference is which expression each system EMPHASIZES (tai chi: softness, continuity, spiral; Hsing-I: direct, linear
   expression; Ba Kua: turning and changing).
+- Tzu Men Chuan is a Shaolin system (owner, 2026-12-23: "Tzu men is a Shaolin system"), so the school DOES teach Shaolin kung fu; never say it doesn't.
+  /system-tzu-men-chuan is the page for "shaolin kung fu san diego" / "shaolin san diego". Where else the word may be added (owner, 2026-12-23):
+  see the keyword map in tools/keyword-research.md. Ask the owner for any Shaolin history or lineage detail not already on the site.
 - Little Nine Heaven is NOT the parent of the other arts: Hsing-I, Ba Kua, Chen Tai-Chi, Splashing Hands etc. are separate
   systems taught in addition to L9H (owner correction 2026-11-01). Don't describe L9H as their root or trunk.
 - Lineage rulings (owner, 2026-11-01), use these when newsletters disagree: Master Hsu died October 1983;

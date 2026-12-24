@@ -721,3 +721,4 @@
 - system-tzu-men-chuan: title 'Tzu Men Chuan: Shaolin Kung Fu in San Diego | Santee, CA', description, h1 'Tzu Men Chuan: Soft Shaolin Kung Fu', h2 'Shaolin Kung Fu in San Diego (Santee): Tzu Men Chuan' (primary page for shaolin kung fu san diego; the page already called it a soft Shaolin system).
 - 'Shaolin' added to titles/descriptions of system-splashing-hands, teacher-chin and teacher-lefiti (owner confirmed). Lineage pages: only SEO tags changed. No Ralph Shun page exists.
 - All new text translated into the 12 languages; language pages rebuilt (Lang QA 810 pages); blog.py check passed. Keyword -> page map added to tools/keyword-research.md; URLs listed in tools/indexing-queue.md for after the next publish.
+- CLAUDE.md school facts: Tzu Men Chuan is a Shaolin system (owner in chat, Dec 23 evening). No page changes: the wording was already on staging from the entry above.
