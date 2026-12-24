@@ -722,3 +722,10 @@
 - 'Shaolin' added to titles/descriptions of system-splashing-hands, teacher-chin and teacher-lefiti (owner confirmed). Lineage pages: only SEO tags changed. No Ralph Shun page exists.
 - All new text translated into the 12 languages; language pages rebuilt (Lang QA 810 pages); blog.py check passed. Keyword -> page map added to tools/keyword-research.md; URLs listed in tools/indexing-queue.md for after the next publish.
 - CLAUDE.md school facts: Tzu Men Chuan is a Shaolin system (owner in chat, Dec 23 evening). No page changes: the wording was already on staging from the entry above.
+
+## 2026-12-24 (Thu run; no publish: owner moved Thursday's publish to Mon Dec 21, and Netlify showed 17.4 credits left)
+- system-ba-kua: reworded "Where Hsing-I commits straight forward and Tai-Chi absorbs and returns" (contrasted the arts as opposites, against the owner's 2026-12-04 rule) to "Like every internal art, it can be practiced slow or fast and applied softly or directly; what Ba Kua emphasizes is simply not being where the attack lands." 12 languages.
+- system-taoist-meditation: new opening answer "What is Taoist meditation?" (no free-class wording). 12 languages.
+- system-splashing-hands: new opening answer "What is Splashing Hands?" (Shaolin kung fu system; free first martial arts class). 12 languages.
+- Audit of English pages: titles, descriptions, h1s and alt text all fine. No blog posts due (next: Tai Chi vs Qigong). PR #28 (owner's corrections, Dec 24) still open; nothing here touches its pages.
+- Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26, new credit cycle).
