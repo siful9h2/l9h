@@ -726,6 +726,6 @@
 ## 2026-12-24 (Thu, owner's corrections in chat; proposal, not live)
 - Homepage 'The Lineage': Pan, Hsu, Lefiti and Chin relabeled Grandmaster (Chiao already was); new box Grandmaster Ralph Shun, Iron Hand (links to system-iron-hand, there is no page for him); new top box Master James McNeil. Grid is now at most 3 boxes wide so no box is empty.
 - Homepage first FAQ: Little Nine Heaven added to the internal arts (text and FAQ schema).
-- Class hours: Monday to Friday 4 to 8 PM (was 4 to 6) in the FAQ, contact section, school schema, llms.txt and CLAUDE.md. Sunday 10 AM-2 PM kept (owner confirmed). Google Business Profile weekday hours also changed to 4-8 PM (owner OK in chat); submitted Dec 23 11:40 PM PT, in Google's review. Bing syncs from Google.
+- Class hours: Monday to Friday 4 to 8 PM (was 4 to 6) in the FAQ, contact section, school schema, llms.txt and CLAUDE.md. Sunday 10 AM-2 PM kept (owner confirmed). Google Business Profile weekday hours also changed to 4-8 PM (owner OK in chat); accepted by Google and confirmed Dec 23, 11:55 PM PT. Bing syncs from Google.
 - system-little-nine-heaven: first paragraph says it is only taught to students with proficiency in other internal arts; the beginner FAQ answer changed to match.
 - Translated into every language that had the text; language pages rebuilt. tools/build_lang_pages.py now blocks web fonts while rendering, so the font tag isn't saved in its loaded state.
