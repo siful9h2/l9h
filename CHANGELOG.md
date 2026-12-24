@@ -722,3 +722,10 @@
 - 'Shaolin' added to titles/descriptions of system-splashing-hands, teacher-chin and teacher-lefiti (owner confirmed). Lineage pages: only SEO tags changed. No Ralph Shun page exists.
 - All new text translated into the 12 languages; language pages rebuilt (Lang QA 810 pages); blog.py check passed. Keyword -> page map added to tools/keyword-research.md; URLs listed in tools/indexing-queue.md for after the next publish.
 - CLAUDE.md school facts: Tzu Men Chuan is a Shaolin system (owner in chat, Dec 23 evening). No page changes: the wording was already on staging from the entry above.
+
+## 2026-12-24 (Thu, owner's corrections in chat; proposal, not live)
+- Homepage 'The Lineage': Pan, Hsu, Lefiti and Chin relabeled Grandmaster (Chiao already was); new box Grandmaster Ralph Shun, Iron Hand (links to system-iron-hand, there is no page for him); new top box Master James McNeil. Grid is now at most 3 boxes wide so no box is empty.
+- Homepage first FAQ: Little Nine Heaven added to the internal arts (text and FAQ schema).
+- Class hours: Monday to Friday 4 to 8 PM (was 4 to 6) in the FAQ, contact section, school schema, llms.txt and CLAUDE.md. Sunday 10 AM-2 PM kept. Google Business Profile and Bing not changed.
+- system-little-nine-heaven: first paragraph says it is only taught to students with proficiency in other internal arts; the beginner FAQ answer changed to match.
+- Translated into every language that had the text; language pages rebuilt. tools/build_lang_pages.py now blocks web fonts while rendering, so the font tag isn't saved in its loaded state.
