@@ -714,3 +714,10 @@
 - French Shih Shui title: 'Shih Shui : lavage de la moelle osseuse | Cours privés' (/fr/system-shih-shui at #9.2 for 'shih shui', 15 impressions, 0 clicks).
 - Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26 or later).
 - Readings: Semrush (Projects, Position Tracking, US rankings, owner's 8 San Diego style lookups), Search Console (28 days to Dec 21), Google Analytics (Dec 16-22, Singapore filtered as bots), Ahrefs, Bing (no new data), Google Business Profile. Details in tools/semrush-log.md, tools/analytics-log.md, tools/gbp-log.md, tools/keyword-research.md.
+
+## 2026-12-23 (Wed, owner in chat: "Try to rank for those" San Diego style searches; Shaolin only on Splashing Hands, Tzu Men Chuan, Ralph Shun, Lefiti and Chin pages)
+- system-ba-kua: title 'Ba Kua / Bagua (Baguazhang) Classes in San Diego | Santee', description, h1 'Ba Kua Chang (Baguazhang, Pa Kua Chang)', h2 'Bagua (Baguazhang) Classes in San Diego (Santee)', new opening answer 'What is Ba Kua?'.
+- system-hsing-i: h2 'Hsing-I (Xing Yi) Classes in San Diego (Santee)', new opening answer 'What is Hsing-I?'.
+- system-tzu-men-chuan: title 'Tzu Men Chuan: Shaolin Kung Fu in San Diego | Santee, CA', description, h1 'Tzu Men Chuan: Soft Shaolin Kung Fu', h2 'Shaolin Kung Fu in San Diego (Santee): Tzu Men Chuan' (primary page for shaolin kung fu san diego; the page already called it a soft Shaolin system).
+- 'Shaolin' added to titles/descriptions of system-splashing-hands, teacher-chin and teacher-lefiti (owner confirmed). Lineage pages: only SEO tags changed. No Ralph Shun page exists.
+- All new text translated into the 12 languages; language pages rebuilt (Lang QA 810 pages); blog.py check passed. Keyword -> page map added to tools/keyword-research.md; URLs listed in tools/indexing-queue.md for after the next publish.

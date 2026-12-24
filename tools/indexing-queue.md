@@ -174,3 +174,11 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 - Skip /shop: it is noindex until real products are listed.
 <!-- quota hit 2026-12-14 -->
 <!-- quota hit 2026-12-16 -->
+
+## After the next publish (Sat Dec 26 or later): move into "To request" once live
+- [ ] 2026-12-23 https://l9hkungfu.com/system-ba-kua (Bagua San Diego title/headings, new opening answer)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-hsing-i (new opening answer)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-tzu-men-chuan (Shaolin kung fu title/headings)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-splashing-hands (Shaolin in title/description)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-little-nine-heaven (h1 'Little Nine Heaven Kung Fu')
+

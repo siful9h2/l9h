@@ -106,3 +106,12 @@ Dec 9 check (US, UK, DE, BR databases): none of the four watch-list terms ranks 
   then if lookups remain: 5. hsing i san diego  6. ba kua san diego  7. baguazhang san diego  8. shaolin kung fu san diego
   This is a lookup only: no site changes because of it. (Already known: tai chi / kung fu / qigong + San Diego, in the tables above.)
   - Checked 2026-12-23 (US): 1. bagua san diego 20/mo, KD n/a (global 30: US 20, UK 10); variations: energy bagua san diego 0. 2. xing yi san diego 0 (xing yi quan san diego 0). 3. shaolin san diego 20, KD n/a; 22 variations, 100 total, incl. shaolin kempo arts san diego 20, shaolin kempo san diego 20, shaolin kung fu san diego 20, shaolin temple san diego 20. 4. internal kung fu san diego: no data (Semrush asked to spend an extra update; not spent). 5. hsing i san diego 0 (san diego hsing i 0). 6. ba kua san diego: no data (extra update; not spent). 7. baguazhang san diego 20, KD n/a (gao style baguazhang san diego 0). 8. shaolin kung fu san diego 20 (from the shaolin variations list). All done; none left.
+
+## Primary keyword -> page map (San Diego style searches, owner 2026-12-23: "Try to rank for those")
+| Search | Page that targets it | Notes |
+|---|---|---|
+| bagua san diego / baguazhang san diego / ba kua san diego | /system-ba-kua | title, h1, h2, opening answer (Dec 23) |
+| xing yi san diego / hsing i san diego | /system-hsing-i | h2, opening answer (Dec 23); 0/mo in Semrush |
+| shaolin kung fu san diego / shaolin san diego | /system-tzu-men-chuan | title, h1, h2, description (Dec 23). Owner: Shaolin ONLY on Splashing Hands, Tzu Men Chuan, Ralph Shun, Lefiti and Chin pages; Splashing Hands, teacher-chin and teacher-lefiti carry 'Shaolin' in title/description as support, not as competitors. No Ralph Shun page yet. Not on Iron Hand or the homepage. |
+| internal kung fu san diego | / (homepage) | title and h1 already say it (Dec 21); the blog post 'What Is Internal Kung Fu?' answers the question, not the local search |
+
