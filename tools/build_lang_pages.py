@@ -105,6 +105,8 @@ def render(langs):
                 r.fulfill(status=200, content_type='text/html; charset=utf-8', body=s)
             else: r.continue_()
         ctx.route(re.compile(r'.*\.html(\?.*)?$'), route)
+        # Block web fonts: if they load, the font <link rel=preload> flips to rel=stylesheet and gets saved into every page.
+        ctx.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.abort())
         pg = ctx.new_page()
         for f in pages():
             for L in langs:
