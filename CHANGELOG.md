@@ -729,3 +729,10 @@
 - Class hours: Monday to Friday 4 to 8 PM (was 4 to 6) in the FAQ, contact section, school schema, llms.txt and CLAUDE.md. Sunday 10 AM-2 PM kept (owner confirmed). Google Business Profile weekday hours also changed to 4-8 PM (owner OK in chat); accepted by Google and confirmed Dec 23, 11:55 PM PT. Bing syncs from Google.
 - system-little-nine-heaven: first paragraph says it is only taught to students with proficiency in other internal arts; the beginner FAQ answer changed to match.
 - Translated into every language that had the text; language pages rebuilt. tools/build_lang_pages.py now blocks web fonts while rendering, so the font tag isn't saved in its loaded state.
+
+## 2026-12-24 (Thu run; no publish: owner moved Thursday's publish to Mon Dec 21, and Netlify showed 17.4 credits left)
+- system-ba-kua: reworded "Where Hsing-I commits straight forward and Tai-Chi absorbs and returns" (contrasted the arts as opposites, against the owner's 2026-12-04 rule) to "Like every internal art, it can be practiced slow or fast and applied softly or directly; what Ba Kua emphasizes is simply not being where the attack lands." 12 languages.
+- system-taoist-meditation: new opening answer "What is Taoist meditation?" (no free-class wording). 12 languages.
+- system-splashing-hands: new opening answer "What is Splashing Hands?" (Shaolin kung fu system; free first martial arts class). 12 languages.
+- Audit of English pages: titles, descriptions, h1s and alt text all fine. No blog posts due (next: Tai Chi vs Qigong). PR #28 (owner's corrections, Dec 24) still open; nothing here touches its pages.
+- Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26, new credit cycle).
