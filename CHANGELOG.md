@@ -736,3 +736,6 @@
 - system-splashing-hands: new opening answer "What is Splashing Hands?" (Shaolin kung fu system; free first martial arts class). 12 languages.
 - Audit of English pages: titles, descriptions, h1s and alt text all fine. No blog posts due (next: Tai Chi vs Qigong). PR #28 (owner's corrections, Dec 24) still open; nothing here touches its pages.
 - Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed. Waiting on staging for the next publish (Sat Dec 26, new credit cycle).
+
+## 2026-12-24 (Thu evening, owner in chat)
+- system-little-nine-heaven: the pull quote "The aim is stated plainly in the old material..." (in the site since the first upload, no source on record) replaced with the owner-approved "Students of Little Nine Heaven seek to enter the Tao by way of skill." Likely origin of the idea: https://littlenineheavenuk.com/little-nine-heaven-wu-tao. 12 languages; language pages rebuilt. Waiting for the Sat Dec 26 publish.
