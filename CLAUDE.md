@@ -377,6 +377,7 @@ language, and wait. The owner approves by merging.
   publish from a page already fetched in the run (homepage or /blog) showing a change that went out, and don't retry the refused URL.
 - 2026-12-19: Semrush free plan allows ONE Position Tracking location (Santee) and greys out changing it; a second target needs a paid plan.
   Don't promise location switching; the only way is deleting and rebuilding the tracker (loses its history).
+- 2026-12-24: the indexing task requested 5 pages from the "After the next publish" section of tools/indexing-queue.md before their changes were live. Only submit unticked items under "To request".
 - 2026-12-21: a newly released post's meta description stayed English on all 12 language versions (tools/i18n_missing.py doesn't list it).
   After a release, grep the language versions for the English description and translate it.
 - 2026-12-22: the credits estimate was far too high (~45 vs 17.4 real: bandwidth and web requests used 12.6, and Netlify counted 18 deploys,
