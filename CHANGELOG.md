@@ -739,3 +739,9 @@
 
 ## 2026-12-24 (Thu evening, owner in chat)
 - system-little-nine-heaven: the pull quote "The aim is stated plainly in the old material..." (in the site since the first upload, no source on record) replaced with the owner-approved "Students of Little Nine Heaven seek to enter the Tao by way of skill." Likely origin of the idea: https://littlenineheavenuk.com/little-nine-heaven-wu-tao. 12 languages; language pages rebuilt. Waiting for the Sat Dec 26 publish.
+
+## 2026-12-26 (Sat run; publish day, new credit cycle)
+- system-shih-shui: new sentence "Marrow washing is also translated as bone marrow cleansing, so Shih Shui is sometimes found under the name bone marrow cleansing qigong." and alternateName "Bone marrow cleansing qigong" (web search: other qigong sites use "bone marrow cleansing"). 15 languages.
+- Homepage FAQ: "Where are classes held?" -> "Where are the martial arts classes held?"; answer now says martial arts classes in Santee are private, by appointment and held outdoors (owner-confirmed facts). Targets the priority search 'martial arts santee'. Text and FAQ schema; 12 languages.
+- Audit of English pages: titles, descriptions, h1s, alt text, sitemap and translations all fine (shop.html is a noindex placeholder). No open proposal PRs. No blog post due (next: Tai Chi vs Qigong, Thu Dec 31).
+- Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed.
