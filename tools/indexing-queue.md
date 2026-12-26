@@ -176,6 +176,9 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 <!-- quota hit 2026-12-16 -->
 
 ## After the next publish (Sat Dec 26 or later): move into "To request" once live
+Pushed to main 2026-12-26 09:09 PT; not yet confirmed live from the agent run. Move these once the live pages show the changes.
+- [ ] 2026-12-26 https://l9hkungfu.com/ (homepage: lineage boxes, class hours, FAQ 'martial arts classes in Santee')
+- [ ] 2026-12-26 https://l9hkungfu.com/system-shih-shui (bone marrow cleansing sentence)
 - [ ] 2026-12-23 https://l9hkungfu.com/system-ba-kua (Bagua San Diego title/headings, new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
 - [ ] 2026-12-23 https://l9hkungfu.com/system-hsing-i (new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
 - [ ] 2026-12-23 https://l9hkungfu.com/system-tzu-men-chuan (Shaolin kung fu title/headings) (requested early on 2026-12-24 before the change was live; request again once live)

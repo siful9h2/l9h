@@ -375,6 +375,8 @@ language, and wait. The owner approves by merging.
   (Dec 20 reading: tai chi san diego back at #3, tai chi chuan san diego #79, kung fu san diego still out. New local rankings swing for weeks; the homepage didn't change.)
 - 2026-12-21: WebFetch may refuse a new post's URL right after a publish ("client_error"; the shell can't reach the site at all). Confirm the
   publish from a page already fetched in the run (homepage or /blog) showing a change that went out, and don't retry the refused URL.
+- 2026-12-26: in a scheduled run nobody answers WebFetch permission prompts, so the live site and IndexNow links can't be opened at all.
+  Push the publish anyway (QA passed), log the live check and IndexNow pings as pending, and ask the owner to confirm in Netlify's Deploys tab.
 - 2026-12-19: Semrush free plan allows ONE Position Tracking location (Santee) and greys out changing it; a second target needs a paid plan.
   Don't promise location switching; the only way is deleting and rebuilding the tracker (loses its history).
 - 2026-12-24: the indexing task requested 5 pages from the "After the next publish" section of tools/indexing-queue.md before their changes were live. Only submit unticked items under "To request".
