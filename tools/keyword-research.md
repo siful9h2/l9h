@@ -113,5 +113,7 @@ Dec 9 check (US, UK, DE, BR databases): none of the four watch-list terms ranks 
 | bagua san diego / baguazhang san diego / ba kua san diego | /system-ba-kua | title, h1, h2, opening answer (Dec 23) |
 | xing yi san diego / hsing i san diego | /system-hsing-i | h2, opening answer (Dec 23); 0/mo in Semrush |
 | shaolin kung fu san diego / shaolin san diego | /system-tzu-men-chuan | title, h1, h2, description (Dec 23). Owner: Shaolin ONLY on Splashing Hands, Tzu Men Chuan, Ralph Shun, Lefiti and Chin pages; Splashing Hands, teacher-chin and teacher-lefiti carry 'Shaolin' in title/description as support, not as competitors. No Ralph Shun page yet. Not on Iron Hand or the homepage. |
+| martial arts santee | / (homepage) | FAQ question and answer "Where are the martial arts classes held? ... Martial arts classes in Santee" (Dec 26); 20/mo (+ "martial arts santee ca" 20) |
+| bone marrow cleansing qigong | /system-shih-shui | sentence + alternateName (Dec 26); variant of marrow washing used by other qigong sites |
 | internal kung fu san diego | / (homepage) | title and h1 already say it (Dec 21); the blog post 'What Is Internal Kung Fu?' answers the question, not the local search |
 
