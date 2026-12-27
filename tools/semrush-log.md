@@ -44,3 +44,10 @@
 2026-12-19 (owner asked why ranks dropped): Position Tracking Santee, data Dec 20: tai chi san diego #3 (back; lost Dec 19), tai chi chuan san diego #79 (was #5 Dec 16), kung fu san diego not in top 100 (was #2 Dec 16), hsing i #57. Homepage text/title unchanged Dec 12-18 except the holiday notice line.
 
 2026-12-19 (Ahrefs, first dashboard reading): DR 2, referring domains 774 (-10), Site Audit health 100, AI Discoverability 82, est. organic traffic 0, organic keywords 0.
+
+2026-12-26 (owner: incognito searches don't match the dashboard; checked google.com by hand in the built-in browser, evening PT, Google said "Results are not personalized", signed in as the owner; ads not counted):
+- tai chi san diego, from Santee: map box #1 (Little Nine Heaven), website not in the ordinary results on pages 1-10 (Semrush said #66). With the location set to San Diego: not in the map box, not on page 1.
+- tai chi chuan san diego, from Santee: map box #2 (Semrush #3, also the map box); website not on page 1.
+- kung fu san diego, from Santee: map box #2; website not on page 1 (the Meetup group is, 9th). Semrush says #81.
+- tai chi classes san diego, from Santee: not in the map box; website not on page 1. Semrush says #75.
+- Cause: Semrush marks 'tai chi chuan' #3 (Dec 21 and 27) and 'tai chi san diego' #3 (Dec 21) with its "Local pack" pin, so those were the map listing; the Dec 27 #66 is an ordinary result. Search Console's #1.0 for 'tai chi san diego' is an average of 2 impressions, probably the map listing too.

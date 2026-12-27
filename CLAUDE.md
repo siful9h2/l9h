@@ -385,3 +385,6 @@ language, and wait. The owner approves by merging.
 - 2026-12-22: the credits estimate was far too high (~45 vs 17.4 real: bandwidth and web requests used 12.6, and Netlify counted 18 deploys,
   one more than logged). Before relying on the estimate, read the real balance (read only) in the built-in browser when it's reachable:
   https://app.netlify.com/teams/siful9h2/billing/general
+- 2026-12-26: Semrush Position Tracking counts the Google Maps box (local pack) as a position: 'tai chi san diego' #3 was the map listing, not the website.
+  Before reporting or logging a position, check for the "Local pack" pin next to it, label it "Google Maps box" in keywords.csv, and never compare a map spot
+  with an ordinary one as a rise or drop. Map spots depend on where the searcher is (shown from Santee, not from San Diego). Search Console averages with only a few impressions aren't rankings either.

@@ -752,3 +752,6 @@
 - Manual reading of Semrush, Search Console, Google Analytics, Ahrefs, Google Business Profile and Bing (the Dec 25 scheduled check was on hold because the laptop was off). Logged in tools/semrush-log.md, analytics-log.md and gbp-log.md; dashboard refreshed. No site changes.
 - Dashboard: new Bing section and bing.csv; 'hsing i' now shows as not ranked when it is outside the top 100 (it kept showing the last known position).
 - Indexing queue: the 7 pages changed in the Dec 26 publish moved to "To request" (live pages checked).
+
+## 2026-12-26 (Sat night, owner: incognito searches don't match the dashboard)
+- Checked Google by hand: the good local positions are the Google Maps box, not the website (details in tools/semrush-log.md). Dashboard: 'tai chi chuan san diego' labeled "Google Maps box" and a note added on how to read the positions. Lesson added to CLAUDE.md. No site changes.
