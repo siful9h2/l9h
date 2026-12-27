@@ -73,6 +73,8 @@ Owner asked on Dec 22 to bring back the Thu Dec 24 publish if enough credits rem
 Next publish Sat Dec 26, in the new cycle of 300. Allow about 13 credits a cycle for requests and bandwidth.
 
 ## Cycle Dec 25, 2026 - Jan 24, 2027 (300 credits)
-| 2026-12-26 (Sat publish) | main@7a326bf | Pushed (PR #28 owner corrections: lineage boxes, class hours 4-8 PM, FAQ, Little Nine Heaven page; Dec 21-26 SEO edits: Ba Kua/Hsing-I/Tzu Men Chuan/Splashing Hands, answer-first openers, Little Nine Heaven h1 and quote, French Shih Shui title, zh/ja homepage descriptions, bone marrow cleansing, martial arts santee FAQ). Live check pending: this run could not open the site (web fetch needs a permission nobody was there to give) | 15 | ~285 |
+| 2026-12-26 (Sat publish) | main@7a326bf | Pushed (PR #28 owner corrections: lineage boxes, class hours 4-8 PM, FAQ, Little Nine Heaven page; Dec 21-26 SEO edits: Ba Kua/Hsing-I/Tzu Men Chuan/Splashing Hands, answer-first openers, Little Nine Heaven h1 and quote, French Shih Shui title, zh/ja homepage descriptions, bone marrow cleansing, martial arts santee FAQ). Confirmed live 2026-12-26 evening | 15 | 282.9 (real) |
 
 After the Dec 26 publish: ~285 left until Jan 24 (estimate; allow ~13 for requests and bandwidth, so ~272). Next publishes: Mon Dec 28 (if staging changes), Thu Dec 31 (Tai Chi vs Qigong), Sat Jan 2, Mon Jan 4 (remove the holiday notice).
+
+REAL FIGURE, read from Netlify's Usage & billing page on 2026-12-26 (evening PT): 282.9 of 300 left until Jan 24 (1 production deploy 15, web requests 1.2, bandwidth 0.9).
