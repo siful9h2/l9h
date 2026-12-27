@@ -219,6 +219,8 @@ Pushing to `main` publishes the live site automatically. There is no build step.
     row per check; keep older rows (the page shows the newest per search and place). map_spot = a number, "not in it" or "no map shown"; website_spot = a
     number or "not found"; pages_read = how many result pages were read; status = "Checked". A search not checked by hand stays "Not checked" with no
     position; when it is first checked, append a Checked row with the same search and searched_from. Never carry an old check forward with a new date.
+  - This wins over any scheduled task's own wording: the "L9H daily Semrush SEO check" does these hand checks on every run and adds them to live_google, and
+    doesn't put the keywords dataset back on the page or change the page's layout.
   - Semrush positions go only in tools/semrush-log.md and the keywords dataset (not shown on the page), labelled as Semrush's.
 - Every dashboard update reads ALL the tools (owner, 2026-12-19: "whenever you do your dashboard update, can you check all of those and add
   relevent updated data"). The every-other-day Semrush/Analytics check, and any refresh the owner asks for, reads in one pass: Semrush (Position
