@@ -755,3 +755,6 @@
 
 ## 2026-12-26 (Sat night, owner: incognito searches don't match the dashboard)
 - Checked Google by hand: the good local positions are the Google Maps box, not the website (details in tools/semrush-log.md). Dashboard: 'tai chi chuan san diego' labeled "Google Maps box" and a note added on how to read the positions. Lesson added to CLAUDE.md. No site changes.
+
+## 2026-12-26 (Sat night, owner: "learn how marketing companies do this so that you can be my marketer")
+- New 90-day marketing plan (Claude Doc, linked in tools/marketing-plan.md), waiting for the owner's OK. No site changes.

@@ -1,4 +1,23 @@
-# Marketing plan (owner request 2026-11-19: "read up on and execute the best practices")
+# Marketing plan: current (owner request 2026-12-26: "learn how marketing companies do this so that you can be my marketer")
+
+Full plan for the owner (Claude Doc, Dec 27, 2026 - end of March 2027): https://claude.ai/artifact/7sT12rLVH7Zb7GyPobntBb
+Status: proposed; the owner hasn't approved it yet. Nothing in it authorizes sending, posting or spending without his OK.
+
+- Success = new students and inquiries, not rankings. Priority: (1) same-day replies to inquiries, (2) Google reviews,
+  (3) other people's audiences (podcasts, articles, host schools). Website/SEO work continues at its current pace.
+- Local (martial arts): Google profile, reviews, free Tuesday class (back Jan 5). International (Shih Shui; Taoist lovemaking for couples):
+  podcasts, articles, video, lineage network. Never offer a free lesson there.
+- No paid ads until there are 10+ reviews and replies are same-day. Google and Meta restrict ads about sex.
+- Reviews: ask every student, never reward or pick only the happy ones (Google forbids rewards).
+- Starting numbers: website inquiries Nov 27 - Dec 26: 3 people (form emails in Gmail, tests and sales pitches left out), 0 about
+  Shih Shui or lovemaking; Google reviews 1. Targets for Mar 31: 8 inquiries a month, 10 reviews, 2 podcast interviews. No student names in this repo.
+- Report rankings separately: map box from Santee, map box from San Diego, website in ordinary results.
+
+---
+
+# Earlier plan (2026-11-19), kept for reference
+
+## Marketing plan (owner request 2026-11-19: "read up on and execute the best practices")
 
 Sources: 2026 local-ranking surveys and martial-arts marketing guides (see CHANGELOG 2026-11-19). The common findings,
 in order of impact for a private-lesson school with no public schedule:
