@@ -11,6 +11,8 @@ Status: proposed; the owner hasn't approved it yet. Nothing in it authorizes sen
 - Reviews: ask every student, never reward or pick only the happy ones (Google forbids rewards).
 - Starting numbers: website inquiries Nov 27 - Dec 26: 3 people (form emails in Gmail, tests and sales pitches left out), 0 about
   Shih Shui or lovemaking; Google reviews 1. Targets for Mar 31: 8 inquiries a month, 10 reviews, 2 podcast interviews. No student names in this repo.
+- Starting rankings (25 checks by hand, Dec 26; details in tools/semrush-log.md): map box from Santee #1-2 for five local searches; website not found
+  in any check, shih shui abroad included. Never use Semrush positions as the baseline.
 - Report rankings separately: map box from Santee, map box from San Diego, website in ordinary results.
 
 ---
