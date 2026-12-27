@@ -51,3 +51,9 @@
 - kung fu san diego, from Santee: map box #2; website not on page 1 (the Meetup group is, 9th). Semrush says #81.
 - tai chi classes san diego, from Santee: not in the map box; website not on page 1. Semrush says #75.
 - Cause: Semrush marks 'tai chi chuan' #3 (Dec 21 and 27) and 'tai chi san diego' #3 (Dec 21) with its "Local pack" pin, so those were the map listing; the Dec 27 #66 is an ordinary result. Search Console's #1.0 for 'tai chi san diego' is an average of 2 impressions, probably the map listing too.
+
+2026-12-26 (later, owner: "do them manually and accurately"): 25 checks read by hand on google.com, evening PT, "Results are not personalized", signed in as the owner, ads not counted. Now on the dashboard (live_google).
+- Map box: tai chi san diego #1, tai chi near me #1, chen tai chi near me #1, tai chi chuan san diego #2, kung fu san diego #2 (all from Santee). Not in it: tai chi classes san diego, qigong san diego, martial arts santee (Santee); tai chi / tai chi chuan / kung fu san diego with the location set to San Diego.
+- Website: not found in any of the 25. Pages read: tai chi san diego 1-10; shih shui Italy 1-3; shih shui France, Spain, US 1-2; little nine heaven, little nine heaven kung fu, qigong san diego, martial arts santee 1-2; everything else page 1 (hsing i, xing yi quan, chen style tai chi, pakua chan, shih shui Brazil, Netherlands, Belgium, Germany).
+- Shih shui: Semrush's #4 Italy, #4 Netherlands, #4 Belgium, #12 France, #20 Spain did not hold up. littlenineheaven.com, littlenineheaven.co.uk, l9hbanning.com and sexualrejuvination.com come up instead; in Spain and Brazil Google mostly shows Shih Tzu dogs.
+- Then Google asked for a robot check, so the rest is marked Not checked.

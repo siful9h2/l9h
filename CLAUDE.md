@@ -206,6 +206,20 @@ Pushing to `main` publishes the live site automatically. There is no build step.
   dashboard's "ahrefs" dataset (ahrefs.csv: date, domain_rating, referring_domains, health_score, ai_discoverability_score, organic_keywords,
   est_organic_traffic) and note it in tools/semrush-log.md. If Ahrefs shows a sign-in page, skip it and tell the owner. If Site Audit's health
   drops or shows new errors, open Site Audit and report the exact pages (Ahrefs re-crawls weekly on Fridays). Doesn't use Semrush lookups.
+- TOP SEARCHES ARE CHECKED BY HAND (owner, 2026-12-26: "Whenever you update the dashboard for the top searches, do them manually and accurately"):
+  on every dashboard update, search the top searches on google.com itself in the built-in browser and read the results. NEVER put a Semrush, Ahrefs or
+  Search Console position on the dashboard, or in a message to the owner, as where he ranks: those are estimates or averages (Dec 26: Semrush had shih shui
+  #4 in Italy, by hand the site was not on pages 1-3).
+  - How: https://www.google.com/search?q=SEARCH&hl=en&gl=us&pws=0 ; check the footer says "Results are not personalized" and note its location. Read two
+    separate results: the map listing (Little Nine Heaven's place in the map box) and the website (l9hkungfu.com's place in the ordinary results, ads not
+    counted). Other places: add gl=<country>, hl=<language> and Google's uule location code, and confirm the place in the footer.
+  - Google asks "are you a robot" after about 25 quick searches (Dec 26). Do at most ~15 a run, page 1 only, ~20 seconds apart, most important and longest
+    unchecked first. If that check appears, STOP: never solve or work around it, and don't retry that run.
+  - Data: the dashboard's "live_google" dataset (live_google.csv: checked, search, searched_from, map_spot, website_spot, pages_read, status, focus). Append one
+    row per check; keep older rows (the page shows the newest per search and place). map_spot = a number, "not in it" or "no map shown"; website_spot = a
+    number or "not found"; pages_read = how many result pages were read; status = "Checked". A search not checked by hand stays "Not checked" with no
+    position; when it is first checked, append a Checked row with the same search and searched_from. Never carry an old check forward with a new date.
+  - Semrush positions go only in tools/semrush-log.md and the keywords dataset (not shown on the page), labelled as Semrush's.
 - Every dashboard update reads ALL the tools (owner, 2026-12-19: "whenever you do your dashboard update, can you check all of those and add
   relevent updated data"). The every-other-day Semrush/Analytics check, and any refresh the owner asks for, reads in one pass: Semrush (Position
   Tracking + watch list, within ~10 lookups/day), Google Search Console (Performance, last 28 days: clicks, impressions, average position, top

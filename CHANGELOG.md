@@ -755,3 +755,6 @@
 
 ## 2026-12-26 (Sat night, owner: incognito searches don't match the dashboard)
 - Checked Google by hand: the good local positions are the Google Maps box, not the website (details in tools/semrush-log.md). Dashboard: 'tai chi chuan san diego' labeled "Google Maps box" and a note added on how to read the positions. Lesson added to CLAUDE.md. No site changes.
+
+## 2026-12-26 (Sat night, owner: "do them manually and accurately")
+- Dashboard rebuilt around hand checks on Google (new live_google.csv: 25 checks, map listing and website shown separately; 16 searches marked Not checked). Semrush and Ahrefs figures moved to their own "Estimates" section; keyword positions from Semrush and Search Console taken off the page. New standing rule in CLAUDE.md. No site changes.
