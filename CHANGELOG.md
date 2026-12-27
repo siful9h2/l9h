@@ -758,3 +758,5 @@
 
 ## 2026-12-26 (Sat night, owner: "do them manually and accurately")
 - Dashboard rebuilt around hand checks on Google (new live_google.csv: 25 checks, map listing and website shown separately; 16 searches marked Not checked). Semrush and Ahrefs figures moved to their own "Estimates" section; keyword positions from Semrush and Search Console taken off the page. New standing rule in CLAUDE.md. No site changes.
+## 2026-12-26 (Sat night, owner: "learn how marketing companies do this so that you can be my marketer")
+- New 90-day marketing plan (Claude Doc, linked in tools/marketing-plan.md), waiting for the owner's OK. No site changes.
