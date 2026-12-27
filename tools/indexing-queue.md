@@ -5,6 +5,13 @@ Inspect each first: if it says "URL is on Google", just tick it off without requ
 Done when every box is ticked. Note: Google's quota is a rolling 24 hours from the last batch, so wait a full day between batches. Add new pages here after each weekly publish (new blog posts, changed pages).
 
 ## To request
+- [ ] 2026-12-26 https://l9hkungfu.com/ (homepage: lineage boxes, class hours, FAQ 'martial arts classes in Santee')
+- [ ] 2026-12-26 https://l9hkungfu.com/system-shih-shui (bone marrow cleansing sentence)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-ba-kua (Bagua San Diego title/headings, new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-hsing-i (new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-tzu-men-chuan (Shaolin kung fu title/headings) (requested early on 2026-12-24 before the change was live; request again once live)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-splashing-hands (Shaolin in title/description) (requested early on 2026-12-24 before the change was live; request again once live)
+- [ ] 2026-12-23 https://l9hkungfu.com/system-little-nine-heaven (h1 'Little Nine Heaven Kung Fu') (requested early on 2026-12-24 before the change was live; request again once live)
 - [x] 2026-12-21 https://l9hkungfu.com/blog-what-is-internal-kung-fu (new post; IndexNow pinged) [2026-12-21: requested]
 - [x] 2026-12-21 https://l9hkungfu.com/blog (new post listed) [2026-12-21: requested]
 - [x] 2026-12-21 https://l9hkungfu.com/system-shih-shui (new "What is Shih Shui?" opening answer) [2026-12-21: requested]
@@ -176,12 +183,5 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 <!-- quota hit 2026-12-16 -->
 
 ## After the next publish (Sat Dec 26 or later): move into "To request" once live
-Pushed to main 2026-12-26 09:09 PT; not yet confirmed live from the agent run. Move these once the live pages show the changes.
-- [ ] 2026-12-26 https://l9hkungfu.com/ (homepage: lineage boxes, class hours, FAQ 'martial arts classes in Santee')
-- [ ] 2026-12-26 https://l9hkungfu.com/system-shih-shui (bone marrow cleansing sentence)
-- [ ] 2026-12-23 https://l9hkungfu.com/system-ba-kua (Bagua San Diego title/headings, new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
-- [ ] 2026-12-23 https://l9hkungfu.com/system-hsing-i (new opening answer) (requested early on 2026-12-24 before the change was live; request again once live)
-- [ ] 2026-12-23 https://l9hkungfu.com/system-tzu-men-chuan (Shaolin kung fu title/headings) (requested early on 2026-12-24 before the change was live; request again once live)
-- [ ] 2026-12-23 https://l9hkungfu.com/system-splashing-hands (Shaolin in title/description) (requested early on 2026-12-24 before the change was live; request again once live)
-- [ ] 2026-12-23 https://l9hkungfu.com/system-little-nine-heaven (h1 'Little Nine Heaven Kung Fu') (requested early on 2026-12-24 before the change was live; request again once live)
+Dec 26 publish confirmed live 2026-12-26; its pages were moved to "To request".
 

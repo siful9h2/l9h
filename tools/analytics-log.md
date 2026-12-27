@@ -44,3 +44,11 @@ Tag live since the extra publish on the evening of 2026-12-14. Visitors in the E
 - Countries (users; sessions per country not shown): United States 22 (56% engagement, 1m 07s), China 5, Canada 1, Colombia 1.
 - Top pages by views (57 views): / 22 (19 users), /system-splashing-hands 6 (4), /instructor 5 (5), /blog-what-makes-a-kung-fu-master 2, /lineage 2, /system-chi-kung 2 (1 user, 2m 37s), /system-little-nine-heaven 2, /system-shih-shui 2, /zh/ 2, /blog 1.
 - Insight: about the same number of real visitors as last week (29 vs 28), but search visits rose from 4 to 7. Still almost all US; Europe reads low (consent mode).
+
+## Reading 2026-12-26 (Dec 19 - Dec 25, 2026; manual run, owner asked)
+- Raw (unfiltered): 36 users, 35 new, 6 engaged sessions; Singapore 21 users with 0 engaged sessions (bots), United States 8, China 5, Canada 1, Japan 1.
+- Excluded as bots: Singapore (21 users, 0 engaged sessions). China kept (1 engaged session); Japan kept (only 1 user).
+- Filtered: users 15, new users 14, sessions 19, engaged sessions 6, engagement rate 31.58%, average engagement per session 29 s. Channels: Direct 13 (3 engaged, 21 s), Organic Search 6 (3 engaged, 46 s), Referral 0, other 0.
+- Countries (users): United States 8 (33% engagement, 1m 08s), China 5, Canada 1, Japan 1.
+- Top pages by views (28 views on 16 pages): / 9 (8 users), /system-splashing-hands 3 (1), /thank-you 2 (1 user, 0 s), /zh/blog 2 (2), then 1 view each: /es/worldwide, /instructor, /system-ba-kua, /system-chen-tai-chi, /system-hsing-i, /system-little-nine-heaven.
+- Insight: about half the visitors of the previous reading (15 vs 29) in Christmas week; search visits held up (6 vs 7) and referral visits dropped from 7 to 0. One user opened /thank-you, the page shown after the contact form: the owner should check for a message.

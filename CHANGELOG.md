@@ -747,3 +747,8 @@
 - Language pages rebuilt (Lang QA passed: 810 pages); blog.py check passed.
 - Published: main@7a326bf pushed 09:09 PT (PR #28 corrections and all Dec 21-26 staging work). Live check and IndexNow pings pending: this run couldn't open l9hkungfu.com or api.indexnow.org (web fetch permission prompts go unanswered in a scheduled run); owner asked to check Netlify's Deploys tab. Update-log rows 224-237, 239-241 noted as pushed. Credits ~285 of 300 (new cycle, estimate). Homepage and Shih Shui added to the indexing queue's after-publish list. Lesson added to CLAUDE.md.
 - Evening follow-up: publish confirmed live in the built-in browser (homepage lineage boxes, 4 to 8 PM hours, FAQs, Little Nine Heaven quote, the other changed system pages, plus French and Chinese samples). Update-log rows 224-237 and 239-241 set Live. IndexNow pinged for the homepage and 7 changed system pages. Netlify's page shows 282.9 credits left. No second publish.
+
+## 2026-12-26 (Sat evening, owner: "update the search rankings and show me")
+- Manual reading of Semrush, Search Console, Google Analytics, Ahrefs, Google Business Profile and Bing (the Dec 25 scheduled check was on hold because the laptop was off). Logged in tools/semrush-log.md, analytics-log.md and gbp-log.md; dashboard refreshed. No site changes.
+- Dashboard: new Bing section and bing.csv; 'hsing i' now shows as not ranked when it is outside the top 100 (it kept showing the last known position).
+- Indexing queue: the 7 pages changed in the Dec 26 publish moved to "To request" (live pages checked).
