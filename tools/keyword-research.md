@@ -116,4 +116,6 @@ Dec 9 check (US, UK, DE, BR databases): none of the four watch-list terms ranks 
 | martial arts santee | / (homepage) | FAQ question and answer "Where are the martial arts classes held? ... Martial arts classes in Santee" (Dec 26); 20/mo (+ "martial arts santee ca" 20) |
 | bone marrow cleansing qigong | /system-shih-shui | sentence + alternateName (Dec 26); variant of marrow washing used by other qigong sites |
 | internal kung fu san diego | / (homepage) | title and h1 already say it (Dec 21); the blog post 'What Is Internal Kung Fu?' answers the question, not the local search |
-
+| qigong classes / qigong san diego / qigong classes near me | /system-chi-kung | title (already), h1 'Qigong (Chi-Kung) Classes' and h3 'Questions About Qigong (Chi-Kung)' (Dec 28) |
+| tai chi classes san diego | /system-chen-tai-chi | title (already), h3 'Tai Chi Classes in San Diego: Questions' (Dec 28); 'tai chi san diego' itself: homepage + map listing |
+| taoist sex (international watch list) | /system-taoist-lovemaking | description (already), h3 'Questions About Taoist Lovemaking (Taoist Sex)' (Dec 28) |
