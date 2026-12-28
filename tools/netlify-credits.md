@@ -78,3 +78,6 @@ Next publish Sat Dec 26, in the new cycle of 300. Allow about 13 credits a cycle
 After the Dec 26 publish: ~285 left until Jan 24 (estimate; allow ~13 for requests and bandwidth, so ~272). Next publishes: Mon Dec 28 (if staging changes), Thu Dec 31 (Tai Chi vs Qigong), Sat Jan 2, Mon Jan 4 (remove the holiday notice).
 
 REAL FIGURE, read from Netlify's Usage & billing page on 2026-12-26 (evening PT): 282.9 of 300 left until Jan 24 (1 production deploy 15, web requests 1.2, bandwidth 0.9).
+| 2026-12-28 (Mon publish) | main@e0883eb | Pushed (qigong classes h1, tai chi classes san diego and taoist sex subheadings). Live check pending: this run couldn't open l9hkungfu.com (web fetch permission prompt unanswered) and Netlify posts no status to GitHub | 15 | ~266 (estimate) |
+
+After the Dec 28 publish: ~266 left until Jan 24 (estimate: 282.9 real on Dec 26, minus 15, minus ~2 for requests and bandwidth). Next publishes: Thu Dec 31 (Tai Chi vs Qigong), Sat Jan 2, Mon Jan 4 (remove the holiday notice).

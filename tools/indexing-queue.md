@@ -185,3 +185,8 @@ Done when every box is ticked. Note: Google's quota is a rolling 24 hours from t
 ## After the next publish (Sat Dec 26 or later): move into "To request" once live
 Dec 26 publish confirmed live 2026-12-26; its pages were moved to "To request".
 
+Pushed Mon Dec 28 (main@e0883eb); move these to "To request" once the live pages show the new headings:
+- [ ] https://l9hkungfu.com/system-chi-kung (h1 'Qigong (Chi-Kung) Classes')
+- [ ] https://l9hkungfu.com/system-chen-tai-chi (h3 'Tai Chi Classes in San Diego: Questions')
+- [ ] https://l9hkungfu.com/system-taoist-lovemaking (h3 '... (Taoist Sex)')
+
