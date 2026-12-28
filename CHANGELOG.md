@@ -760,3 +760,10 @@
 - Dashboard rebuilt around hand checks on Google (new live_google.csv: 25 checks, map listing and website shown separately; 16 searches marked Not checked). Semrush and Ahrefs figures moved to their own "Estimates" section; keyword positions from Semrush and Search Console taken off the page. New standing rule in CLAUDE.md. No site changes.
 ## 2026-12-26 (Sat night, owner: "learn how marketing companies do this so that you can be my marketer")
 - New 90-day marketing plan (Claude Doc, linked in tools/marketing-plan.md), waiting for the owner's OK. No site changes.
+
+## 2026-12-28 (Mon run; publish day)
+- system-chi-kung: h1 'Chi-Kung (Qigong)' -> 'Qigong (Chi-Kung) Classes'; h3 'Questions About Chi-Kung' -> 'Questions About Qigong (Chi-Kung)' (Semrush: 'qigong classes' 2.9K/mo US, 'qigong classes near me' 1.6K; Search Console has 'qi gong classes near me' at ~#2). 12 languages.
+- system-chen-tai-chi: h3 'Questions About Chen Tai-Chi' -> 'Tai Chi Classes in San Diego: Questions' (variation of the page's title keyword; hand check Dec 26: not on page 1). 12 languages.
+- system-taoist-lovemaking: h3 -> 'Questions About Taoist Lovemaking (Taoist Sex)' (watch-list term 'taoist sex'; each language uses the same wording as its description). 15 languages.
+- Audit: English and language-page titles/descriptions all present and 120+ characters (Bing's "short meta descriptions" note didn't reproduce); blog.py check passed; no open proposal PRs; no post due (next: Tai Chi vs Qigong, Thu Dec 31, picture chosen). Keyword map updated in tools/keyword-research.md.
+- Language pages rebuilt (Lang QA passed: 810 pages).
