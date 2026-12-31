@@ -81,3 +81,6 @@ REAL FIGURE, read from Netlify's Usage & billing page on 2026-12-26 (evening PT)
 | 2026-12-28 (Mon publish) | main@e0883eb | Pushed (qigong classes h1, tai chi classes san diego and taoist sex subheadings). Live check pending: this run couldn't open l9hkungfu.com (web fetch permission prompt unanswered) and Netlify posts no status to GitHub | 15 | ~266 (estimate) |
 
 After the Dec 28 publish: ~266 left until Jan 24 (estimate: 282.9 real on Dec 26, minus 15, minus ~2 for requests and bandwidth). Next publishes: Thu Dec 31 (Tai Chi vs Qigong), Sat Jan 2, Mon Jan 4 (remove the holiday notice).
+| 2026-12-31 (Thu publish) | main@3c31dc1 | Pushed (Tai Chi vs Qigong post, qigong/tai chi FAQs on the Chi-Kung and Chen Tai-Chi pages). Live check pending: this run couldn't open l9hkungfu.com (web fetch permission prompt unanswered) | 15 | ~250 (estimate) |
+
+After the Dec 31 publish: ~250 left until Jan 24 (estimate: ~266 minus 15, minus ~1 for requests and bandwidth). Next publishes: Sat Jan 2 (if staging changes), Mon Jan 4 (remove the holiday notice), Thu Jan 7 (Xing Yi vs Tai Chi).

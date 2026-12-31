@@ -190,3 +190,6 @@ Pushed Mon Dec 28 (main@e0883eb); move these to "To request" once the live pages
 - [ ] https://l9hkungfu.com/system-chen-tai-chi (h3 'Tai Chi Classes in San Diego: Questions')
 - [ ] https://l9hkungfu.com/system-taoist-lovemaking (h3 '... (Taoist Sex)')
 
+Pushed Thu Dec 31 (main@3c31dc1); move these to "To request" once live (the new post shows on /blog). system-chi-kung and system-chen-tai-chi above also got a new tai chi vs qigong FAQ in this publish:
+- [ ] https://l9hkungfu.com/blog-tai-chi-vs-qigong (new post; IndexNow ping pending)
+- [ ] https://l9hkungfu.com/blog (new post listed; IndexNow ping pending)
