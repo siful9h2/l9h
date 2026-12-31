@@ -768,3 +768,9 @@
 - Audit: English and language-page titles/descriptions all present and 120+ characters (Bing's "short meta descriptions" note didn't reproduce); blog.py check passed; no open proposal PRs; no post due (next: Tai Chi vs Qigong, Thu Dec 31, picture chosen). Keyword map updated in tools/keyword-research.md.
 - Language pages rebuilt (Lang QA passed: 810 pages).
 - Published: main@e0883eb pushed 09:07 PT (only this run's three heading changes plus logs). Live check and IndexNow pings pending: l9hkungfu.com couldn't be opened from this run (web fetch permission prompt unanswered); owner asked to check Netlify's Deploys tab. The three pages are listed in tools/indexing-queue.md for after the live check. Credits ~266 of 300 (estimate).
+
+## 2026-12-31 (Thu run; publish day)
+- Released the blog post "Tai Chi vs Qigong: What's the Difference?" (blog-tai-chi-vs-qigong; owner-approved text 2026-12-04, pictures chosen 2026-12-14 already in the draft). Blog list, From the Blog boxes, feed and sitemap rebuilt by tools/blog.py. Translated into 12 languages, including the meta description and the blog card text.
+- system-chi-kung: new FAQ "What is the difference between qigong and tai chi?" (visible and in FAQPage schema) linking to the new post. 12 languages.
+- system-chen-tai-chi: new FAQ "Is tai chi the same as qigong?" (visible and in FAQPage schema) linking to the new post. 12 languages. Both answers use only wording from the approved post.
+- Dec 28 publish: live check still couldn't be done from this run (web fetch permission prompt unanswered).
